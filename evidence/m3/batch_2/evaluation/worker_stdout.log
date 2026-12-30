@@ -1,0 +1,16 @@
+{"id": "ho_35_r2_small_low_long_tight", "d_max": 154, "solver_status": "OPTIMAL", "final_total_tardiness": 51, "final_source": "cpsat", "A_T": 81, "B_T": 100, "B_adm": false}
+{"id": "ho_42_r2_medium_low_long_standard", "d_max": 3116, "solver_status": "OPTIMAL", "final_total_tardiness": 63, "final_source": "cpsat", "A_T": 728, "B_T": 214, "B_adm": true}
+{"id": "ho_39_r2_small_high_long_tight", "d_max": 226, "solver_status": "OPTIMAL", "final_total_tardiness": 115, "final_source": "cpsat", "A_T": 168, "B_T": 131, "B_adm": true}
+{"id": "ho_36_r2_small_high_short_standard", "d_max": 52, "solver_status": "OPTIMAL", "final_total_tardiness": 0, "final_source": "A", "A_T": 0, "B_T": 0, "B_adm": false}
+{"id": "ho_47_r2_medium_high_long_tight", "d_max": 600, "solver_status": "FEASIBLE", "final_total_tardiness": 334, "final_source": "cpsat", "A_T": 645, "B_T": 365, "B_adm": true}
+{"id": "ho_34_r2_small_low_long_standard", "d_max": 148, "solver_status": "OPTIMAL", "final_total_tardiness": 0, "final_source": "cpsat", "A_T": 34, "B_T": 0, "B_adm": false}
+{"id": "ho_32_r2_small_low_short_standard", "d_max": 78, "solver_status": "OPTIMAL", "final_total_tardiness": 0, "final_source": "cpsat", "A_T": 12, "B_T": 46, "B_adm": false}
+{"id": "ho_33_r2_small_low_short_tight", "d_max": 160, "solver_status": "OPTIMAL", "final_total_tardiness": 190, "final_source": "cpsat", "A_T": 197, "B_T": 197, "B_adm": true}
+{"id": "ho_44_r2_medium_high_short_standard", "d_max": 271, "solver_status": "OPTIMAL", "final_total_tardiness": 0, "final_source": "cpsat", "A_T": 25, "B_T": 0, "B_adm": false}
+{"id": "ho_45_r2_medium_high_short_tight", "d_max": 267, "solver_status": "FEASIBLE", "final_total_tardiness": 597, "final_source": "cpsat", "A_T": 732, "B_T": 671, "B_adm": false}
+{"id": "ho_38_r2_small_high_long_standard", "d_max": 177, "solver_status": "OPTIMAL", "final_total_tardiness": 0, "final_source": "cpsat", "A_T": 12, "B_T": 21, "B_adm": false}
+{"id": "ho_43_r2_medium_low_long_tight", "d_max": 318, "solver_status": "FEASIBLE", "final_total_tardiness": 478, "final_source": "cpsat", "A_T": 624, "B_T": 613, "B_adm": false}
+{"id": "ho_46_r2_medium_high_long_standard", "d_max": 350, "solver_status": "OPTIMAL", "final_total_tardiness": 0, "final_source": "cpsat", "A_T": 42, "B_T": 0, "B_adm": false}
+{"id": "ho_41_r2_medium_low_short_tight", "d_max": 992, "solver_status": "FEASIBLE", "final_total_tardiness": 520, "final_source": "cpsat", "A_T": 817, "B_T": 628, "B_adm": false}
+{"id": "ho_40_r2_medium_low_short_standard", "d_max": 416, "solver_status": "OPTIMAL", "final_total_tardiness": 22, "final_source": "cpsat", "A_T": 147, "B_T": 83, "B_adm": false}
+{"id": "ho_37_r2_small_high_short_tight", "d_max": 108, "solver_status": "FEASIBLE", "final_total_tardiness": 62, "final_source": "cpsat", "A_T": 110, "B_T": 99, "B_adm": false}

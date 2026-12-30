@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factory rescheduling after a machine outage</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>A machine breaks down. Which schedule should the factory run next?</h1>
+    <p>This system repairs a production schedule after an outage. It compares a right-shift repair and an
+      earliest-due-date rule with a constraint-programming optimizer, checks every schedule independently, and never shifts start times by more in total than
+      the simplest repair does.
+      All factory data here is synthetic.</p>
+    <nav aria-label="Views">
+      <a href="#explore">Benchmark scenarios</a><a href="#results">Results</a><a href="#live">Try a new scenario</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section id="view-explore" hidden>
+    <div class="controls">
+      <label>Outcome <select id="filter"></select></label>
+      <label class="grow">Scenario <select id="pick"></select></label>
+      <div class="step"><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button></div>
+    </div>
+  </section>
+  <section id="view-live" hidden>
+    <form id="form" class="controls">
+      <label>Factory <select name="size"><option value="small">8 jobs, 4 machines</option><option value="medium">16 jobs, 6 machines</option></select></label>
+      <label>Machine choice <select name="flexibility"><option value="low">1 to 2 per operation</option><option value="high">2 to 4 per operation</option></select></label>
+      <label>Outage <select name="outage"><option value="short">Short (10% of the plan)</option><option value="long">Long (30% of the plan)</option></select></label>
+      <label>Due dates <select name="due"><option value="standard">Standard</option><option value="tight">Tight</option></select></label>
+      <label>Scenario number <input name="number" type="number" min="1" max="9999" step="1" value="1" required></label>
+      <div class="step"><button type="submit" class="primary">Solve it</button></div>
+    </form>
+    <p id="live-note" class="note" role="status"></p>
+  </section>
+  <article id="scenario" hidden></article>
+  <section id="view-results" hidden></section>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

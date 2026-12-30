@@ -1,0 +1,23 @@
+CONTROL | control |  | 147 passed, 1 deselected in 32.08s
+caught | accounting check removed: optimal_objective_inconsistent | test_every_other_inconsistency_is_rejected[optimal_over_reported] | 1 failed, 58 passed, 1 deselected in 3.60s
+caught | accounting check removed: optimal_bound_inconsistent | test_every_other_inconsistency_is_rejected[optimal_bound_below] | 1 failed, 59 passed, 1 deselected in 3.66s
+caught | accounting check removed: bound_missing_or_not_finite | test_every_other_inconsistency_is_rejected[feasible_bound_missing] | 1 failed, 60 passed, 1 deselected in 3.78s
+caught | accounting check removed: bound_above_recomputed_objective | test_every_other_inconsistency_is_rejected[feasible_bound_above_schedule] | 1 failed, 63 passed, 1 deselected in 3.67s
+caught | accounting check removed: returned_job_tardiness_incorrect | test_matching_total_with_wrong_jobs_is_rejected_in_both_claim_modes | 1 failed, 108 passed, 1 deselected in 3.85s
+caught | accounting check removed: exception_needs_exact_formulation | test_every_other_inconsistency_is_rejected[legacy_formulation] | 1 failed, 68 passed, 1 deselected in 3.58s
+caught | accounting check removed: objective_under_reported | test_every_other_inconsistency_is_rejected[under_reported] | 1 failed, 65 passed, 1 deselected in 3.58s
+caught | accounting check removed: rounded_objective_differs_from_unrounded | test_every_other_inconsistency_is_rejected[rounded_field_hides_raw] | 1 failed, 69 passed, 1 deselected in 3.59s
+caught | accounting check removed: rounded_bound_differs_from_unrounded | test_every_other_inconsistency_is_rejected[rounded_bound_differs] | 1 failed, 71 passed, 1 deselected in 3.64s
+caught | accounting check removed: status_cannot_have_incumbent | test_every_other_inconsistency_is_rejected[unknown_status] | 1 failed, 66 passed, 1 deselected in 3.62s
+caught | accounting check removed: unrounded_solver_values_missing | test_every_other_inconsistency_is_rejected[unrounded_missing] | 1 failed, 73 passed, 1 deselected in 3.52s
+caught | accounting check removed: per_job_check_missing | test_per_job_check_cannot_be_skipped - ... | 1 failed, 94 passed, 1 deselected in 3.70s
+caught | tolerance hides one unit | test_valid_exception_keeps_raw_and_verified_values_and_both_gaps | 1 failed, 57 passed, 1 deselected in 3.48s
+caught | job check compares totals only | test_job_level_check[returned2-wrong_jobs] | 1 failed, 99 passed, 1 deselected in 3.77s
+caught | default claim back to legacy | test_default_claim_rule_is_the_approved_one | 1 failed, 56 passed, 1 deselected in 3.50s
+caught | exact model replaced by bound | test_exact_tardiness_has_exactly_one_value[variable_completion-5-9-0] | 1 failed, 1 deselected in 0.91s
+caught | diagnostic not checked per job | test_budget_cost_needs_a_consistent_budgeted_optimum | 1 failed, 142 passed, 1 deselected in 26.42s
+caught | analyzer: per job ignored | test_pipeline_and_independent_analyzer_agree_on_every_fault | 1 failed, 133 passed, 1 deselected in 26.32s
+caught | analyzer: optimal check removed | test_analyzer_judges_every_single_inconsistency_like_the_pipeline[optimal_bound_below] | 1 failed, 76 passed, 1 deselected in 3.55s
+caught | analyzer: trusts recorded accounting | test_analyzer_detects_a_falsified_accounting_record[exception_invoked-True] | 1 failed, 134 passed, 1 deselected in 26.26s
+caught | analyzer: budget cost from bad optimum | test_budget_cost_needs_a_consistent_budgeted_optimum | 1 failed, 142 passed, 1 deselected in 26.34s
+caught | launcher ignores a refused gate | test_launcher_refuses_a_second_run_and_a_failed_precondition | 1 failed, 129 passed, 1 deselected in 25.06s

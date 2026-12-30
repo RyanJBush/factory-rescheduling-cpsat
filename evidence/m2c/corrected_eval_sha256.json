@@ -1,0 +1,30 @@
+{
+ "implementation_commit": "bd90fc102353eebcf8d2df31b50ecf099ffb84f5",
+ "sha256": {
+  "evidence/m2c/corrected_eval/dev_gate_01_evaluate_passed.json": "4da92b6ffa1befd03f7591d05c49dbdc0ee19776284885b65c596508ed1522a2",
+  "evidence/m2c/corrected_eval/dev_run/resource_samples.csv": "9b73ad97fa71b82ec9baf2f0134dd667be5319df4ca499e041ceb1e7a7962344",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_01_small_low_short_standard_result.json": "9774f43b42d676c167e234fffe40ef195bd33c0b20099335b67ebb886a621eaf",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_02_small_low_short_tight_result.json": "0daf531a93a9a60cb34f0de2de4534db7fa7ecc0c1ad59bc5e9009edff1f17c6",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_03_small_low_long_standard_result.json": "f15d1197baa59ff5ee3a49d55475d14a300c975eaba9ec206d27ff1a024954ee",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_04_small_low_long_tight_result.json": "fffc3dc330137b71c082efcb02b0caaae54f68fc290ab95fced6f6055793ee7d",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_05_small_high_short_standard_result.json": "f97bdb21287da3febba1d47e01d22ef488c25ea629ff7949af585ce27bc14ae2",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_06_small_high_short_tight_result.json": "e31ec2026e6f3b283daef8756a8d96fbacf302cc5e109b6b40229c3a86cd9a3a",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_07_small_high_long_standard_result.json": "ca71f53825230dd674eb2888565126e41d9d82b721010681781d84ff3e48fc86",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_08_small_high_long_tight_result.json": "f1122e8429ff7dcb5399e4fd774394ee0145e7cfb13cd43fbaef29ce4d9a2466",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_09_medium_low_short_standard_result.json": "ebbab3fe20e4575fae11106715923c545aa957e7ef68df19638fcc99ace082ff",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_10_medium_low_short_tight_result.json": "1b43a0fd92078fb1d06edbe730a1fd810f8462e0b9182821c46ea6e59efeb878",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_11_medium_low_long_standard_result.json": "838c068937d2ed152a7e50d0366e6e72a8d578f1076ff2579b408fff84608464",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_12_medium_low_long_tight_result.json": "08b44fd1e87dd16e77a750ab74d4719c4198a4d48541044788180c2cee4151e2",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_13_medium_high_short_standard_result.json": "e8176846ea0822d00bcb946ed5ca64a2dfede75273f2c99005f27b8a83d682bc",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_14_medium_high_short_tight_result.json": "1c77078bf9445b1e7cfa4651ca7acfea34308433509fb59b4ce84923ffc8ef30",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_15_medium_high_long_standard_result.json": "46eb320dbe195ec3ed4608e89e816f73ab451953d0ad2f35597b6bdbbcbfa297",
+  "evidence/m2c/corrected_eval/dev_run/results/dev_16_medium_high_long_tight_result.json": "e5080fd198e201e69d6d9f86e129168244f6db27e9c89d6224f7447bdfd43f7a",
+  "evidence/m2c/corrected_eval/dev_run/results/stress_17_large_low_short_standard_result.json": "db83dd17349d84776ede7af818d6270f2b946347ab1735dec115697ae1cf9874",
+  "evidence/m2c/corrected_eval/dev_run/results/stress_18_large_low_long_standard_result.json": "461d8c15178b2ff2449bd0ce6f31b4a08d2460a7b00fb9e3c0a0116a97d99ffb",
+  "evidence/m2c/corrected_eval/dev_run/results/stress_19_large_high_short_standard_result.json": "470db2bee0522c3a7737127a0c86f5f01675e4df1b6d9593926fdda56cfa93b1",
+  "evidence/m2c/corrected_eval/dev_run/results/stress_20_large_high_long_standard_result.json": "cdce9d21b6e4ea20343afe1913cfec5473d2cdfb9f57ff278e14f56e5ed4fe4b",
+  "evidence/m2c/corrected_eval/dev_run/results.jsonl": "536cf7b0cd354daa15006eff78167c4d446d2e720a87f670065f7675871c2bae",
+  "evidence/m2c/corrected_eval/dev_run/supervision.json": "96712ef18f70828c2710b4125e038237ef8380e938b0859b0f1c29d562db1ba3",
+  "evidence/m2c/corrected_eval/dev_run/worker_stdout.log": "9241d7488cd604e3c6e3d7b9c228a1fa7a60aca705642fa75f55cbcc5c711f00"
+ }
+}

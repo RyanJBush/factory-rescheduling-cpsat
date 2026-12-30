@@ -1,0 +1,445 @@
+MEMORY_OK available 3.36 GiB (>= 3.2 for 4 samples)
+
+[exited with code 0]
+2026-12-29T17:52:14-05:00
+integrity precheck exit 0
+== scripts/dev_preflight.py generate
+Available RAM 3.25 GiB (need 3.0); free disk 294.65 GiB (need 2.0)
+READY: generate
+== exit 0 at 2026-12-29T17:52:14-05:00
+== scripts/run_dev.py generate
+{"phase": "generate", "returncode": 0, "abort": null, "wall_s": 124.001, "sampling": {"target_interval_s": 0.05, "n_samples": 2480, "missed_deadlines": 0, "median_interval_s": 0.05, "max_interval_s": 0.0508, "p95_interval_s": 0.0504, "median_probe_s": 0.00778, "max_probe_s": 0.02487, "supervisor_rss_mib_end": 20.8, "peak_worker_tree_rss_mib": 112.55, "min_available_gib": 3.0077}}
+== exit 0 at 2026-12-29T17:54:18-05:00
+== scripts/dev_preflight.py evaluate
+Generation: 20 scenarios generated, 0 documented failures []
+Available RAM 3.174 GiB (need 3.0); free disk 294.64 GiB (need 2.0)
+READY: evaluate
+== exit 0 at 2026-12-29T17:54:18-05:00
+== scripts/run_dev.py evaluate
+{"phase": "evaluate", "returncode": 0, "abort": null, "wall_s": 18.151, "sampling": {"target_interval_s": 0.05, "n_samples": 363, "missed_deadlines": 0, "median_interval_s": 0.05, "max_interval_s": 0.0512, "p95_interval_s": 0.0504, "median_probe_s": 0.00847, "max_probe_s": 0.02268, "supervisor_rss_mib_end": 19.7, "peak_worker_tree_rss_mib": 96.82, "min_available_gib": 3.0643}}
+== exit 0 at 2026-12-29T17:54:37-05:00
+== scripts/analyze_dev.py
+{
+ "label": "DEVELOPMENT RESULTS - not held-out evidence; success criterion not evaluated here",
+ "verdict": {
+  "evidence_completeness": "complete",
+  "validation_integrity": "pass_for_checked_results",
+  "n_results_checked": 20,
+  "n_planned": 20,
+  "execution": "completed_with_failures",
+  "estimability": {
+   "dev": "estimable",
+   "stress": "estimable"
+  }
+ },
+ "integrity_issues": [],
+ "phases": {
+  "generation": {
+   "state": "completed",
+   "reason": null
+  },
+  "evaluation": {
+   "state": "completed",
+   "reason": null
+  }
+ },
+ "gate_attempts": {
+  "evaluate_passed": 1,
+  "evaluate_refused": 3,
+  "generate_passed": 1,
+  "generate_refused": 6
+ },
+ "dev": {
+  "role": "primary development analysis",
+  "accounting": {
+   "planned": 16,
+   "generated": 16,
+   "generation_failed": 0,
+   "evaluation_attempted": 16,
+   "evaluation_attempted_of_which_inferred": 0,
+   "evaluated_successfully": 16,
+   "evaluation_failed": 0,
+   "missing_or_unaccounted": 0,
+   "not_started_or_not_reached": 0,
+   "engineering_failures": 2,
+   "scenarios_with_invalid_schedule": 2,
+   "status_counts": {
+    "evaluated_valid": 16,
+    "integrity_failure": 0,
+    "generation_failed": 0,
+    "generation_not_started": 0,
+    "generation_interrupted": 0,
+    "generation_not_reached": 0,
+    "evaluation_not_started": 0,
+    "evaluation_interrupted": 0,
+    "evaluation_not_reached": 0,
+    "incomplete_evaluation_evidence": 0,
+    "missing_evidence": 0,
+    "contradictory_evidence": 0
+   }
+  },
+  "n_observations": 16,
+  "paired_improvement_per_job_vs_best_admissible_heuristic": {
+   "n": 16,
+   "n_planned": 16,
+   "complete": true,
+   "mean": 3.207031,
+   "sd": 5.526721,
+   "df": 15,
+   "t_critical": 2.131,
+   "ci95": [
+    0.262671,
+    6.151392
+   ],
+   "estimability": "estimable",
+   "note": null
+  },
+  "paired_improvement_per_job_vs_A_NOT_EVIDENCE": {
+   "n": 16,
+   "n_planned": 16,
+   "complete": true,
+   "mean": 8.550781,
+   "sd": 13.531565,
+   "df": 15,
+   "t_critical": 2.131,
+   "ci95": [
+    1.34184,
+    15.759722
+   ],
+   "estimability": "estimable",
+   "note": null
+  },
+  "engineering_failure_ids_inside_statistics": [
+   "dev_14_medium_high_short_tight",
+   "dev_16_medium_high_long_tight"
+  ],
+  "n_cpsat_strictly_better_than_best_heuristic": 9,
+  "n_heuristic_matches_final": 7,
+  "n_heuristic_matches_and_cpsat_optimal": 5,
+  "n_B_admissible": 6,
+  "n_best_heuristic_B": 6,
+  "B_over_budget_ratio": {
+   "n": 16,
+   "min": 0.5,
+   "max": 4.069,
+   "median": 1.251
+  },
+  "n_cpsat_optimal_within_2s": 13,
+  "solver_status_counts": {
+   "FEASIBLE": 3,
+   "OPTIMAL": 13
+  },
+  "solver_incumbent_relative_gap": {
+   "subject": "CP-SAT incumbent, not the final fallback-protected schedule",
+   "convention": "(objective - best_bound) / max(1, |objective|), minimisation",
+   "status_counts": {
+    "gap_available": 3,
+    "proven_optimal": 13
+   },
+   "n_unproven_with_gap": 3,
+   "max": 0.872312,
+   "mean": 0.57578
+  },
+  "n_zero_tardiness": {
+   "T_A": 1,
+   "T_B": 5,
+   "T_best_heuristic": 3,
+   "T_final": 6
+  },
+  "fallback": {
+   "n": 16,
+   "no_fallback": 9,
+   "fallback_used": 7,
+   "reasons": {
+    "candidate_invalid": 2,
+    "not_improved": 5
+   }
+  },
+  "engineering_failure_reasons_all_evaluated": {
+   "invalid_candidate": 2
+  },
+  "original_solve_termination": {
+   "deterministic_limit": 14,
+   "not_limited": 2
+  },
+  "budget_cost_when_both_optimal": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "max_solver_wall_s": 2.0011,
+  "max_end_to_end_s": 2.0101,
+  "mean_improvement_per_job_by_factor": {
+   "size": {
+    "medium": {
+     "n": 8,
+     "mean_improvement_per_job": 4.335938
+    },
+    "small": {
+     "n": 8,
+     "mean_improvement_per_job": 2.078125
+    }
+   },
+   "flexibility": {
+    "high": {
+     "n": 8,
+     "mean_improvement_per_job": 0.710938
+    },
+    "low": {
+     "n": 8,
+     "mean_improvement_per_job": 5.703125
+    }
+   },
+   "outage_level": {
+    "long": {
+     "n": 8,
+     "mean_improvement_per_job": 5.71875
+    },
+    "short": {
+     "n": 8,
+     "mean_improvement_per_job": 0.695312
+    }
+   },
+   "due_profile": {
+    "standard": {
+     "n": 8,
+     "mean_improvement_per_job": 2.859375
+    },
+    "tight": {
+     "n": 8,
+     "mean_improvement_per_job": 3.554688
+    }
+   }
+  },
+  "improvement_by_selected_heuristic": {
+   "label": "EXPLORATORY AND DESCRIPTIVE; not a success criterion and not used to select configurations",
+   "A": {
+    "n": 10,
+    "mean_improvement_per_job": 3.6,
+    "median_improvement_per_job": 0.5625,
+    "n_strict_improvement": 5,
+    "n_tie": 5
+   },
+   "B": {
+    "n": 6,
+    "mean_improvement_per_job": 2.552083,
+    "median_improvement_per_job": 0.75,
+    "n_strict_improvement": 4,
+    "n_tie": 2
+   }
+  }
+ },
+ "stress": {
+  "role": "descriptive only; never pooled with dev",
+  "accounting": {
+   "planned": 4,
+   "generated": 4,
+   "generation_failed": 0,
+   "evaluation_attempted": 4,
+   "evaluation_attempted_of_which_inferred": 0,
+   "evaluated_successfully": 4,
+   "evaluation_failed": 0,
+   "missing_or_unaccounted": 0,
+   "not_started_or_not_reached": 0,
+   "engineering_failures": 0,
+   "scenarios_with_invalid_schedule": 0,
+   "status_counts": {
+    "evaluated_valid": 4,
+    "integrity_failure": 0,
+    "generation_failed": 0,
+    "generation_not_started": 0,
+    "generation_interrupted": 0,
+    "generation_not_reached": 0,
+    "evaluation_not_started": 0,
+    "evaluation_interrupted": 0,
+    "evaluation_not_reached": 0,
+    "incomplete_evaluation_evidence": 0,
+    "missing_evidence": 0,
+    "contradictory_evidence": 0
+   }
+  },
+  "n_observations": 4,
+  "paired_improvement_per_job_vs_best_admissible_heuristic": {
+   "n": 4,
+   "n_planned": 4,
+   "complete": true,
+   "mean": 8.729167,
+   "sd": 11.022993,
+   "df": 3,
+   "t_critical": 3.182,
+   "ci95": [
+    -8.808415,
+    26.266748
+   ],
+   "estimability": "estimable",
+   "note": null
+  },
+  "paired_improvement_per_job_vs_A_NOT_EVIDENCE": {
+   "n": 4,
+   "n_planned": 4,
+   "complete": true,
+   "mean": 18.927083,
+   "sd": 19.594925,
+   "df": 3,
+   "t_critical": 3.182,
+   "ci95": [
+    -12.248442,
+    50.102609
+   ],
+   "estimability": "estimable",
+   "note": null
+  },
+  "engineering_failure_ids_inside_statistics": [],
+  "n_cpsat_strictly_better_than_best_heuristic": 3,
+  "n_heuristic_matches_final": 1,
+  "n_heuristic_matches_and_cpsat_optimal": 0,
+  "n_B_admissible": 1,
+  "n_best_heuristic_B": 1,
+  "B_over_budget_ratio": {
+   "n": 4,
+   "min": 0.552,
+   "max": 1.303,
+   "median": 1.189
+  },
+  "n_cpsat_optimal_within_2s": 3,
+  "solver_status_counts": {
+   "FEASIBLE": 1,
+   "OPTIMAL": 3
+  },
+  "solver_incumbent_relative_gap": {
+   "subject": "CP-SAT incumbent, not the final fallback-protected schedule",
+   "convention": "(objective - best_bound) / max(1, |objective|), minimisation",
+   "status_counts": {
+    "gap_available": 1,
+    "proven_optimal": 3
+   },
+   "n_unproven_with_gap": 1,
+   "max": 0.890263,
+   "mean": 0.890263
+  },
+  "n_zero_tardiness": {
+   "T_A": 0,
+   "T_B": 1,
+   "T_best_heuristic": 0,
+   "T_final": 2
+  },
+  "fallback": {
+   "n": 4,
+   "no_fallback": 3,
+   "fallback_used": 1,
+   "reasons": {
+    "not_improved": 1
+   }
+  },
+  "engineering_failure_reasons_all_evaluated": {},
+  "original_solve_termination": {
+   "confirmed_wall_cap": 2,
+   "deterministic_limit": 2
+  },
+  "budget_cost_when_both_optimal": [
+   0,
+   0,
+   0
+  ],
+  "max_solver_wall_s": 2.0008,
+  "max_end_to_end_s": 2.0085,
+  "mean_improvement_per_job_by_factor": {
+   "size": {
+    "large": {
+     "n": 4,
+     "mean_improvement_per_job": 8.729167
+    }
+   },
+   "flexibility": {
+    "high": {
+     "n": 2,
+     "mean_improvement_per_job": 15.916667
+    },
+    "low": {
+     "n": 2,
+     "mean_improvement_per_job": 1.541667
+    }
+   },
+   "outage_level": {
+    "long": {
+     "n": 2,
+     "mean_improvement_per_job": 13.875
+    },
+    "short": {
+     "n": 2,
+     "mean_improvement_per_job": 3.583333
+    }
+   },
+   "due_profile": {
+    "standard": {
+     "n": 4,
+     "mean_improvement_per_job": 8.729167
+    }
+   }
+  },
+  "improvement_by_selected_heuristic": {
+   "label": "EXPLORATORY AND DESCRIPTIVE; not a success criterion and not used to select configurations",
+   "A": {
+    "n": 3,
+    "mean_improvement_per_job": 10.611111,
+    "median_improvement_per_job": 7.166667,
+    "n_strict_improvement": 2,
+    "n_tie": 1
+   },
+   "B": {
+    "n": 1,
+    "mean_improvement_per_job": 3.083333,
+    "median_improvement_per_job": 3.083333,
+    "n_strict_improvement": 1,
+    "n_tie": 0
+   }
+  }
+ },
+ "generation_resources": {
+  "returncode": 0,
+  "abort": null,
+  "abort_level": null,
+  "wall_s": 124.001,
+  "target_interval_s": 0.05,
+  "n_samples": 2480,
+  "missed_deadlines": 0,
+  "median_interval_s": 0.05,
+  "max_interval_s": 0.0508,
+  "p95_interval_s": 0.0504,
+  "median_probe_s": 0.00778,
+  "max_probe_s": 0.02487,
+  "supervisor_rss_mib_end": 20.8,
+  "peak_worker_tree_rss_mib": 112.55,
+  "min_available_gib": 3.0077
+ },
+ "evaluation_resources": {
+  "returncode": 0,
+  "abort": null,
+  "abort_level": null,
+  "wall_s": 18.151,
+  "target_interval_s": 0.05,
+  "n_samples": 363,
+  "missed_deadlines": 0,
+  "median_interval_s": 0.05,
+  "max_interval_s": 0.0512,
+  "p95_interval_s": 0.0504,
+  "median_probe_s": 0.00847,
+  "max_probe_s": 0.02268,
+  "supervisor_rss_mib_end": 19.7,
+  "peak_worker_tree_rss_mib": 96.82,
+  "min_available_gib": 3.0643
+ }
+}
+EVIDENCE complete | VALIDATION pass_for_checked_results (20/20 planned scenarios checked) | EXECUTION completed_with_failures | exit 4
+== exit 4 at 2026-12-29T17:54:38-05:00
+Final exit code: 4

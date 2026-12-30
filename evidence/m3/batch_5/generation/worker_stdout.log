@@ -1,0 +1,16 @@
+{"id": "ho_86_r5_small_high_long_standard", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 0, "orig_makespan": 91, "outage": {"machine": "M4", "start": 41, "end": 68}, "wall_s": 5.542}
+{"id": "ho_94_r5_medium_high_long_standard", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 0, "orig_makespan": 201, "outage": {"machine": "M4", "start": 79, "end": 139}, "wall_s": 9.291}
+{"id": "ho_87_r5_small_high_long_tight", "ok": true, "orig_status": "OPTIMAL", "orig_tardiness": 0, "orig_makespan": 105, "outage": {"machine": "M3", "start": 49, "end": 81}, "wall_s": 6.059}
+{"id": "ho_81_r5_small_low_short_tight", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 94, "orig_makespan": 126, "outage": {"machine": "M1", "start": 32, "end": 45}, "wall_s": 3.822}
+{"id": "ho_88_r5_medium_low_short_standard", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 0, "orig_makespan": 247, "outage": {"machine": "M4", "start": 52, "end": 77}, "wall_s": 5.677}
+{"id": "ho_83_r5_small_low_long_tight", "ok": true, "orig_status": "OPTIMAL", "orig_tardiness": 39, "orig_makespan": 129, "outage": {"machine": "M4", "start": 64, "end": 103}, "wall_s": 1.506}
+{"id": "ho_85_r5_small_high_short_tight", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 4, "orig_makespan": 98, "outage": {"machine": "M3", "start": 20, "end": 30}, "wall_s": 7.341}
+{"id": "ho_89_r5_medium_low_short_tight", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 654, "orig_makespan": 271, "outage": {"machine": "M5", "start": 106, "end": 133}, "wall_s": 4.597}
+{"id": "ho_90_r5_medium_low_long_standard", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 0, "orig_makespan": 190, "outage": {"machine": "M3", "start": 72, "end": 129}, "wall_s": 5.782}
+{"id": "ho_91_r5_medium_low_long_tight", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 412, "orig_makespan": 226, "outage": {"machine": "M6", "start": 90, "end": 158}, "wall_s": 4.288}
+{"id": "ho_84_r5_small_high_short_standard", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 0, "orig_makespan": 106, "outage": {"machine": "M4", "start": 28, "end": 39}, "wall_s": 4.483}
+{"id": "ho_82_r5_small_low_long_standard", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 0, "orig_makespan": 106, "outage": {"machine": "M2", "start": 28, "end": 60}, "wall_s": 4.054}
+{"id": "ho_92_r5_medium_high_short_standard", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 0, "orig_makespan": 222, "outage": {"machine": "M5", "start": 45, "end": 67}, "wall_s": 7.521}
+{"id": "ho_93_r5_medium_high_short_tight", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 305, "orig_makespan": 225, "outage": {"machine": "M3", "start": 82, "end": 104}, "wall_s": 5.936}
+{"id": "ho_95_r5_medium_high_long_tight", "ok": true, "orig_status": "FEASIBLE", "orig_tardiness": 547, "orig_makespan": 276, "outage": {"machine": "M1", "start": 108, "end": 191}, "wall_s": 6.077}
+{"id": "ho_80_r5_small_low_short_standard", "ok": true, "orig_status": "OPTIMAL", "orig_tardiness": 0, "orig_makespan": 119, "outage": {"machine": "M1", "start": 46, "end": 58}, "wall_s": 0.757}

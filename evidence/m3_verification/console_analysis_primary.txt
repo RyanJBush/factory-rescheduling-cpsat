@@ -1,0 +1,44 @@
+{
+ "label": "MILESTONE 3 HELD-OUT RESULT",
+ "assessment": {
+  "1_execution": "completed",
+  "2_evidence": "complete",
+  "3_schedule_validity": {
+   "planned": 96,
+   "valid_pairs": 96,
+   "status_counts": {
+    "evaluated_valid": 96
+   },
+   "not_in_statistics": {},
+   "configurations_without_valid_pair": []
+  },
+  "4_estimability": "estimable",
+  "5_success_criterion": {
+   "verdict": "met",
+   "criterion_1_mean_at_least_1": true,
+   "criterion_2_lower_end_above_0": true,
+   "n_valid_pairs": 96,
+   "n_planned": 96,
+   "evidence_ok": true,
+   "supplementary_lower_end_at_least_1": true
+  }
+ },
+ "primary": {
+  "method": "pooled Student t",
+  "n": 96,
+  "n_planned": 96,
+  "complete": true,
+  "mean": 4.751302083333333,
+  "sd": 5.571359585311086,
+  "se": 0.568624506565677,
+  "df": 95,
+  "t_critical": 1.9852510035054798,
+  "ci95": [
+   3.6224397110560145,
+   5.880164455610652
+  ],
+  "estimability": "estimable",
+  "note": null
+ },
+ "exit_code": 0
+}

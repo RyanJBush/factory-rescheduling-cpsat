@@ -1,0 +1,24 @@
+os Windows 11 10.0.26100
+python 3.12.5
+logical cpus 24 physical 16
+processor Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+total RAM GiB 15.71
+
+pip freeze:
+absl-py==2.5.1
+colorama==0.4.6
+immutabledict==4.3.1
+iniconfig==2.3.1
+numpy==2.5.5
+ortools==9.15.6755
+packaging==26.4
+pandas==3.1.2
+pluggy==1.7.0
+protobuf==6.33.6
+psutil==7.2.2
+Pygments==2.21.0
+pytest==9.2.0
+python-dateutil==4.0.0
+typing_extensions==4.16.0
+tzdata==2026.6
+

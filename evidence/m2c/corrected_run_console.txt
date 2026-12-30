@@ -1,0 +1,5 @@
+Available RAM 3.485 GiB (need 3.0); free disk 306.24 GiB (need 2.0)
+PRECONDITIONS OK; objective claim rule in code: returned_variables
+Available RAM 3.5 GiB (need 3.0); free disk 306.24 GiB (need 2.0)
+{"phase": "evaluate", "returncode": 0, "abort": null, "wall_s": 17.65, "sampling": {"target_interval_s": 0.05, "n_samples": 353, "missed_deadlines": 0, "median_interval_s": 0.05, "max_interval_s": 0.0526, "p95_interval_s": 0.0504, "median_probe_s": 0.00637, "max_probe_s": 0.01343, "supervisor_rss_mib_end": 81.1, "peak_worker_tree_rss_mib": 97.53, "min_available_gib": 3.4408}}
+exit 0

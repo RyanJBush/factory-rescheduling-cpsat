@@ -1,0 +1,139 @@
+{
+  "refused": false,
+  "pre": {
+    "available_ram_gib": 3.06,
+    "total_ram_gib": 15.711,
+    "ram_percent_used": 80.5,
+    "free_disk_gib": 308.67,
+    "logical_cpus": 24,
+    "timestamp": 1797048968.9830542
+  },
+  "post": {
+    "available_ram_gib": 3.165,
+    "total_ram_gib": 15.711,
+    "ram_percent_used": 79.9,
+    "free_disk_gib": 308.67,
+    "logical_cpus": 24,
+    "timestamp": 1797049012.2617517
+  },
+  "generation_wall_s": 43.28,
+  "resources": {
+    "n": 388,
+    "peak_tree_rss_mib": 101.4,
+    "min_available_ram_gib": 2.985
+  },
+  "scenarios": [
+    {
+      "id": "pilot_01_small_low_short",
+      "seed": 20261211,
+      "orig_status": "FEASIBLE",
+      "orig_solver_s": 3.573,
+      "orig_det_time": 2.0000075350909965,
+      "orig_tardiness": 0,
+      "orig_makespan": 120,
+      "outage": {
+        "machine": "M2",
+        "start": 45,
+        "end": 57
+      }
+    },
+    {
+      "id": "pilot_02_small_low_long",
+      "seed": 20262211,
+      "orig_status": "OPTIMAL",
+      "orig_solver_s": 3.085,
+      "orig_det_time": 1.63841474072839,
+      "orig_tardiness": 0,
+      "orig_makespan": 133,
+      "outage": {
+        "machine": "M1",
+        "start": 41,
+        "end": 81
+      }
+    },
+    {
+      "id": "pilot_03_small_high_short",
+      "seed": 20263211,
+      "orig_status": "FEASIBLE",
+      "orig_solver_s": 4.612,
+      "orig_det_time": 2.0081704280487718,
+      "orig_tardiness": 0,
+      "orig_makespan": 106,
+      "outage": {
+        "machine": "M2",
+        "start": 26,
+        "end": 37
+      }
+    },
+    {
+      "id": "pilot_04_small_high_long",
+      "seed": 20264211,
+      "orig_status": "FEASIBLE",
+      "orig_solver_s": 5.074,
+      "orig_det_time": 2.0001890357172267,
+      "orig_tardiness": 0,
+      "orig_makespan": 92,
+      "outage": {
+        "machine": "M1",
+        "start": 25,
+        "end": 53
+      }
+    },
+    {
+      "id": "pilot_05_medium_low_short",
+      "seed": 20265211,
+      "orig_status": "FEASIBLE",
+      "orig_solver_s": 6.372,
+      "orig_det_time": 2.000052127507858,
+      "orig_tardiness": 0,
+      "orig_makespan": 237,
+      "outage": {
+        "machine": "M1",
+        "start": 78,
+        "end": 102
+      }
+    },
+    {
+      "id": "pilot_06_medium_low_long",
+      "seed": 20266211,
+      "orig_status": "FEASIBLE",
+      "orig_solver_s": 5.64,
+      "orig_det_time": 2.036983326353896,
+      "orig_tardiness": 0,
+      "orig_makespan": 214,
+      "outage": {
+        "machine": "M6",
+        "start": 48,
+        "end": 112
+      }
+    },
+    {
+      "id": "pilot_07_medium_high_short",
+      "seed": 20267211,
+      "orig_status": "FEASIBLE",
+      "orig_solver_s": 7.246,
+      "orig_det_time": 2.000093315122698,
+      "orig_tardiness": 0,
+      "orig_makespan": 244,
+      "outage": {
+        "machine": "M4",
+        "start": 63,
+        "end": 87
+      }
+    },
+    {
+      "id": "pilot_08_medium_high_long",
+      "seed": 20268211,
+      "orig_status": "FEASIBLE",
+      "orig_solver_s": 7.64,
+      "orig_det_time": 2.0000875634628583,
+      "orig_tardiness": 0,
+      "orig_makespan": 226,
+      "outage": {
+        "machine": "M1",
+        "start": 58,
+        "end": 126
+      }
+    }
+  ]
+}

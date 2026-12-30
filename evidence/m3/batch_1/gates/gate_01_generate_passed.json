@@ -1,0 +1,79 @@
+{
+ "phase": "generate",
+ "batch": 1,
+ "attempt": 1,
+ "note": null,
+ "reviewed_commit": "f0eeb1404be6f4ff3260d620daac0f69378b9752",
+ "manifest_sha256": "d92b184b2778422034b5f5f1653aa7c7c3eb64ec2dc401f199f68144c61fbabd",
+ "protocol_sha256": "4a416d21aabf2b8a5a7287f3c318f5bcc4676583ccf954050dd28cc15c4e0af3",
+ "kind": "official",
+ "scenario_ids": [
+  "ho_17_r1_small_low_short_tight",
+  "ho_18_r1_small_low_long_standard",
+  "ho_31_r1_medium_high_long_tight",
+  "ho_24_r1_medium_low_short_standard",
+  "ho_16_r1_small_low_short_standard",
+  "ho_23_r1_small_high_long_tight",
+  "ho_19_r1_small_low_long_tight",
+  "ho_29_r1_medium_high_short_tight",
+  "ho_27_r1_medium_low_long_tight",
+  "ho_21_r1_small_high_short_tight",
+  "ho_22_r1_small_high_long_standard",
+  "ho_28_r1_medium_high_short_standard",
+  "ho_25_r1_medium_low_short_tight",
+  "ho_20_r1_small_high_short_standard",
+  "ho_30_r1_medium_high_long_standard",
+  "ho_26_r1_medium_low_long_standard"
+ ],
+ "parameters": {
+  "rescheduling": {
+   "time_limit_s": 2.0,
+   "workers": 1,
+   "seed": 12345,
+   "tardiness_formulation": "exact",
+   "objective_claim": "returned_variables",
+   "heuristics": [
+    "A",
+    "B"
+   ]
+  },
+  "original_schedule": {
+   "deterministic_limit": 2.0,
+   "wall_cap_s": 10.0,
+   "seed": 12345,
+   "workers": 1,
+   "objective": "lexicographic",
+   "tardiness_formulation": "exact"
+  },
+  "resource_policy": {
+   "ENTRY_MIN_AVAILABLE_GIB": 3.0,
+   "ENTRY_MIN_DISK_GIB": 2.0,
+   "PRECAUTION_MIN_AVAILABLE_GIB": 2.25,
+   "HARD_MIN_AVAILABLE_GIB": 2.0,
+   "PRECAUTION_MAX_RSS_MIB": 512,
+   "HARD_MAX_RSS_MIB": 1024,
+   "SAMPLE_INTERVAL_S": 0.05,
+   "SUPERVISORY_TIMEOUT_S": 120.0,
+   "SOLVER_WORKERS": 1,
+   "SOLVER_SEED": 12345,
+   "SOLVER_TIME_LIMIT_S": 2.0
+  },
+  "generation_timeout_s": 600.0,
+  "evaluation_timeout_s": 240.0
+ },
+ "earlier_refusals": [],
+ "measured": {
+  "available_ram_bytes": 3479724032,
+  "free_disk_bytes": 327081312256,
+  "available_ram_gib": 3.241,
+  "total_ram_gib": 15.711,
+  "ram_percent_used": 79.4,
+  "free_disk_gib": 304.62,
+  "logical_cpus": 24,
+  "timestamp": 1798591269.1069806
+ },
+ "comparison": "raw bytes vs threshold * 2**30",
+ "ram_ok": true,
+ "disk_ok": true,
+ "passed": true
+}

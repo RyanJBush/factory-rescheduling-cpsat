@@ -1,0 +1,97 @@
+{
+ "inconsistencies": [],
+ "files_hashed": {
+  "primary": 265,
+  "repeat": 21
+ },
+ "n_planned": 96,
+ "n_valid": 96,
+ "missing": [],
+ "verdict": "met",
+ "mean_low_high": {
+  "pooled": [
+   4.751302083333333,
+   3.6224397110458746,
+   5.8801644556207915
+  ],
+  "stratified": [
+   4.751302083333333,
+   3.832512428142761,
+   5.6700917385239045
+  ],
+  "bootstrap_other_generator": [
+   4.751302083333333,
+   3.9602864583333335,
+   5.581380208333333
+  ],
+  "strict_raw_objective_policy": [
+   4.615885416666667,
+   3.485637666103875,
+   5.746133167229459
+  ],
+  "without_largest_gain": [
+   4.472368421052631,
+   3.4781109790650016,
+   5.466625863040261
+  ],
+  "without_three_largest_gains": [
+   4.09744623655914,
+   3.239681923372031,
+   4.955210549746249
+  ],
+  "without_engineering_failures": [
+   4.751302083333333,
+   3.6224397110458746,
+   5.8801644556207915
+  ],
+  "without_invalid_baseline_b": [
+   4.751302083333333,
+   3.6224397110458746,
+   5.8801644556207915
+  ]
+ },
+ "median": 2.625,
+ "sd": 5.571359585311086,
+ "min": 0.0,
+ "max": 31.25,
+ "n_improved": 82,
+ "n_tied": 14,
+ "n_at_least_1": 71,
+ "status": {
+  "OPTIMAL": 73,
+  "FEASIBLE": 23
+ },
+ "exceptions": [
+  "ho_27_r1_medium_low_long_tight",
+  "ho_95_r5_medium_high_long_tight"
+ ],
+ "original_exceptions": [
+  "ho_09_r0_medium_low_short_tight",
+  "ho_15_r0_medium_high_long_tight",
+  "ho_25_r1_medium_low_short_tight",
+  "ho_29_r1_medium_high_short_tight",
+  "ho_59_r3_medium_low_long_tight",
+  "ho_61_r3_medium_high_short_tight",
+  "ho_79_r4_medium_high_long_tight",
+  "ho_89_r5_medium_low_short_tight"
+ ],
+ "engineering_failures": [],
+ "diagnostic_problems": [],
+ "heuristics_rerun_and_compared": true,
+ "optimizer_loaded": false,
+ "timing_repeat": {
+  "n": 16,
+  "identical_candidates": 15,
+  "identical_final_schedules": 15,
+  "mean_absolute_difference": 0.00390625,
+  "median_absolute_difference": 0.0,
+  "max_absolute_difference": 0.0625,
+  "T_final_differences": {
+   "ho_11_r0_medium_low_long_tight": -1
+  },
+  "status_changes": [],
+  "selection_changes": [],
+  "exception_changes": [],
+  "heuristic_changes": []
+ }
+}

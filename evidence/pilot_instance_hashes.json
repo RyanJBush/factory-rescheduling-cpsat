@@ -1,0 +1,13 @@
+{
+  "recorded_at_commit": "e6d1393",
+  "sha256": {
+    "pilot_01_small_low_short.json": "9ed14f62665025152165d91a6d91a3d9ac3d8d501b514dfbd6625d0b954faffe",
+    "pilot_02_small_low_long.json": "a4048e6370d3bb33b7f995daea3c9d2099e018ab36691989765eb131e06d6cb2",
+    "pilot_03_small_high_short.json": "392d1f32314f72aa4c667bc5a63bf3c4607b3bbd2d080560d6db2c1e85b65780",
+    "pilot_04_small_high_long.json": "bf53db95c78df60f1e3f88e90780afda98aecb0cd63602dc6a615f36d88a7935",
+    "pilot_05_medium_low_short.json": "4b67ae57ca892d682502f2bb4a6b149565f9727aad0137f7ec31e63cc8c078df",
+    "pilot_06_medium_low_long.json": "fbb89e6455a666bf200397aff780c8a1da16d6a0d493867857bb46e8e3af91c1",
+    "pilot_07_medium_high_short.json": "d541c449cfacaa99b79aa40201bdda58a00d89d42a9d2a136195a9ede1e26151",
+    "pilot_08_medium_high_long.json": "3eeeb8fc1bfab5942098ccedef8fedfd9534976db50fbe7dccbff938efef0630"
+  }
+}

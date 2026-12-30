@@ -1,0 +1,38 @@
+{
+ "label": "TIMING VARIABILITY; SEPARATE FROM THE PRIMARY RESULT, NEVER POOLED",
+ "n_planned": 16,
+ "n_compared": 16,
+ "not_compared": [],
+ "n_different_T_final": 1,
+ "status_changes": [],
+ "acceptance_changes": [],
+ "discrepancy_changes": [],
+ "heuristic_changes_must_be_empty": [],
+ "share_identical_candidate_schedules": 0.9375,
+ "absolute_difference_improvement_per_job": {
+  "median": 0.0,
+  "max": 0.0625
+ },
+ "absolute_difference_end_to_end_s": {
+  "n": 16,
+  "median": 0.00030000000000000003,
+  "max": 0.0176
+ },
+ "integrity_issues": [],
+ "resources": {
+  "steps": {
+   "batch_0/generation": {
+    "wall_s": 76.751,
+    "peak_worker_tree_rss_mib": 103.32,
+    "min_available_gib": 2.8549
+   },
+   "batch_0/evaluation": {
+    "wall_s": 13.951,
+    "peak_worker_tree_rss_mib": 97.68,
+    "min_available_gib": 3.0202
+   }
+  },
+  "total_wall_s": 90.7
+ },
+ "exit_code": 0
+}

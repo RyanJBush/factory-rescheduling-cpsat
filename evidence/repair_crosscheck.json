@@ -1,0 +1,88 @@
+{
+  "note": "Solver-free repair cross-check; not the official pilot (pilot blocked at entry gate).",
+  "all_agree": true,
+  "all_repairs_valid": true,
+  "total_repair_tardiness": 1079,
+  "rows": [
+    {
+      "id": "pilot_01",
+      "repair_valid": true,
+      "repair_tardiness": 50,
+      "d_max": 274,
+      "reviewer_tardiness": 50,
+      "reviewer_d_max": 274,
+      "agree": true,
+      "n_reschedulable": 12
+    },
+    {
+      "id": "pilot_02",
+      "repair_valid": true,
+      "repair_tardiness": 141,
+      "d_max": 500,
+      "reviewer_tardiness": 141,
+      "reviewer_d_max": 500,
+      "agree": true,
+      "n_reschedulable": 14
+    },
+    {
+      "id": "pilot_03",
+      "repair_valid": true,
+      "repair_tardiness": 0,
+      "d_max": 110,
+      "reviewer_tardiness": 0,
+      "reviewer_d_max": 110,
+      "agree": true,
+      "n_reschedulable": 14
+    },
+    {
+      "id": "pilot_04",
+      "repair_valid": true,
+      "repair_tardiness": 15,
+      "d_max": 124,
+      "reviewer_tardiness": 15,
+      "reviewer_d_max": 124,
+      "agree": true,
+      "n_reschedulable": 12
+    },
+    {
+      "id": "pilot_05",
+      "repair_valid": true,
+      "repair_tardiness": 102,
+      "d_max": 304,
+      "reviewer_tardiness": 102,
+      "reviewer_d_max": 304,
+      "agree": true,
+      "n_reschedulable": 35
+    },
+    {
+      "id": "pilot_06",
+      "repair_valid": true,
+      "repair_tardiness": 561,
+      "d_max": 1677,
+      "reviewer_tardiness": 561,
+      "reviewer_d_max": 1677,
+      "agree": true,
+      "n_reschedulable": 42
+    },
+    {
+      "id": "pilot_07",
+      "repair_valid": true,
+      "repair_tardiness": 27,
+      "d_max": 323,
+      "reviewer_tardiness": 27,
+      "reviewer_d_max": 323,
+      "agree": true,
+      "n_reschedulable": 36
+    },
+    {
+      "id": "pilot_08",
+      "repair_valid": true,
+      "repair_tardiness": 183,
+      "d_max": 1386,
+      "reviewer_tardiness": 183,
+      "reviewer_d_max": 1386,
+      "agree": true,
+      "n_reschedulable": 41
+    }
+  ]
+}

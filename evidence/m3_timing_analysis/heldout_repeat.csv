@@ -1,0 +1,17 @@
+id,k,T_final_primary,T_final_repeat,difference_T_final,difference_improvement_per_job,status_primary,status_repeat,accepted_primary,accepted_repeat,discrepancy_primary,discrepancy_repeat,end_to_end_s_primary,end_to_end_s_repeat,difference_end_to_end_s,same_candidate_schedule,same_heuristics_and_budget
+ho_00_r0_small_low_short_standard,0,0,0,0,0.0,OPTIMAL,OPTIMAL,False,False,0,0,0.0099,0.0103,0.0004,True,True
+ho_01_r0_small_low_short_tight,1,65,65,0,0.0,OPTIMAL,OPTIMAL,False,False,0,0,0.0042,0.0043,0.0001,True,True
+ho_02_r0_small_low_long_standard,2,7,7,0,0.0,OPTIMAL,OPTIMAL,True,True,0,0,0.0061,0.0057,-0.0004,True,True
+ho_03_r0_small_low_long_tight,3,70,70,0,0.0,OPTIMAL,OPTIMAL,True,True,0,0,0.0178,0.0177,-0.0001,True,True
+ho_04_r0_small_high_short_standard,4,0,0,0,0.0,OPTIMAL,OPTIMAL,False,False,0,0,0.0114,0.0114,0.0,True,True
+ho_05_r0_small_high_short_tight,5,71,71,0,0.0,OPTIMAL,OPTIMAL,True,True,0,0,0.0403,0.0404,0.0001,True,True
+ho_06_r0_small_high_long_standard,6,0,0,0,0.0,OPTIMAL,OPTIMAL,True,True,0,0,0.01,0.0101,0.0001,True,True
+ho_07_r0_small_high_long_tight,7,47,47,0,0.0,OPTIMAL,OPTIMAL,True,True,0,0,0.2711,0.2744,0.0033,True,True
+ho_08_r0_medium_low_short_standard,8,0,0,0,0.0,OPTIMAL,OPTIMAL,True,True,0,0,0.0905,0.0729,-0.0176,True,True
+ho_09_r0_medium_low_short_tight,9,471,471,0,0.0,OPTIMAL,OPTIMAL,True,True,0,0,0.0216,0.0216,0.0,True,True
+ho_10_r0_medium_low_long_standard,10,208,208,0,0.0,OPTIMAL,OPTIMAL,True,True,0,0,0.1544,0.1557,0.0013,True,True
+ho_11_r0_medium_low_long_tight,11,618,617,-1,0.0625,FEASIBLE,FEASIBLE,True,True,0,0,2.0057,2.0056,-0.0001,False,True
+ho_12_r0_medium_high_short_standard,12,0,0,0,0.0,OPTIMAL,OPTIMAL,True,True,0,0,0.0679,0.0637,-0.0042,True,True
+ho_13_r0_medium_high_short_tight,13,435,435,0,0.0,FEASIBLE,FEASIBLE,True,True,0,0,2.0056,2.0061,0.0005,True,True
+ho_14_r0_medium_high_long_standard,14,0,0,0,0.0,OPTIMAL,OPTIMAL,True,True,0,0,0.0919,0.0929,0.001,True,True
+ho_15_r0_medium_high_long_tight,15,635,635,0,0.0,FEASIBLE,FEASIBLE,True,True,0,0,2.0163,2.0161,-0.0002,True,True

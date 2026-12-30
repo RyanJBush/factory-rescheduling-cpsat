@@ -1,0 +1,45 @@
+{
+  "scenario_id": "char_01_medium_high_long",
+  "timings_s": {
+    "imports_after_interpreter_start": 0.5531,
+    "pipeline_end_to_end": 0.0488,
+    "pipeline_call_wall": 0.0489,
+    "solver_wall": 0.0442,
+    "model_build": 0.0021
+  },
+  "solver": {
+    "status": "OPTIMAL",
+    "objective": 0,
+    "best_bound": 0,
+    "num_branches": 1498,
+    "num_conflicts": 55,
+    "params": {
+      "max_time_in_seconds": 2.0,
+      "num_workers": 1,
+      "random_seed": 12345,
+      "hint_provided": true
+    },
+    "horizon": 625,
+    "d_max": 432
+  },
+  "n_reschedulable": 21,
+  "repair_tardiness": 164,
+  "candidate_valid": true,
+  "candidate_tardiness": 0,
+  "fallback_used": false,
+  "fallback_reason": null,
+  "engineering_failure": false,
+  "engineering_failure_reason": null,
+  "final_valid": true,
+  "final_admissible": true,
+  "final_metrics": {
+    "total_tardiness": 0,
+    "average_tardiness": 0.0,
+    "stability": 185,
+    "reschedulable": 21,
+    "interrupted": 1,
+    "frozen": 5,
+    "completed": 38,
+    "makespan": 233
+  }
+}

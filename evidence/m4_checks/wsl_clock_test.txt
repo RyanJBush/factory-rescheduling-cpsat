@@ -1,0 +1,11 @@
+# Clock jumps in WSL and early solver stops (Ubuntu 24.04, WSL2, Python 3.12, OR-Tools 9.15.6755)
+# One small optimal instance solved repeatedly for 45 s with a 5 s limit; a parallel thread watched wall clock minus monotonic clock.
+8 jumps
+('OPTIMAL', 'no jump') 6761
+('UNKNOWN', 'clock jumped during solve') 3
+('OPTIMAL', 'clock jumped during solve') 6
+
+# Control: the test process got a clock without jumps (clock_gettime(REALTIME) = start value + monotonic time, steady_clock.c).
+clock jumps in 25 s: 0 with the steady clock, 10 without
+tests/test_tardiness_exact.py, 12 repeats, 4 in parallel: 12 of 12 passed with the steady clock.
+Without it, 2 of 12 repeats failed, and so did one test in 2 of 5 full runs of that file's part.

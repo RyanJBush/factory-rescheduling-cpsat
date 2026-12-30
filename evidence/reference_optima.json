@@ -1,0 +1,401 @@
+{
+  "all_agree": true,
+  "cases": {
+    "c02_idle_machine_outage": {
+      "U": [
+        "B3"
+      ],
+      "horizon": 10,
+      "d_max": 0,
+      "hand_expected": 0,
+      "budgeted": {
+        "brute_force_tardiness": 0,
+        "brute_force_wide_horizon_tardiness": 0,
+        "brute_force_feasible_leaves": 1,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "B3": [
+            "M2",
+            6
+          ]
+        },
+        "brute_force_stability": 0,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 0,
+        "cpsat_bound": 0,
+        "cpsat_stability": 0,
+        "agree": true
+      },
+      "unbudgeted": {
+        "brute_force_tardiness": 0,
+        "brute_force_wide_horizon_tardiness": 0,
+        "brute_force_feasible_leaves": 5,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "B3": [
+            "M2",
+            6
+          ]
+        },
+        "brute_force_stability": 0,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 0,
+        "cpsat_bound": 0,
+        "cpsat_stability": 0,
+        "agree": true
+      },
+      "budget_binding": false
+    },
+    "c03_interrupt_no_alternative_downstream": {
+      "U": [
+        "A1",
+        "A2"
+      ],
+      "horizon": 13,
+      "d_max": 12,
+      "hand_expected": 6,
+      "budgeted": {
+        "brute_force_tardiness": 6,
+        "brute_force_wide_horizon_tardiness": 6,
+        "brute_force_feasible_leaves": 1,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "A1": [
+            "M1",
+            6
+          ],
+          "A2": [
+            "M2",
+            10
+          ]
+        },
+        "brute_force_stability": 12,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 6,
+        "cpsat_bound": 6,
+        "cpsat_stability": 12,
+        "agree": true
+      },
+      "unbudgeted": {
+        "brute_force_tardiness": 6,
+        "brute_force_wide_horizon_tardiness": 6,
+        "brute_force_feasible_leaves": 10,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "A1": [
+            "M1",
+            6
+          ],
+          "A2": [
+            "M2",
+            10
+          ]
+        },
+        "brute_force_stability": 12,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 6,
+        "cpsat_bound": 6,
+        "cpsat_stability": 12,
+        "agree": true
+      },
+      "budget_binding": false
+    },
+    "c04_end_exactly_at_outage": {
+      "U": [
+        "A2"
+      ],
+      "horizon": 11,
+      "d_max": 0,
+      "hand_expected": 0,
+      "budgeted": {
+        "brute_force_tardiness": 0,
+        "brute_force_wide_horizon_tardiness": 0,
+        "brute_force_feasible_leaves": 1,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "A2": [
+            "M2",
+            5
+          ]
+        },
+        "brute_force_stability": 0,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 0,
+        "cpsat_bound": 0,
+        "cpsat_stability": 0,
+        "agree": true
+      },
+      "unbudgeted": {
+        "brute_force_tardiness": 0,
+        "brute_force_wide_horizon_tardiness": 0,
+        "brute_force_feasible_leaves": 7,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "A2": [
+            "M2",
+            5
+          ]
+        },
+        "brute_force_stability": 0,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 0,
+        "cpsat_bound": 0,
+        "cpsat_stability": 0,
+        "agree": true
+      },
+      "budget_binding": false
+    },
+    "c05_start_exactly_at_outage_reassign": {
+      "U": [
+        "B1"
+      ],
+      "horizon": 12,
+      "d_max": 3,
+      "hand_expected": 2,
+      "budgeted": {
+        "brute_force_tardiness": 2,
+        "brute_force_wide_horizon_tardiness": 2,
+        "brute_force_feasible_leaves": 5,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "B1": [
+            "M2",
+            3
+          ]
+        },
+        "brute_force_stability": 0,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 2,
+        "cpsat_bound": 2,
+        "cpsat_stability": 0,
+        "agree": true
+      },
+      "unbudgeted": {
+        "brute_force_tardiness": 2,
+        "brute_force_wide_horizon_tardiness": 2,
+        "brute_force_feasible_leaves": 17,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "B1": [
+            "M2",
+            3
+          ]
+        },
+        "brute_force_stability": 0,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 2,
+        "cpsat_bound": 2,
+        "cpsat_stability": 0,
+        "agree": true
+      },
+      "budget_binding": false
+    },
+    "c06_start_exactly_at_recovery": {
+      "U": [
+        "B1"
+      ],
+      "horizon": 9,
+      "d_max": 3,
+      "hand_expected": 3,
+      "budgeted": {
+        "brute_force_tardiness": 3,
+        "brute_force_wide_horizon_tardiness": 3,
+        "brute_force_feasible_leaves": 1,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "B1": [
+            "M1",
+            7
+          ]
+        },
+        "brute_force_stability": 3,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 3,
+        "cpsat_bound": 3,
+        "cpsat_stability": 3,
+        "agree": true
+      },
+      "unbudgeted": {
+        "brute_force_tardiness": 3,
+        "brute_force_wide_horizon_tardiness": 3,
+        "brute_force_feasible_leaves": 3,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "B1": [
+            "M1",
+            7
+          ]
+        },
+        "brute_force_stability": 3,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 3,
+        "cpsat_bound": 3,
+        "cpsat_stability": 3,
+        "agree": true
+      },
+      "budget_binding": false
+    },
+    "c07_frozen_healthy_inprogress_interrupt_reassign": {
+      "U": [
+        "B2"
+      ],
+      "horizon": 12,
+      "d_max": 5,
+      "hand_expected": 3,
+      "budgeted": {
+        "brute_force_tardiness": 3,
+        "brute_force_wide_horizon_tardiness": 3,
+        "brute_force_feasible_leaves": 4,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "B2": [
+            "M2",
+            6
+          ]
+        },
+        "brute_force_stability": 3,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 3,
+        "cpsat_bound": 3,
+        "cpsat_stability": 3,
+        "agree": true
+      },
+      "unbudgeted": {
+        "brute_force_tardiness": 3,
+        "brute_force_wide_horizon_tardiness": 3,
+        "brute_force_feasible_leaves": 12,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "B2": [
+            "M2",
+            6
+          ]
+        },
+        "brute_force_stability": 3,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 3,
+        "cpsat_bound": 3,
+        "cpsat_stability": 3,
+        "agree": true
+      },
+      "budget_binding": false
+    },
+    "c08_binding_stability_budget": {
+      "U": [
+        "A1",
+        "B1"
+      ],
+      "horizon": 19,
+      "d_max": 5,
+      "hand_expected": 7,
+      "budgeted": {
+        "brute_force_tardiness": 7,
+        "brute_force_wide_horizon_tardiness": 7,
+        "brute_force_feasible_leaves": 17,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "A1": [
+            "M2",
+            2
+          ],
+          "B1": [
+            "M2",
+            7
+          ]
+        },
+        "brute_force_stability": 5,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 7,
+        "cpsat_bound": 7,
+        "cpsat_stability": 5,
+        "agree": true
+      },
+      "unbudgeted": {
+        "brute_force_tardiness": 5,
+        "brute_force_wide_horizon_tardiness": 5,
+        "brute_force_feasible_leaves": 466,
+        "brute_force_s": 0.001,
+        "brute_force_argmin": {
+          "A1": [
+            "M1",
+            5
+          ],
+          "B1": [
+            "M2",
+            4
+          ]
+        },
+        "brute_force_stability": 11,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 5,
+        "cpsat_bound": 5,
+        "cpsat_stability": 13,
+        "agree": true
+      },
+      "budget_binding": true
+    },
+    "c09_three_op_bruteforce": {
+      "U": [
+        "A1",
+        "A2",
+        "B2"
+      ],
+      "horizon": 20,
+      "d_max": 16,
+      "hand_expected": 5,
+      "budgeted": {
+        "brute_force_tardiness": 5,
+        "brute_force_wide_horizon_tardiness": 5,
+        "brute_force_feasible_leaves": 7,
+        "brute_force_s": 0.0,
+        "brute_force_argmin": {
+          "A1": [
+            "M1",
+            8
+          ],
+          "A2": [
+            "M1",
+            12
+          ],
+          "B2": [
+            "M2",
+            5
+          ]
+        },
+        "brute_force_stability": 16,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 5,
+        "cpsat_bound": 5,
+        "cpsat_stability": 16,
+        "agree": true
+      },
+      "unbudgeted": {
+        "brute_force_tardiness": 5,
+        "brute_force_wide_horizon_tardiness": 5,
+        "brute_force_feasible_leaves": 3719,
+        "brute_force_s": 0.005,
+        "brute_force_argmin": {
+          "A1": [
+            "M1",
+            8
+          ],
+          "A2": [
+            "M1",
+            12
+          ],
+          "B2": [
+            "M2",
+            5
+          ]
+        },
+        "brute_force_stability": 16,
+        "cpsat_status": "OPTIMAL",
+        "cpsat_objective": 5,
+        "cpsat_bound": 5,
+        "cpsat_stability": 16,
+        "agree": true
+      },
+      "budget_binding": false
+    }
+  }
+}

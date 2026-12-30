@@ -1,0 +1,28 @@
+{
+ "phase": "generate",
+ "batch": 0,
+ "previous_record_sha256": "c76c3a6852b583d7cf4ca71296cbfed23f794627a53955607b3e9e483d2be8e2",
+ "sha256": {
+  "generation/resource_samples.csv": "398ce076eadecf86ab2cc04a842449e8754c972e5c29aaf61abaa1b7fa18393d",
+  "generation/supervision.json": "c1958174507b0d9b7fc7642d45309f42ffee3c02a357adfbe183464db33763c4",
+  "generation/worker_stdout.log": "93ad37a2062ca25d4b5519ef49c0adebf9d3c303338f4166f90d49ea8489f966",
+  "instances/generation_log.jsonl": "93ad37a2062ca25d4b5519ef49c0adebf9d3c303338f4166f90d49ea8489f966",
+  "instances/ho_00_r0_small_low_short_standard.json": "3a35bebb89635d7e37b86aaf84c26d17cdbc2fd5aa756144e00eafd4dfae177a",
+  "instances/ho_01_r0_small_low_short_tight.json": "964043e6b2102c9030fd3c71e41c12c0f4fa701fa366fbc5fc849583076ebfdf",
+  "instances/ho_02_r0_small_low_long_standard.json": "79c367d42b9fa73e0b409338e0aefe751c8d02600bc3b877975fccdfcf5e73ca",
+  "instances/ho_03_r0_small_low_long_tight.json": "9a0bf8f28365519175fe838b932c4b6b06f2e06223e09e6d0ee15fa5971ec482",
+  "instances/ho_04_r0_small_high_short_standard.json": "d14d181bd6ca185ecc61d366c920451bddc4e1c929028cd06b4a5c819f05c2de",
+  "instances/ho_05_r0_small_high_short_tight.json": "1502960ab4976ebe10288a5f8fccb844dafd7e672fd680d2cbd99d29526fdc56",
+  "instances/ho_06_r0_small_high_long_standard.json": "e3384760e601c590084edd8edfe8e59c5a531f02f6bd92615849e5aa20909058",
+  "instances/ho_07_r0_small_high_long_tight.json": "7f409d86d12d664ae9e221e5173b873a2b5d774716dc9f9ee5262b9abd7ceacd",
+  "instances/ho_08_r0_medium_low_short_standard.json": "0e250d277af1a824a6f70b9bf2265cc180dcf21a05837b75c040187c5e9e7773",
+  "instances/ho_09_r0_medium_low_short_tight.json": "a881b18ff86bc85ed3b7a094390d7e3f054308b147e9e908a9eaefe14cbc8fe5",
+  "instances/ho_10_r0_medium_low_long_standard.json": "f2d362ee3e498496df3cd87e0192634b969e9f9115721ae87a80c2f94f280d79",
+  "instances/ho_11_r0_medium_low_long_tight.json": "0c07f2f21bdc42823b1ad6f234321197dc300892a35426972093315a3ec83e31",
+  "instances/ho_12_r0_medium_high_short_standard.json": "911656092a5afc60f9107c1eae6c3168ecb215a2e19486015ac4556432b2ea1e",
+  "instances/ho_13_r0_medium_high_short_tight.json": "262362efe6ebfd3c095152afc45a69f7c255e4093acf0cb0098e487b77c0bc12",
+  "instances/ho_14_r0_medium_high_long_standard.json": "4fc36c367ac3786b62b957667ca293a9e87e9bdef9c0ecad31a39c5a5eb03a77",
+  "instances/ho_15_r0_medium_high_long_tight.json": "d47e48a0674e7e613b87d27968bff8aa376f6f8d6d58098d0b59489b203635a8",
+  "gates/gate_01_generate_passed.json": "409c79cc11c48a04bab6fd1b1abcae9d436b39727ec250cca79bbf6de8507beb"
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "note": "Planning aid for M3 only: resamples the 16 corrected DEVELOPMENT improvements. No solver, no instances. Not evidence.",
+ "bootstrap_draws": 20000,
+ "variants": {
+  "observed": {
+   "mean": 7.027,
+   "sd": 12.395,
+   "by_n": {
+    "32": {
+     "seeds_per_configuration": 2,
+     "P(mean>=1 and lower>0)": 0.998,
+     "P(lower>=1)": 0.952,
+     "median_half_width": 4.37,
+     "interval_coverage": 0.9
+    },
+    "48": {
+     "seeds_per_configuration": 3,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 0.998,
+     "median_half_width": 3.5,
+     "interval_coverage": 0.922
+    },
+    "64": {
+     "seeds_per_configuration": 4,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 3.01,
+     "interval_coverage": 0.927
+    },
+    "96": {
+     "seeds_per_configuration": 6,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 2.44,
+     "interval_coverage": 0.935
+    },
+    "128": {
+     "seeds_per_configuration": 8,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 2.1,
+     "interval_coverage": 0.941
+    },
+    "160": {
+     "seeds_per_configuration": 10,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 1.88,
+     "interval_coverage": 0.94
+    }
+   }
+  },
+  "without largest gain": {
+   "mean": 4.3,
+   "sd": 6.09,
+   "by_n": {
+    "32": {
+     "seeds_per_configuration": 2,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 0.938,
+     "median_half_width": 2.14,
+     "interval_coverage": 0.939
+    },
+    "48": {
+     "seeds_per_configuration": 3,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 0.995,
+     "median_half_width": 1.72,
+     "interval_coverage": 0.943
+    },
+    "64": {
+     "seeds_per_configuration": 4,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 1.48,
+     "interval_coverage": 0.948
+    },
+    "96": {
+     "seeds_per_configuration": 6,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 1.19,
+     "interval_coverage": 0.948
+    },
+    "128": {
+     "seeds_per_configuration": 8,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 1.03,
+     "interval_coverage": 0.945
+    },
+    "160": {
+     "seeds_per_configuration": 10,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 0.92,
+     "interval_coverage": 0.948
+    }
+   }
+  },
+  "without two largest": {
+   "mean": 3.424,
+   "sd": 5.249,
+   "by_n": {
+    "32": {
+     "seeds_per_configuration": 2,
+     "P(mean>=1 and lower>0)": 0.999,
+     "P(lower>=1)": 0.814,
+     "median_half_width": 1.85,
+     "interval_coverage": 0.936
+    },
+    "48": {
+     "seeds_per_configuration": 3,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 0.964,
+     "median_half_width": 1.48,
+     "interval_coverage": 0.944
+    },
+    "64": {
+     "seeds_per_configuration": 4,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 0.994,
+     "median_half_width": 1.27,
+     "interval_coverage": 0.942
+    },
+    "96": {
+     "seeds_per_configuration": 6,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 1.03,
+     "interval_coverage": 0.945
+    },
+    "128": {
+     "seeds_per_configuration": 8,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 0.89,
+     "interval_coverage": 0.947
+    },
+    "160": {
+     "seeds_per_configuration": 10,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 0.79,
+     "interval_coverage": 0.947
+    }
+   }
+  },
+  "all gains halved": {
+   "mean": 3.514,
+   "sd": 6.197,
+   "by_n": {
+    "32": {
+     "seeds_per_configuration": 2,
+     "P(mean>=1 and lower>0)": 0.996,
+     "P(lower>=1)": 0.726,
+     "median_half_width": 2.18,
+     "interval_coverage": 0.899
+    },
+    "48": {
+     "seeds_per_configuration": 3,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 0.941,
+     "median_half_width": 1.75,
+     "interval_coverage": 0.921
+    },
+    "64": {
+     "seeds_per_configuration": 4,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 0.988,
+     "median_half_width": 1.5,
+     "interval_coverage": 0.929
+    },
+    "96": {
+     "seeds_per_configuration": 6,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 1.22,
+     "interval_coverage": 0.935
+    },
+    "128": {
+     "seeds_per_configuration": 8,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 1.05,
+     "interval_coverage": 0.942
+    },
+    "160": {
+     "seeds_per_configuration": 10,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 0.94,
+     "interval_coverage": 0.944
+    }
+   }
+  },
+  "gains capped at 10": {
+   "mean": 3.691,
+   "sd": 4.473,
+   "by_n": {
+    "32": {
+     "seeds_per_configuration": 2,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 0.968,
+     "median_half_width": 1.58,
+     "interval_coverage": 0.945
+    },
+    "48": {
+     "seeds_per_configuration": 3,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 0.999,
+     "median_half_width": 1.27,
+     "interval_coverage": 0.948
+    },
+    "64": {
+     "seeds_per_configuration": 4,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 1.09,
+     "interval_coverage": 0.949
+    },
+    "96": {
+     "seeds_per_configuration": 6,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 0.88,
+     "interval_coverage": 0.947
+    },
+    "128": {
+     "seeds_per_configuration": 8,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 0.76,
+     "interval_coverage": 0.947
+    },
+    "160": {
+     "seeds_per_configuration": 10,
+     "P(mean>=1 and lower>0)": 1.0,
+     "P(lower>=1)": 1.0,
+     "median_half_width": 0.68,
+     "interval_coverage": 0.948
+    }
+   }
+  }
+ }
+}

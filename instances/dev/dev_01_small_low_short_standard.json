@@ -1,0 +1,427 @@
+{
+ "id": "dev_01_small_low_short_standard",
+ "generator_version": "m2",
+ "due_profile": "standard",
+ "original_objective": "lexicographic",
+ "tardiness_weight_K": 10513,
+ "generator_config": {
+  "size": "small",
+  "n_jobs": 8,
+  "n_ops": 3,
+  "n_machines": 4,
+  "flexibility": "low",
+  "flex_range": [
+   1,
+   2
+  ],
+  "outage_level": "short",
+  "outage_frac": 0.1,
+  "duration_range": [
+   5,
+   30
+  ],
+  "due_allowance": [
+   0.4,
+   1.0
+  ],
+  "outage_start_frac": [
+   0.2,
+   0.5
+  ]
+ },
+ "seed": 300000000,
+ "instance": {
+  "name": "dev_01_small_low_short_standard",
+  "machines": [
+   "M1",
+   "M2",
+   "M3",
+   "M4"
+  ],
+  "jobs": [
+   {
+    "id": "J1",
+    "due": 131,
+    "ops": [
+     {
+      "id": "J1.1",
+      "durations": {
+       "M4": 18
+      }
+     },
+     {
+      "id": "J1.2",
+      "durations": {
+       "M4": 12
+      }
+     },
+     {
+      "id": "J1.3",
+      "durations": {
+       "M2": 12
+      }
+     }
+    ]
+   },
+   {
+    "id": "J2",
+    "due": 151,
+    "ops": [
+     {
+      "id": "J2.1",
+      "durations": {
+       "M1": 24
+      }
+     },
+     {
+      "id": "J2.2",
+      "durations": {
+       "M1": 11,
+       "M3": 9
+      }
+     },
+     {
+      "id": "J2.3",
+      "durations": {
+       "M2": 14,
+       "M4": 17
+      }
+     }
+    ]
+   },
+   {
+    "id": "J3",
+    "due": 159,
+    "ops": [
+     {
+      "id": "J3.1",
+      "durations": {
+       "M4": 15
+      }
+     },
+     {
+      "id": "J3.2",
+      "durations": {
+       "M4": 27
+      }
+     },
+     {
+      "id": "J3.3",
+      "durations": {
+       "M1": 14
+      }
+     }
+    ]
+   },
+   {
+    "id": "J4",
+    "due": 171,
+    "ops": [
+     {
+      "id": "J4.1",
+      "durations": {
+       "M1": 30,
+       "M2": 30
+      }
+     },
+     {
+      "id": "J4.2",
+      "durations": {
+       "M2": 23,
+       "M4": 20
+      }
+     },
+     {
+      "id": "J4.3",
+      "durations": {
+       "M1": 25,
+       "M2": 30
+      }
+     }
+    ]
+   },
+   {
+    "id": "J5",
+    "due": 100,
+    "ops": [
+     {
+      "id": "J5.1",
+      "durations": {
+       "M3": 8
+      }
+     },
+     {
+      "id": "J5.2",
+      "durations": {
+       "M3": 18,
+       "M4": 22
+      }
+     },
+     {
+      "id": "J5.3",
+      "durations": {
+       "M3": 20
+      }
+     }
+    ]
+   },
+   {
+    "id": "J6",
+    "due": 131,
+    "ops": [
+     {
+      "id": "J6.1",
+      "durations": {
+       "M2": 16,
+       "M3": 18
+      }
+     },
+     {
+      "id": "J6.2",
+      "durations": {
+       "M2": 13,
+       "M3": 16
+      }
+     },
+     {
+      "id": "J6.3",
+      "durations": {
+       "M2": 23
+      }
+     }
+    ]
+   },
+   {
+    "id": "J7",
+    "due": 86,
+    "ops": [
+     {
+      "id": "J7.1",
+      "durations": {
+       "M3": 24,
+       "M4": 21
+      }
+     },
+     {
+      "id": "J7.2",
+      "durations": {
+       "M3": 15
+      }
+     },
+     {
+      "id": "J7.3",
+      "durations": {
+       "M1": 5,
+       "M3": 5
+      }
+     }
+    ]
+   },
+   {
+    "id": "J8",
+    "due": 122,
+    "ops": [
+     {
+      "id": "J8.1",
+      "durations": {
+       "M3": 18,
+       "M4": 16
+      }
+     },
+     {
+      "id": "J8.2",
+      "durations": {
+       "M1": 27,
+       "M3": 24
+      }
+     },
+     {
+      "id": "J8.3",
+      "durations": {
+       "M2": 7,
+       "M4": 9
+      }
+     }
+    ]
+   }
+  ],
+  "meta": {
+   "size": "small",
+   "flexibility": "low",
+   "seed": 300000000,
+   "generator": "frs.generator v1 (M1 pilot)",
+   "total_workload_mean": 422.0
+  }
+ },
+ "original": {
+  "assignments": [
+   {
+    "op": "J2.1",
+    "machine": "M1",
+    "start": 0,
+    "end": 24
+   },
+   {
+    "op": "J4.1",
+    "machine": "M2",
+    "start": 0,
+    "end": 30
+   },
+   {
+    "op": "J5.1",
+    "machine": "M3",
+    "start": 0,
+    "end": 8
+   },
+   {
+    "op": "J8.1",
+    "machine": "M4",
+    "start": 0,
+    "end": 16
+   },
+   {
+    "op": "J7.1",
+    "machine": "M3",
+    "start": 8,
+    "end": 32
+   },
+   {
+    "op": "J1.1",
+    "machine": "M4",
+    "start": 16,
+    "end": 34
+   },
+   {
+    "op": "J2.2",
+    "machine": "M1",
+    "start": 24,
+    "end": 35
+   },
+   {
+    "op": "J4.2",
+    "machine": "M2",
+    "start": 30,
+    "end": 53
+   },
+   {
+    "op": "J7.2",
+    "machine": "M3",
+    "start": 32,
+    "end": 47
+   },
+   {
+    "op": "J1.2",
+    "machine": "M4",
+    "start": 34,
+    "end": 46
+   },
+   {
+    "op": "J8.2",
+    "machine": "M1",
+    "start": 35,
+    "end": 62
+   },
+   {
+    "op": "J5.2",
+    "machine": "M4",
+    "start": 46,
+    "end": 68
+   },
+   {
+    "op": "J7.3",
+    "machine": "M3",
+    "start": 47,
+    "end": 52
+   },
+   {
+    "op": "J6.1",
+    "machine": "M3",
+    "start": 52,
+    "end": 70
+   },
+   {
+    "op": "J1.3",
+    "machine": "M2",
+    "start": 53,
+    "end": 65
+   },
+   {
+    "op": "J4.3",
+    "machine": "M1",
+    "start": 62,
+    "end": 87
+   },
+   {
+    "op": "J8.3",
+    "machine": "M2",
+    "start": 65,
+    "end": 72
+   },
+   {
+    "op": "J3.1",
+    "machine": "M4",
+    "start": 68,
+    "end": 83
+   },
+   {
+    "op": "J5.3",
+    "machine": "M3",
+    "start": 70,
+    "end": 90
+   },
+   {
+    "op": "J6.2",
+    "machine": "M2",
+    "start": 72,
+    "end": 85
+   },
+   {
+    "op": "J3.2",
+    "machine": "M4",
+    "start": 83,
+    "end": 110
+   },
+   {
+    "op": "J2.3",
+    "machine": "M2",
+    "start": 85,
+    "end": 99
+   },
+   {
+    "op": "J6.3",
+    "machine": "M2",
+    "start": 99,
+    "end": 122
+   },
+   {
+    "op": "J3.3",
+    "machine": "M1",
+    "start": 110,
+    "end": 124
+   }
+  ]
+ },
+ "original_solve": {
+  "status": "FEASIBLE",
+  "objective": 1514,
+  "best_bound": 840,
+  "solver_wall_time_s": 3.9505587,
+  "deterministic_time": 2.0000115552000595,
+  "total_wall_s": 3.954353699926287,
+  "time_limit_s": 10.0,
+  "deterministic_limit": 2.0,
+  "seed": 12345,
+  "workers": 1
+ },
+ "original_metrics": {
+  "total_tardiness": 0,
+  "average_tardiness": 0.0,
+  "makespan": 124
+ },
+ "outage": {
+  "machine": "M1",
+  "start": 61,
+  "end": 73
+ },
+ "set": "dev"
+}

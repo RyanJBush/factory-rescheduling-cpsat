@@ -1,0 +1,2 @@
+{('FEASIBLE', 'equal'): 26, ('OPTIMAL', 'equal'): 32, ('FEASIBLE', 'claimed>true'): 2}
+examples (seed, excess, schedule feasible, recorded reason): [(7008, 8, True, 'invalid_candidate'), (7026, 32, True, 'invalid_candidate')]

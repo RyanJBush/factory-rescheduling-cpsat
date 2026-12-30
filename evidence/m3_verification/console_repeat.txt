@@ -1,0 +1,2 @@
+20:04:31 preflight 3.38 GiB -> repeat 0
+{"phase": "repeat", "batch": 0, "returncode": 0, "abort": null, "wall_s": 13.95, "peak_rss_mib": 97.68, "min_available_gib": 3.0202}  exit 0

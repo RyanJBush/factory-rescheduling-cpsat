@@ -1,0 +1,27 @@
+{
+  "policy": {
+    "entry_min_available_gib": 3.5,
+    "entry_min_disk_gib": 2.0,
+    "run_min_available_gib": 2.0,
+    "rss_budget_mib": 1024.0,
+    "timeout_s": 30.0,
+    "sample_interval_s": 0.05,
+    "workers": 1,
+    "seed": 12345,
+    "time_limit_s": 2.0
+  },
+  "comparison": "raw bytes vs threshold * 2**30",
+  "entry_snapshot": {
+    "available_ram_bytes": 3824832512,
+    "free_disk_bytes": 331964624896,
+    "available_ram_gib": 3.562,
+    "total_ram_gib": 15.711,
+    "ram_percent_used": 77.3,
+    "free_disk_gib": 309.17,
+    "logical_cpus": 24,
+    "timestamp": 1797052387.6936622
+  },
+  "ram_ok": true,
+  "disk_ok": true,
+  "passed": true
+}

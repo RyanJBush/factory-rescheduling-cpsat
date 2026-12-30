@@ -1,0 +1,12 @@
+19:59:11 preflight 3.34 GiB -> evaluate 0
+{"phase": "evaluate", "batch": 0, "returncode": 0, "abort": null, "wall_s": 14.0, "peak_rss_mib": 96.98, "min_available_gib": 3.1974}  exit 0
+19:59:49 preflight 3.20 GiB -> evaluate 1
+{"phase": "evaluate", "batch": 1, "returncode": 0, "abort": null, "wall_s": 16.0, "peak_rss_mib": 97.33, "min_available_gib": 2.9776}  exit 0
+20:00:49 preflight 3.35 GiB -> evaluate 2
+{"phase": "evaluate", "batch": 2, "returncode": 0, "abort": null, "wall_s": 23.75, "peak_rss_mib": 95.83, "min_available_gib": 2.8982}  exit 0
+20:01:37 preflight 3.19 GiB -> evaluate 3
+{"phase": "evaluate", "batch": 3, "returncode": 0, "abort": null, "wall_s": 17.8, "peak_rss_mib": 96.11, "min_available_gib": 3.0696}  exit 0
+20:02:19 preflight 3.20 GiB -> evaluate 4
+{"phase": "evaluate", "batch": 4, "returncode": 0, "abort": null, "wall_s": 21.15, "peak_rss_mib": 97.0, "min_available_gib": 2.9961}  exit 0
+20:02:55 preflight 3.63 GiB -> evaluate 5
+{"phase": "evaluate", "batch": 5, "returncode": 0, "abort": null, "wall_s": 20.45, "peak_rss_mib": 96.21, "min_available_gib": 3.4193}  exit 0

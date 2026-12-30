@@ -1,0 +1,1 @@
+{"imports_after_interpreter_start": 0.5531, "pipeline_end_to_end": 0.0488, "pipeline_call_wall": 0.0489, "solver_wall": 0.0442, "model_build": 0.0021}

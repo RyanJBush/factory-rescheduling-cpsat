@@ -1,0 +1,586 @@
+{
+  "label": "SUPPLEMENTARY, DESCRIPTIVE, DEVELOPMENT DATA ONLY; the pre-registered primary analysis is in dev_analysis.json",
+  "recomputation_agrees_with_analyzer": true,
+  "dev": {
+    "all_eligible_including_fallback": {
+      "n": 16,
+      "n_planned": 16,
+      "complete": true,
+      "mean": 3.207031,
+      "sd": 5.526721,
+      "df": 15,
+      "t_critical": 2.131,
+      "ci95": [
+        0.262671,
+        6.151392
+      ],
+      "estimability": "estimable",
+      "note": null,
+      "median": 0.6875,
+      "n_strict_improvement": 9,
+      "n_tie": 7
+    },
+    "excluding_engineering_failures": {
+      "excluded_ids": [
+        "dev_14_medium_high_short_tight",
+        "dev_16_medium_high_long_tight"
+      ],
+      "n": 14,
+      "n_planned": 16,
+      "complete": false,
+      "mean": 3.665179,
+      "sd": 5.78234,
+      "df": 13,
+      "t_critical": 2.16,
+      "ci95": [
+        0.327124,
+        7.003233
+      ],
+      "estimability": "estimable",
+      "note": "conditional on 14 valid pairs of 16 planned; the other scenarios are not assumed to be zero",
+      "median": 1.1875,
+      "n_strict_improvement": 9,
+      "n_tie": 5
+    },
+    "excluding_invalid_B_with_A_as_comparator": {
+      "excluded_ids": [],
+      "n": 16,
+      "n_planned": 16,
+      "complete": true,
+      "mean": 3.207031,
+      "sd": 5.526721,
+      "df": 15,
+      "t_critical": 2.131,
+      "ci95": [
+        0.262671,
+        6.151392
+      ],
+      "estimability": "estimable",
+      "note": null,
+      "median": 0.6875,
+      "n_strict_improvement": 9,
+      "n_tie": 7
+    },
+    "POST_HOC_DIAGNOSTIC_candidates_judged_on_true_tardiness": {
+      "warning": "not pre-registered and not requested; shows the size of the objective-slack defect; not a result",
+      "changed_ids": [
+        "dev_14_medium_high_short_tight",
+        "dev_16_medium_high_long_tight"
+      ],
+      "n": 16,
+      "n_planned": 16,
+      "complete": true,
+      "mean": 6.816406,
+      "sd": 11.659167,
+      "df": 15,
+      "t_critical": 2.131,
+      "ci95": [
+        0.604985,
+        13.027828
+      ],
+      "estimability": "estimable",
+      "note": null,
+      "median": 1.3125,
+      "n_strict_improvement": 11,
+      "n_tie": 5
+    },
+    "runtime_s": {
+      "solver_wall_s": {
+        "n": 16,
+        "min": 0.0023,
+        "median": 0.028,
+        "mean": 0.3999,
+        "max": 2.0011
+      },
+      "end_to_end_s": {
+        "n": 16,
+        "min": 0.0101,
+        "median": 0.0315,
+        "mean": 0.4056,
+        "max": 2.0101
+      },
+      "A_runtime_s": {
+        "n": 16,
+        "min": 0.0,
+        "median": 0.0001,
+        "mean": 0.0001,
+        "max": 0.0004
+      },
+      "B_runtime_s": {
+        "n": 16,
+        "min": 0.0001,
+        "median": 0.0002,
+        "mean": 0.0005,
+        "max": 0.0017
+      },
+      "orig_wall_s": {
+        "n": 16,
+        "min": 0.2604,
+        "median": 5.4228,
+        "mean": 5.5435,
+        "max": 9.3849
+      }
+    },
+    "budget_utilisation": {
+      "n": 16,
+      "min": 0.3917,
+      "median": 0.9294,
+      "mean": 0.7905,
+      "max": 1.0
+    },
+    "D_final_equals_D_max_ids": [
+      "dev_02_small_low_short_tight",
+      "dev_05_small_high_short_standard",
+      "dev_09_medium_low_short_standard",
+      "dev_14_medium_high_short_tight",
+      "dev_16_medium_high_long_tight"
+    ]
+  },
+  "stress": {
+    "all_eligible_including_fallback": {
+      "n": 4,
+      "n_planned": 4,
+      "complete": true,
+      "mean": 8.729167,
+      "sd": 11.022993,
+      "df": 3,
+      "t_critical": 3.182,
+      "ci95": [
+        -8.808415,
+        26.266748
+      ],
+      "estimability": "estimable",
+      "note": null,
+      "median": 5.125,
+      "n_strict_improvement": 3,
+      "n_tie": 1
+    },
+    "excluding_engineering_failures": {
+      "excluded_ids": [],
+      "n": 4,
+      "n_planned": 4,
+      "complete": true,
+      "mean": 8.729167,
+      "sd": 11.022993,
+      "df": 3,
+      "t_critical": 3.182,
+      "ci95": [
+        -8.808415,
+        26.266748
+      ],
+      "estimability": "estimable",
+      "note": null,
+      "median": 5.125,
+      "n_strict_improvement": 3,
+      "n_tie": 1
+    },
+    "excluding_invalid_B_with_A_as_comparator": {
+      "excluded_ids": [],
+      "n": 4,
+      "n_planned": 4,
+      "complete": true,
+      "mean": 8.729167,
+      "sd": 11.022993,
+      "df": 3,
+      "t_critical": 3.182,
+      "ci95": [
+        -8.808415,
+        26.266748
+      ],
+      "estimability": "estimable",
+      "note": null,
+      "median": 5.125,
+      "n_strict_improvement": 3,
+      "n_tie": 1
+    },
+    "POST_HOC_DIAGNOSTIC_candidates_judged_on_true_tardiness": {
+      "warning": "not pre-registered and not requested; shows the size of the objective-slack defect; not a result",
+      "changed_ids": [],
+      "n": 4,
+      "n_planned": 4,
+      "complete": true,
+      "mean": 8.729167,
+      "sd": 11.022993,
+      "df": 3,
+      "t_critical": 3.182,
+      "ci95": [
+        -8.808415,
+        26.266748
+      ],
+      "estimability": "estimable",
+      "note": null,
+      "median": 5.125,
+      "n_strict_improvement": 3,
+      "n_tie": 1
+    },
+    "runtime_s": {
+      "solver_wall_s": {
+        "n": 4,
+        "min": 0.0947,
+        "median": 0.2741,
+        "mean": 0.6609,
+        "max": 2.0008
+      },
+      "end_to_end_s": {
+        "n": 4,
+        "min": 0.1172,
+        "median": 0.2872,
+        "mean": 0.675,
+        "max": 2.0085
+      },
+      "A_runtime_s": {
+        "n": 4,
+        "min": 0.0001,
+        "median": 0.0003,
+        "mean": 0.0003,
+        "max": 0.0005
+      },
+      "B_runtime_s": {
+        "n": 4,
+        "min": 0.0008,
+        "median": 0.0011,
+        "mean": 0.0016,
+        "max": 0.0032
+      },
+      "orig_wall_s": {
+        "n": 4,
+        "min": 6.7597,
+        "median": 8.7615,
+        "mean": 8.5714,
+        "max": 10.003
+      }
+    },
+    "budget_utilisation": {
+      "n": 4,
+      "min": 0.431,
+      "median": 0.7087,
+      "mean": 0.7121,
+      "max": 1.0
+    },
+    "D_final_equals_D_max_ids": [
+      "stress_17_large_low_short_standard"
+    ]
+  },
+  "per_scenario": [
+    {
+      "id": "dev_01_small_low_short_standard",
+      "set": "dev",
+      "h": "B",
+      "T_h": 0,
+      "T_final": 0,
+      "improvement": 0.0,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": true,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 0.0,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 0
+    },
+    {
+      "id": "dev_02_small_low_short_tight",
+      "set": "dev",
+      "h": "A",
+      "T_h": 78,
+      "T_final": 78,
+      "improvement": 0.0,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 0.0,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 78
+    },
+    {
+      "id": "dev_03_small_low_long_standard",
+      "set": "dev",
+      "h": "A",
+      "T_h": 16,
+      "T_final": 0,
+      "improvement": 2.0,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 2.0,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 0
+    },
+    {
+      "id": "dev_04_small_low_long_tight",
+      "set": "dev",
+      "h": "A",
+      "T_h": 141,
+      "T_final": 35,
+      "improvement": 13.25,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 13.25,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 35
+    },
+    {
+      "id": "dev_05_small_high_short_standard",
+      "set": "dev",
+      "h": "A",
+      "T_h": 0,
+      "T_final": 0,
+      "improvement": 0.0,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 0.0,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 0
+    },
+    {
+      "id": "dev_06_small_high_short_tight",
+      "set": "dev",
+      "h": "A",
+      "T_h": 40,
+      "T_final": 31,
+      "improvement": 1.125,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 1.125,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 31
+    },
+    {
+      "id": "dev_07_small_high_long_standard",
+      "set": "dev",
+      "h": "B",
+      "T_h": 0,
+      "T_final": 0,
+      "improvement": 0.0,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": true,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 0.0,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 0
+    },
+    {
+      "id": "dev_08_small_high_long_tight",
+      "set": "dev",
+      "h": "B",
+      "T_h": 31,
+      "T_final": 29,
+      "improvement": 0.25,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": true,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 0.25,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 29
+    },
+    {
+      "id": "dev_09_medium_low_short_standard",
+      "set": "dev",
+      "h": "A",
+      "T_h": 8,
+      "T_final": 8,
+      "improvement": 0.0,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 0.0,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 8
+    },
+    {
+      "id": "dev_10_medium_low_short_tight",
+      "set": "dev",
+      "h": "B",
+      "T_h": 665,
+      "T_final": 643,
+      "improvement": 1.375,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": true,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 1.375,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 643
+    },
+    {
+      "id": "dev_11_medium_low_long_standard",
+      "set": "dev",
+      "h": "A",
+      "T_h": 324,
+      "T_final": 59,
+      "improvement": 16.5625,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 16.5625,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 59
+    },
+    {
+      "id": "dev_12_medium_low_long_tight",
+      "set": "dev",
+      "h": "B",
+      "T_h": 657,
+      "T_final": 458,
+      "improvement": 12.4375,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": true,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 12.4375,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 458
+    },
+    {
+      "id": "dev_13_medium_high_short_standard",
+      "set": "dev",
+      "h": "A",
+      "T_h": 49,
+      "T_final": 0,
+      "improvement": 3.0625,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 3.0625,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 0
+    },
+    {
+      "id": "dev_14_medium_high_short_tight",
+      "set": "dev",
+      "h": "A",
+      "T_h": 711,
+      "T_final": 711,
+      "improvement": 0.0,
+      "engineering_failure_reason": "invalid_candidate",
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 1,
+      "improvement_if_candidate_judged_on_true_T": 13.1875,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 500
+    },
+    {
+      "id": "dev_15_medium_high_long_standard",
+      "set": "dev",
+      "h": "B",
+      "T_h": 20,
+      "T_final": 0,
+      "improvement": 1.25,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": true,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 1.25,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 0
+    },
+    {
+      "id": "dev_16_medium_high_long_tight",
+      "set": "dev",
+      "h": "A",
+      "T_h": 1456,
+      "T_final": 1456,
+      "improvement": 0.0,
+      "engineering_failure_reason": "invalid_candidate",
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 1,
+      "improvement_if_candidate_judged_on_true_T": 44.5625,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 743
+    },
+    {
+      "id": "stress_17_large_low_short_standard",
+      "set": "stress",
+      "h": "A",
+      "T_h": 647,
+      "T_final": 647,
+      "improvement": 0.0,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 0.0,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 647
+    },
+    {
+      "id": "stress_18_large_low_long_standard",
+      "set": "stress",
+      "h": "B",
+      "T_h": 207,
+      "T_final": 133,
+      "improvement": 3.0833333333333335,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": true,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 3.0833333333333335,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 133
+    },
+    {
+      "id": "stress_19_large_high_short_standard",
+      "set": "stress",
+      "h": "A",
+      "T_h": 172,
+      "T_final": 0,
+      "improvement": 7.166666666666667,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 7.166666666666667,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 0
+    },
+    {
+      "id": "stress_20_large_high_long_standard",
+      "set": "stress",
+      "h": "A",
+      "T_h": 592,
+      "T_final": 0,
+      "improvement": 24.666666666666668,
+      "engineering_failure_reason": null,
+      "B_invalid": false,
+      "B_admissible": false,
+      "agrees_with_analyzer": true,
+      "claimed_minus_true_T": 0,
+      "improvement_if_candidate_judged_on_true_T": 24.666666666666668,
+      "candidate_feasible_ignoring_claim": true,
+      "candidate_true_T": 0
+    }
+  ]
+}

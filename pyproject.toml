@@ -1,0 +1,36 @@
+[project]
+name = "factory-rescheduling"
+version = "1.0.0"
+description = "Rescheduling a flexible job shop after a machine outage: CP-SAT with a disruption budget, independent validation and a pre-registered benchmark."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = ["ortools==9.15.6755", "psutil==7.2.2"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 180
+# Scripts of the second reviewer and the launch driver are part of the evidence and stay as they were run.
+extend-exclude = ["evidence"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+# B905: zip pairs neighbours on purpose. E741, E702: short names and one-line pairs in the compact research scripts.
+ignore = ["B905", "E702", "E741"]
+
+[tool.ruff.lint.per-file-ignores]
+# These files produced the published results. They are kept byte for byte, so style rules do not apply to them.
+"src/frs/*.py" = ["I001", "UP", "E501", "B007", "F401"]
+"scripts/*.py" = ["I001", "UP", "E501", "B007", "B023", "F401"]
+"tests/*.py" = ["I001", "E501", "B023", "B007"]

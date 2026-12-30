@@ -1,0 +1,16 @@
+{
+  "entry_min_available_gib": 4.0,
+  "entry_min_disk_gib": 2.0,
+  "measured": {
+    "available_ram_gib": 2.724,
+    "total_ram_gib": 15.711,
+    "ram_percent_used": 82.7,
+    "free_disk_gib": 308.52,
+    "logical_cpus": 24,
+    "timestamp": 1797050918.2915256
+  },
+  "ram_ok": false,
+  "disk_ok": true,
+  "passed": false,
+  "attempt": 3
+}

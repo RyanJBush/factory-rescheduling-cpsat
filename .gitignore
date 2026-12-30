@@ -1,0 +1,27 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Private / machine-specific
+.env
+*.env
+.claude/
+.vscode/
+*.local.*
+private/
+handoff_private/
+
+# Build outputs (review package is regenerated on demand)
+dist/
+*.zip
+m1_feasibility_review.sha256
+m2_development_review.sha256
+review_archive/
+
+# Output of the documented independent check
+/check.json

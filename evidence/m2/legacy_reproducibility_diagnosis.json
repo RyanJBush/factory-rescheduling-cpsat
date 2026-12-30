@@ -1,0 +1,13 @@
+{
+  "finding": "Original-schedule regeneration is reproducible only when the CP-SAT deterministic-time limit (2.0) terminates the solve before the 10 s wall-clock cap.",
+  "rerun_20261215": "evidence/m2/m1_legacy_reproducibility_rerun_20261215.json: 6/8 identical; pilot_04 and pilot_05 differ (machine under memory pressure, about 1.4-2.4 GiB available)",
+  "targeted_recheck": {
+    "available_ram_gib": 1.851,
+    "pilot_04": {"saved_wall_s": 5.074, "fresh_wall_s": 7.722, "fresh_deterministic_time": 2.0002, "identical": true},
+    "pilot_05": {"saved_wall_s": 6.372, "fresh_wall_s": 10.003, "fresh_deterministic_time": 1.3686, "saved_objective": 6630, "fresh_objective": 6647, "identical": false}
+  },
+  "interpretation": "pilot_05 hit the wall cap before the deterministic budget, so the solver returned an earlier incumbent. Saved Milestone 1 instances are unaffected (byte-identical to recorded hashes); only regeneration under load is affected.",
+  "earlier_result": "evidence/m2/m1_legacy_reproducibility.json (8/8 identical, recorded 2026-12-14 at commit d5c0a6a) is retained unchanged.",
+  "not_changed": "Generator constants and the pre-registered development design were not modified in response.",
+  "proposed_for_review": "Record the terminating limit per original solve and treat wall-cap termination as a reproducibility flag, or raise the wall cap; decision deferred to independent review."
+}

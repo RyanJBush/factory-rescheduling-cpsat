@@ -1,0 +1,158 @@
+{
+  "python": {
+    "version": "3.12.5",
+    "implementation": "CPython",
+    "architecture": "64bit",
+    "machine": "AMD64",
+    "in_virtualenv": true
+  },
+  "os": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26100"
+  },
+  "imports": {
+    "ortools": {
+      "ok": true,
+      "version": "9.15.6755"
+    },
+    "ortools.sat.python.cp_model": {
+      "ok": true,
+      "version": null
+    },
+    "pytest": {
+      "ok": true,
+      "version": "9.2.0"
+    },
+    "psutil": {
+      "ok": true,
+      "version": "7.2.2"
+    },
+    "numpy": {
+      "ok": true,
+      "version": "2.5.5"
+    },
+    "google.protobuf": {
+      "ok": true,
+      "version": "6.33.6"
+    }
+  },
+  "packages": {
+    "ortools": {
+      "version": "9.15.6755",
+      "license": "Apache 2.0",
+      "classifiers": [
+        "Apache Software License"
+      ]
+    },
+    "pytest": {
+      "version": "9.2.0",
+      "license": "MIT",
+      "classifiers": []
+    },
+    "psutil": {
+      "version": "7.2.2",
+      "license": "BSD-3-Clause",
+      "classifiers": []
+    },
+    "numpy": {
+      "version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "classifiers": []
+    },
+    "protobuf": {
+      "version": "6.33.6",
+      "license": "3-Clause BSD License",
+      "classifiers": []
+    },
+    "absl-py": {
+      "version": "2.5.1",
+      "license": "Apache-2.0",
+      "classifiers": [
+        "Apache Software License"
+      ]
+    },
+    "immutabledict": {
+      "version": "4.3.1",
+      "license": "MIT",
+      "classifiers": []
+    },
+    "pandas": {
+      "version": "3.1.2",
+      "license": "BSD-3-Clause",
+      "classifiers": []
+    },
+    "typing_extensions": {
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "classifiers": []
+    }
+  },
+  "pip_check": {
+    "returncode": 0,
+    "output": "No broken requirements found."
+  },
+  "pip_freeze": [
+    "absl-py==2.5.1",
+    "colorama==0.4.6",
+    "immutabledict==4.3.1",
+    "iniconfig==2.3.1",
+    "numpy==2.5.5",
+    "ortools==9.15.6755",
+    "packaging==26.4",
+    "pandas==3.1.2",
+    "pluggy==1.7.0",
+    "protobuf==6.33.6",
+    "psutil==7.2.2",
+    "Pygments==2.21.0",
+    "pytest==9.2.0",
+    "python-dateutil==4.0.0",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.6"
+  ],
+  "cp_sat_api": {
+    "optional_intervals+exactly_one+no_overlap+fixed_outage_interval": {
+      "ok": true,
+      "detail": {
+        "status": "OPTIMAL",
+        "makespan": 7
+      }
+    },
+    "add_abs_equality": {
+      "ok": true,
+      "detail": {
+        "abs(3-10)": 7
+      }
+    },
+    "max_time_in_seconds+status+objective_bound": {
+      "ok": true,
+      "detail": {
+        "status": "FEASIBLE",
+        "wall_time_s": 0.05,
+        "objective": 1977.0,
+        "best_bound": 0.0
+      }
+    },
+    "infeasibility_status": {
+      "ok": true,
+      "detail": {
+        "status": "INFEASIBLE"
+      }
+    },
+    "solution_hint": {
+      "ok": true,
+      "detail": {
+        "status": "OPTIMAL"
+      }
+    },
+    "parameters_present": {
+      "ok": true,
+      "detail": [
+        "num_workers",
+        "random_seed",
+        "max_time_in_seconds"
+      ]
+    }
+  },
+  "all_ok": true
+}

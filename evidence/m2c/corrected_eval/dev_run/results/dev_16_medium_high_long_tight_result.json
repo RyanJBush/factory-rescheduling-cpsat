@@ -1,0 +1,5078 @@
+{
+ "scenario": {
+  "id": "dev_16_medium_high_long_tight",
+  "generator_version": "m2",
+  "due_profile": "tight",
+  "original_objective": "lexicographic",
+  "tardiness_weight_K": 81345,
+  "generator_config": {
+   "size": "medium",
+   "n_jobs": 16,
+   "n_ops": 4,
+   "n_machines": 6,
+   "flexibility": "high",
+   "flex_range": [
+    2,
+    4
+   ],
+   "outage_level": "long",
+   "outage_frac": 0.3,
+   "duration_range": [
+    5,
+    30
+   ],
+   "due_allowance": [
+    0.1,
+    0.5
+   ],
+   "outage_start_frac": [
+    0.2,
+    0.5
+   ]
+  },
+  "seed": 300015000,
+  "instance": {
+   "name": "dev_16_medium_high_long_tight",
+   "machines": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6"
+   ],
+   "jobs": [
+    {
+     "id": "J1",
+     "due": 177,
+     "ops": [
+      {
+       "id": "J1.1",
+       "durations": {
+        "M1": 15,
+        "M4": 19,
+        "M5": 14,
+        "M6": 14
+       }
+      },
+      {
+       "id": "J1.2",
+       "durations": {
+        "M4": 22,
+        "M5": 21
+       }
+      },
+      {
+       "id": "J1.3",
+       "durations": {
+        "M5": 25,
+        "M6": 25
+       }
+      },
+      {
+       "id": "J1.4",
+       "durations": {
+        "M3": 21,
+        "M4": 26,
+        "M5": 30,
+        "M6": 22
+       }
+      }
+     ]
+    },
+    {
+     "id": "J2",
+     "due": 91,
+     "ops": [
+      {
+       "id": "J2.1",
+       "durations": {
+        "M2": 22,
+        "M3": 30,
+        "M5": 27
+       }
+      },
+      {
+       "id": "J2.2",
+       "durations": {
+        "M2": 7,
+        "M4": 8,
+        "M5": 6,
+        "M6": 7
+       }
+      },
+      {
+       "id": "J2.3",
+       "durations": {
+        "M1": 21,
+        "M2": 22,
+        "M3": 25,
+        "M6": 21
+       }
+      },
+      {
+       "id": "J2.4",
+       "durations": {
+        "M1": 13,
+        "M2": 13,
+        "M4": 13,
+        "M5": 12
+       }
+      }
+     ]
+    },
+    {
+     "id": "J3",
+     "due": 115,
+     "ops": [
+      {
+       "id": "J3.1",
+       "durations": {
+        "M2": 11,
+        "M4": 10
+       }
+      },
+      {
+       "id": "J3.2",
+       "durations": {
+        "M1": 15,
+        "M3": 14,
+        "M6": 15
+       }
+      },
+      {
+       "id": "J3.3",
+       "durations": {
+        "M1": 24,
+        "M3": 25,
+        "M4": 30,
+        "M5": 30
+       }
+      },
+      {
+       "id": "J3.4",
+       "durations": {
+        "M3": 30,
+        "M5": 23
+       }
+      }
+     ]
+    },
+    {
+     "id": "J4",
+     "due": 103,
+     "ops": [
+      {
+       "id": "J4.1",
+       "durations": {
+        "M1": 9,
+        "M5": 10,
+        "M6": 10
+       }
+      },
+      {
+       "id": "J4.2",
+       "durations": {
+        "M2": 21,
+        "M3": 29,
+        "M4": 25
+       }
+      },
+      {
+       "id": "J4.3",
+       "durations": {
+        "M1": 15,
+        "M2": 15
+       }
+      },
+      {
+       "id": "J4.4",
+       "durations": {
+        "M1": 20,
+        "M4": 24,
+        "M5": 20,
+        "M6": 22
+       }
+      }
+     ]
+    },
+    {
+     "id": "J5",
+     "due": 129,
+     "ops": [
+      {
+       "id": "J5.1",
+       "durations": {
+        "M2": 30,
+        "M3": 27
+       }
+      },
+      {
+       "id": "J5.2",
+       "durations": {
+        "M1": 26,
+        "M3": 29,
+        "M4": 30,
+        "M6": 25
+       }
+      },
+      {
+       "id": "J5.3",
+       "durations": {
+        "M1": 28,
+        "M5": 28
+       }
+      },
+      {
+       "id": "J5.4",
+       "durations": {
+        "M1": 19,
+        "M2": 20,
+        "M3": 14,
+        "M5": 17
+       }
+      }
+     ]
+    },
+    {
+     "id": "J6",
+     "due": 123,
+     "ops": [
+      {
+       "id": "J6.1",
+       "durations": {
+        "M3": 13,
+        "M5": 13
+       }
+      },
+      {
+       "id": "J6.2",
+       "durations": {
+        "M4": 10,
+        "M5": 9,
+        "M6": 10
+       }
+      },
+      {
+       "id": "J6.3",
+       "durations": {
+        "M2": 20,
+        "M3": 21,
+        "M5": 24
+       }
+      },
+      {
+       "id": "J6.4",
+       "durations": {
+        "M1": 7,
+        "M5": 7
+       }
+      }
+     ]
+    },
+    {
+     "id": "J7",
+     "due": 96,
+     "ops": [
+      {
+       "id": "J7.1",
+       "durations": {
+        "M2": 18,
+        "M3": 18,
+        "M4": 14,
+        "M6": 16
+       }
+      },
+      {
+       "id": "J7.2",
+       "durations": {
+        "M1": 22,
+        "M2": 23,
+        "M5": 19
+       }
+      },
+      {
+       "id": "J7.3",
+       "durations": {
+        "M4": 5,
+        "M5": 5
+       }
+      },
+      {
+       "id": "J7.4",
+       "durations": {
+        "M1": 6,
+        "M6": 7
+       }
+      }
+     ]
+    },
+    {
+     "id": "J8",
+     "due": 102,
+     "ops": [
+      {
+       "id": "J8.1",
+       "durations": {
+        "M2": 11,
+        "M3": 10,
+        "M4": 11,
+        "M5": 12
+       }
+      },
+      {
+       "id": "J8.2",
+       "durations": {
+        "M2": 14,
+        "M5": 13
+       }
+      },
+      {
+       "id": "J8.3",
+       "durations": {
+        "M2": 26,
+        "M4": 23
+       }
+      },
+      {
+       "id": "J8.4",
+       "durations": {
+        "M1": 7,
+        "M2": 9
+       }
+      }
+     ]
+    },
+    {
+     "id": "J9",
+     "due": 137,
+     "ops": [
+      {
+       "id": "J9.1",
+       "durations": {
+        "M2": 28,
+        "M3": 29,
+        "M5": 26,
+        "M6": 30
+       }
+      },
+      {
+       "id": "J9.2",
+       "durations": {
+        "M4": 11,
+        "M5": 14,
+        "M6": 10
+       }
+      },
+      {
+       "id": "J9.3",
+       "durations": {
+        "M2": 22,
+        "M3": 24,
+        "M4": 30,
+        "M6": 25
+       }
+      },
+      {
+       "id": "J9.4",
+       "durations": {
+        "M2": 8,
+        "M3": 8,
+        "M4": 8,
+        "M6": 7
+       }
+      }
+     ]
+    },
+    {
+     "id": "J10",
+     "due": 116,
+     "ops": [
+      {
+       "id": "J10.1",
+       "durations": {
+        "M1": 19,
+        "M2": 18,
+        "M3": 21,
+        "M4": 22
+       }
+      },
+      {
+       "id": "J10.2",
+       "durations": {
+        "M3": 9,
+        "M6": 10
+       }
+      },
+      {
+       "id": "J10.3",
+       "durations": {
+        "M1": 24,
+        "M6": 25
+       }
+      },
+      {
+       "id": "J10.4",
+       "durations": {
+        "M3": 25,
+        "M4": 24,
+        "M5": 25
+       }
+      }
+     ]
+    },
+    {
+     "id": "J11",
+     "due": 97,
+     "ops": [
+      {
+       "id": "J11.1",
+       "durations": {
+        "M2": 18,
+        "M6": 14
+       }
+      },
+      {
+       "id": "J11.2",
+       "durations": {
+        "M4": 9,
+        "M5": 10
+       }
+      },
+      {
+       "id": "J11.3",
+       "durations": {
+        "M1": 18,
+        "M2": 19,
+        "M5": 13
+       }
+      },
+      {
+       "id": "J11.4",
+       "durations": {
+        "M3": 20,
+        "M4": 15
+       }
+      }
+     ]
+    },
+    {
+     "id": "J12",
+     "due": 144,
+     "ops": [
+      {
+       "id": "J12.1",
+       "durations": {
+        "M1": 13,
+        "M2": 16,
+        "M5": 13
+       }
+      },
+      {
+       "id": "J12.2",
+       "durations": {
+        "M1": 18,
+        "M4": 24,
+        "M5": 19
+       }
+      },
+      {
+       "id": "J12.3",
+       "durations": {
+        "M1": 15,
+        "M4": 14,
+        "M5": 13,
+        "M6": 14
+       }
+      },
+      {
+       "id": "J12.4",
+       "durations": {
+        "M2": 24,
+        "M3": 20,
+        "M5": 25,
+        "M6": 25
+       }
+      }
+     ]
+    },
+    {
+     "id": "J13",
+     "due": 98,
+     "ops": [
+      {
+       "id": "J13.1",
+       "durations": {
+        "M1": 11,
+        "M3": 10
+       }
+      },
+      {
+       "id": "J13.2",
+       "durations": {
+        "M4": 24,
+        "M5": 21,
+        "M6": 21
+       }
+      },
+      {
+       "id": "J13.3",
+       "durations": {
+        "M1": 16,
+        "M3": 21,
+        "M5": 19,
+        "M6": 20
+       }
+      },
+      {
+       "id": "J13.4",
+       "durations": {
+        "M3": 20,
+        "M6": 20
+       }
+      }
+     ]
+    },
+    {
+     "id": "J14",
+     "due": 137,
+     "ops": [
+      {
+       "id": "J14.1",
+       "durations": {
+        "M3": 19,
+        "M4": 18,
+        "M5": 15
+       }
+      },
+      {
+       "id": "J14.2",
+       "durations": {
+        "M1": 18,
+        "M4": 23,
+        "M5": 23,
+        "M6": 18
+       }
+      },
+      {
+       "id": "J14.3",
+       "durations": {
+        "M1": 29,
+        "M2": 27,
+        "M4": 30
+       }
+      },
+      {
+       "id": "J14.4",
+       "durations": {
+        "M2": 26,
+        "M3": 25,
+        "M5": 25
+       }
+      }
+     ]
+    },
+    {
+     "id": "J15",
+     "due": 119,
+     "ops": [
+      {
+       "id": "J15.1",
+       "durations": {
+        "M3": 11,
+        "M4": 12,
+        "M5": 15
+       }
+      },
+      {
+       "id": "J15.2",
+       "durations": {
+        "M3": 7,
+        "M5": 6,
+        "M6": 6
+       }
+      },
+      {
+       "id": "J15.3",
+       "durations": {
+        "M1": 29,
+        "M2": 23
+       }
+      },
+      {
+       "id": "J15.4",
+       "durations": {
+        "M1": 29,
+        "M2": 28,
+        "M4": 30,
+        "M5": 23
+       }
+      }
+     ]
+    },
+    {
+     "id": "J16",
+     "due": 153,
+     "ops": [
+      {
+       "id": "J16.1",
+       "durations": {
+        "M1": 24,
+        "M2": 23,
+        "M4": 21,
+        "M6": 16
+       }
+      },
+      {
+       "id": "J16.2",
+       "durations": {
+        "M3": 25,
+        "M4": 24,
+        "M5": 26,
+        "M6": 23
+       }
+      },
+      {
+       "id": "J16.3",
+       "durations": {
+        "M2": 27,
+        "M4": 27
+       }
+      },
+      {
+       "id": "J16.4",
+       "durations": {
+        "M1": 16,
+        "M5": 12
+       }
+      }
+     ]
+    }
+   ],
+   "meta": {
+    "size": "medium",
+    "flexibility": "high",
+    "seed": 300015000,
+    "generator": "frs.generator v1 (M1 pilot)",
+    "total_workload_mean": 1169.75,
+    "due_profile": "tight"
+   }
+  },
+  "original": {
+   "assignments": [
+    {
+     "op": "J13.1",
+     "machine": "M1",
+     "start": 0,
+     "end": 11
+    },
+    {
+     "op": "J10.1",
+     "machine": "M2",
+     "start": 0,
+     "end": 18
+    },
+    {
+     "op": "J15.1",
+     "machine": "M3",
+     "start": 0,
+     "end": 11
+    },
+    {
+     "op": "J3.1",
+     "machine": "M4",
+     "start": 0,
+     "end": 10
+    },
+    {
+     "op": "J6.1",
+     "machine": "M5",
+     "start": 0,
+     "end": 13
+    },
+    {
+     "op": "J4.1",
+     "machine": "M6",
+     "start": 0,
+     "end": 10
+    },
+    {
+     "op": "J11.1",
+     "machine": "M6",
+     "start": 10,
+     "end": 24
+    },
+    {
+     "op": "J1.1",
+     "machine": "M1",
+     "start": 11,
+     "end": 26
+    },
+    {
+     "op": "J15.2",
+     "machine": "M3",
+     "start": 11,
+     "end": 18
+    },
+    {
+     "op": "J13.2",
+     "machine": "M4",
+     "start": 11,
+     "end": 35
+    },
+    {
+     "op": "J6.2",
+     "machine": "M5",
+     "start": 13,
+     "end": 22
+    },
+    {
+     "op": "J10.2",
+     "machine": "M3",
+     "start": 18,
+     "end": 27
+    },
+    {
+     "op": "J6.3",
+     "machine": "M2",
+     "start": 22,
+     "end": 42
+    },
+    {
+     "op": "J14.1",
+     "machine": "M5",
+     "start": 22,
+     "end": 37
+    },
+    {
+     "op": "J10.3",
+     "machine": "M1",
+     "start": 27,
+     "end": 51
+    },
+    {
+     "op": "J2.1",
+     "machine": "M3",
+     "start": 27,
+     "end": 57
+    },
+    {
+     "op": "J11.2",
+     "machine": "M4",
+     "start": 35,
+     "end": 44
+    },
+    {
+     "op": "J12.1",
+     "machine": "M5",
+     "start": 37,
+     "end": 50
+    },
+    {
+     "op": "J15.3",
+     "machine": "M2",
+     "start": 42,
+     "end": 65
+    },
+    {
+     "op": "J11.3",
+     "machine": "M1",
+     "start": 51,
+     "end": 69
+    },
+    {
+     "op": "J10.4",
+     "machine": "M4",
+     "start": 51,
+     "end": 75
+    },
+    {
+     "op": "J5.1",
+     "machine": "M3",
+     "start": 57,
+     "end": 84
+    },
+    {
+     "op": "J2.2",
+     "machine": "M5",
+     "start": 57,
+     "end": 63
+    },
+    {
+     "op": "J2.3",
+     "machine": "M6",
+     "start": 63,
+     "end": 84
+    },
+    {
+     "op": "J9.1",
+     "machine": "M2",
+     "start": 65,
+     "end": 93
+    },
+    {
+     "op": "J15.4",
+     "machine": "M5",
+     "start": 65,
+     "end": 88
+    },
+    {
+     "op": "J6.4",
+     "machine": "M1",
+     "start": 69,
+     "end": 76
+    },
+    {
+     "op": "J11.4",
+     "machine": "M4",
+     "start": 75,
+     "end": 90
+    },
+    {
+     "op": "J16.1",
+     "machine": "M1",
+     "start": 76,
+     "end": 100
+    },
+    {
+     "op": "J3.2",
+     "machine": "M3",
+     "start": 84,
+     "end": 98
+    },
+    {
+     "op": "J5.2",
+     "machine": "M6",
+     "start": 84,
+     "end": 109
+    },
+    {
+     "op": "J2.4",
+     "machine": "M5",
+     "start": 88,
+     "end": 100
+    },
+    {
+     "op": "J9.2",
+     "machine": "M4",
+     "start": 93,
+     "end": 104
+    },
+    {
+     "op": "J3.3",
+     "machine": "M3",
+     "start": 98,
+     "end": 123
+    },
+    {
+     "op": "J13.3",
+     "machine": "M1",
+     "start": 100,
+     "end": 116
+    },
+    {
+     "op": "J1.2",
+     "machine": "M5",
+     "start": 100,
+     "end": 121
+    },
+    {
+     "op": "J9.3",
+     "machine": "M2",
+     "start": 104,
+     "end": 126
+    },
+    {
+     "op": "J16.2",
+     "machine": "M4",
+     "start": 104,
+     "end": 128
+    },
+    {
+     "op": "J5.3",
+     "machine": "M1",
+     "start": 116,
+     "end": 144
+    },
+    {
+     "op": "J13.4",
+     "machine": "M6",
+     "start": 116,
+     "end": 136
+    },
+    {
+     "op": "J8.1",
+     "machine": "M3",
+     "start": 123,
+     "end": 133
+    },
+    {
+     "op": "J3.4",
+     "machine": "M5",
+     "start": 123,
+     "end": 146
+    },
+    {
+     "op": "J9.4",
+     "machine": "M2",
+     "start": 126,
+     "end": 134
+    },
+    {
+     "op": "J16.3",
+     "machine": "M4",
+     "start": 128,
+     "end": 155
+    },
+    {
+     "op": "J7.1",
+     "machine": "M2",
+     "start": 134,
+     "end": 152
+    },
+    {
+     "op": "J1.3",
+     "machine": "M6",
+     "start": 136,
+     "end": 161
+    },
+    {
+     "op": "J5.4",
+     "machine": "M3",
+     "start": 144,
+     "end": 158
+    },
+    {
+     "op": "J7.2",
+     "machine": "M1",
+     "start": 152,
+     "end": 174
+    },
+    {
+     "op": "J4.2",
+     "machine": "M2",
+     "start": 152,
+     "end": 173
+    },
+    {
+     "op": "J12.2",
+     "machine": "M4",
+     "start": 155,
+     "end": 179
+    },
+    {
+     "op": "J16.4",
+     "machine": "M5",
+     "start": 155,
+     "end": 167
+    },
+    {
+     "op": "J4.3",
+     "machine": "M2",
+     "start": 173,
+     "end": 188
+    },
+    {
+     "op": "J7.3",
+     "machine": "M5",
+     "start": 174,
+     "end": 179
+    },
+    {
+     "op": "J12.3",
+     "machine": "M1",
+     "start": 179,
+     "end": 194
+    },
+    {
+     "op": "J8.2",
+     "machine": "M5",
+     "start": 179,
+     "end": 192
+    },
+    {
+     "op": "J7.4",
+     "machine": "M6",
+     "start": 179,
+     "end": 186
+    },
+    {
+     "op": "J8.3",
+     "machine": "M4",
+     "start": 192,
+     "end": 215
+    },
+    {
+     "op": "J14.2",
+     "machine": "M5",
+     "start": 192,
+     "end": 215
+    },
+    {
+     "op": "J4.4",
+     "machine": "M1",
+     "start": 194,
+     "end": 214
+    },
+    {
+     "op": "J12.4",
+     "machine": "M6",
+     "start": 194,
+     "end": 219
+    },
+    {
+     "op": "J14.3",
+     "machine": "M1",
+     "start": 215,
+     "end": 244
+    },
+    {
+     "op": "J8.4",
+     "machine": "M2",
+     "start": 215,
+     "end": 224
+    },
+    {
+     "op": "J1.4",
+     "machine": "M5",
+     "start": 215,
+     "end": 245
+    },
+    {
+     "op": "J14.4",
+     "machine": "M3",
+     "start": 244,
+     "end": 269
+    }
+   ]
+  },
+  "original_solve": {
+   "status": "FEASIBLE",
+   "objective": 58494269,
+   "best_bound": 2602,
+   "solver_wall_time_s": 6.1284787000000005,
+   "deterministic_time": 2.0001243507112623,
+   "total_wall_s": 6.133131599985063,
+   "time_limit_s": 10.0,
+   "deterministic_limit": 2.0,
+   "seed": 12345,
+   "workers": 1
+  },
+  "original_metrics": {
+   "total_tardiness": 719,
+   "average_tardiness": 44.9375,
+   "makespan": 269
+  },
+  "outage": {
+   "machine": "M3",
+   "start": 62,
+   "end": 143
+  },
+  "set": "dev"
+ },
+ "result": {
+  "classification": {
+   "J13.1": "completed",
+   "J10.1": "completed",
+   "J15.1": "completed",
+   "J3.1": "completed",
+   "J6.1": "completed",
+   "J4.1": "completed",
+   "J11.1": "completed",
+   "J1.1": "completed",
+   "J15.2": "completed",
+   "J13.2": "completed",
+   "J6.2": "completed",
+   "J10.2": "completed",
+   "J6.3": "completed",
+   "J14.1": "completed",
+   "J10.3": "completed",
+   "J2.1": "completed",
+   "J11.2": "completed",
+   "J12.1": "completed",
+   "J15.3": "frozen",
+   "J11.3": "frozen",
+   "J10.4": "frozen",
+   "J5.1": "interrupted",
+   "J2.2": "frozen",
+   "J2.3": "unstarted",
+   "J9.1": "unstarted",
+   "J15.4": "unstarted",
+   "J6.4": "unstarted",
+   "J11.4": "unstarted",
+   "J16.1": "unstarted",
+   "J3.2": "unstarted",
+   "J5.2": "unstarted",
+   "J2.4": "unstarted",
+   "J9.2": "unstarted",
+   "J3.3": "unstarted",
+   "J13.3": "unstarted",
+   "J1.2": "unstarted",
+   "J9.3": "unstarted",
+   "J16.2": "unstarted",
+   "J5.3": "unstarted",
+   "J13.4": "unstarted",
+   "J8.1": "unstarted",
+   "J3.4": "unstarted",
+   "J9.4": "unstarted",
+   "J16.3": "unstarted",
+   "J7.1": "unstarted",
+   "J1.3": "unstarted",
+   "J5.4": "unstarted",
+   "J7.2": "unstarted",
+   "J4.2": "unstarted",
+   "J12.2": "unstarted",
+   "J16.4": "unstarted",
+   "J4.3": "unstarted",
+   "J7.3": "unstarted",
+   "J12.3": "unstarted",
+   "J8.2": "unstarted",
+   "J7.4": "unstarted",
+   "J8.3": "unstarted",
+   "J14.2": "unstarted",
+   "J4.4": "unstarted",
+   "J12.4": "unstarted",
+   "J14.3": "unstarted",
+   "J8.4": "unstarted",
+   "J1.4": "unstarted",
+   "J14.4": "unstarted"
+  },
+  "reschedulable": [
+   "J5.1",
+   "J2.3",
+   "J15.4",
+   "J9.1",
+   "J6.4",
+   "J11.4",
+   "J16.1",
+   "J3.2",
+   "J5.2",
+   "J2.4",
+   "J9.2",
+   "J3.3",
+   "J1.2",
+   "J13.3",
+   "J16.2",
+   "J9.3",
+   "J13.4",
+   "J5.3",
+   "J3.4",
+   "J8.1",
+   "J9.4",
+   "J16.3",
+   "J7.1",
+   "J1.3",
+   "J5.4",
+   "J4.2",
+   "J7.2",
+   "J12.2",
+   "J16.4",
+   "J4.3",
+   "J7.3",
+   "J12.3",
+   "J7.4",
+   "J8.2",
+   "J14.2",
+   "J8.3",
+   "J12.4",
+   "J4.4",
+   "J1.4",
+   "J14.3",
+   "J8.4",
+   "J14.4"
+  ],
+  "heuristics": [
+   "A",
+   "B"
+  ],
+  "baselines": {
+   "A": {
+    "schedule": {
+     "executions": [
+      {
+       "op": "J13.1",
+       "machine": "M1",
+       "start": 0,
+       "end": 11,
+       "status": "completed"
+      },
+      {
+       "op": "J10.1",
+       "machine": "M2",
+       "start": 0,
+       "end": 18,
+       "status": "completed"
+      },
+      {
+       "op": "J15.1",
+       "machine": "M3",
+       "start": 0,
+       "end": 11,
+       "status": "completed"
+      },
+      {
+       "op": "J3.1",
+       "machine": "M4",
+       "start": 0,
+       "end": 10,
+       "status": "completed"
+      },
+      {
+       "op": "J6.1",
+       "machine": "M5",
+       "start": 0,
+       "end": 13,
+       "status": "completed"
+      },
+      {
+       "op": "J4.1",
+       "machine": "M6",
+       "start": 0,
+       "end": 10,
+       "status": "completed"
+      },
+      {
+       "op": "J11.1",
+       "machine": "M6",
+       "start": 10,
+       "end": 24,
+       "status": "completed"
+      },
+      {
+       "op": "J1.1",
+       "machine": "M1",
+       "start": 11,
+       "end": 26,
+       "status": "completed"
+      },
+      {
+       "op": "J15.2",
+       "machine": "M3",
+       "start": 11,
+       "end": 18,
+       "status": "completed"
+      },
+      {
+       "op": "J13.2",
+       "machine": "M4",
+       "start": 11,
+       "end": 35,
+       "status": "completed"
+      },
+      {
+       "op": "J6.2",
+       "machine": "M5",
+       "start": 13,
+       "end": 22,
+       "status": "completed"
+      },
+      {
+       "op": "J10.2",
+       "machine": "M3",
+       "start": 18,
+       "end": 27,
+       "status": "completed"
+      },
+      {
+       "op": "J6.3",
+       "machine": "M2",
+       "start": 22,
+       "end": 42,
+       "status": "completed"
+      },
+      {
+       "op": "J14.1",
+       "machine": "M5",
+       "start": 22,
+       "end": 37,
+       "status": "completed"
+      },
+      {
+       "op": "J10.3",
+       "machine": "M1",
+       "start": 27,
+       "end": 51,
+       "status": "completed"
+      },
+      {
+       "op": "J2.1",
+       "machine": "M3",
+       "start": 27,
+       "end": 57,
+       "status": "completed"
+      },
+      {
+       "op": "J11.2",
+       "machine": "M4",
+       "start": 35,
+       "end": 44,
+       "status": "completed"
+      },
+      {
+       "op": "J12.1",
+       "machine": "M5",
+       "start": 37,
+       "end": 50,
+       "status": "completed"
+      },
+      {
+       "op": "J15.3",
+       "machine": "M2",
+       "start": 42,
+       "end": 65,
+       "status": "frozen"
+      },
+      {
+       "op": "J11.3",
+       "machine": "M1",
+       "start": 51,
+       "end": 69,
+       "status": "frozen"
+      },
+      {
+       "op": "J10.4",
+       "machine": "M4",
+       "start": 51,
+       "end": 75,
+       "status": "frozen"
+      },
+      {
+       "op": "J2.2",
+       "machine": "M5",
+       "start": 57,
+       "end": 63,
+       "status": "frozen"
+      },
+      {
+       "op": "J2.3",
+       "machine": "M6",
+       "start": 63,
+       "end": 84,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J9.1",
+       "machine": "M2",
+       "start": 65,
+       "end": 93,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J15.4",
+       "machine": "M5",
+       "start": 65,
+       "end": 88,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J6.4",
+       "machine": "M1",
+       "start": 69,
+       "end": 76,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J11.4",
+       "machine": "M4",
+       "start": 75,
+       "end": 90,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J16.1",
+       "machine": "M1",
+       "start": 76,
+       "end": 100,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J2.4",
+       "machine": "M5",
+       "start": 88,
+       "end": 100,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J9.2",
+       "machine": "M4",
+       "start": 93,
+       "end": 104,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J13.3",
+       "machine": "M1",
+       "start": 100,
+       "end": 116,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J1.2",
+       "machine": "M5",
+       "start": 100,
+       "end": 121,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J9.3",
+       "machine": "M2",
+       "start": 104,
+       "end": 126,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J16.2",
+       "machine": "M4",
+       "start": 104,
+       "end": 128,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J9.4",
+       "machine": "M2",
+       "start": 126,
+       "end": 134,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J16.3",
+       "machine": "M4",
+       "start": 128,
+       "end": 155,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J7.1",
+       "machine": "M2",
+       "start": 134,
+       "end": 152,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J5.1",
+       "machine": "M3",
+       "start": 143,
+       "end": 170,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J4.2",
+       "machine": "M2",
+       "start": 152,
+       "end": 173,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J12.2",
+       "machine": "M4",
+       "start": 155,
+       "end": 179,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J3.2",
+       "machine": "M3",
+       "start": 170,
+       "end": 184,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J5.2",
+       "machine": "M6",
+       "start": 170,
+       "end": 195,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J4.3",
+       "machine": "M2",
+       "start": 173,
+       "end": 188,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J3.3",
+       "machine": "M3",
+       "start": 184,
+       "end": 209,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J5.3",
+       "machine": "M1",
+       "start": 195,
+       "end": 223,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J13.4",
+       "machine": "M6",
+       "start": 195,
+       "end": 215,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J8.1",
+       "machine": "M3",
+       "start": 209,
+       "end": 219,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J3.4",
+       "machine": "M5",
+       "start": 209,
+       "end": 232,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J1.3",
+       "machine": "M6",
+       "start": 215,
+       "end": 240,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J7.2",
+       "machine": "M1",
+       "start": 223,
+       "end": 245,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J5.4",
+       "machine": "M3",
+       "start": 223,
+       "end": 237,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J16.4",
+       "machine": "M5",
+       "start": 232,
+       "end": 244,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J12.3",
+       "machine": "M1",
+       "start": 245,
+       "end": 260,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J7.3",
+       "machine": "M5",
+       "start": 245,
+       "end": 250,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J8.2",
+       "machine": "M5",
+       "start": 250,
+       "end": 263,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J7.4",
+       "machine": "M6",
+       "start": 250,
+       "end": 257,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J4.4",
+       "machine": "M1",
+       "start": 260,
+       "end": 280,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J12.4",
+       "machine": "M6",
+       "start": 260,
+       "end": 285,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J8.3",
+       "machine": "M4",
+       "start": 263,
+       "end": 286,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J14.2",
+       "machine": "M5",
+       "start": 263,
+       "end": 286,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J14.3",
+       "machine": "M1",
+       "start": 286,
+       "end": 315,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J8.4",
+       "machine": "M2",
+       "start": 286,
+       "end": 295,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J1.4",
+       "machine": "M5",
+       "start": 286,
+       "end": 316,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J14.4",
+       "machine": "M3",
+       "start": 315,
+       "end": 340,
+       "status": "rescheduled"
+      }
+     ],
+     "fragments": [
+      {
+       "op": "J5.1",
+       "machine": "M3",
+       "start": 57,
+       "end": 62
+      }
+     ]
+    },
+    "validation": {
+     "valid": true,
+     "errors": [],
+     "metrics": {
+      "total_tardiness": 1456,
+      "average_tardiness": 91.0,
+      "stability": 1817,
+      "reschedulable": 42,
+      "interrupted": 1,
+      "frozen": 4,
+      "completed": 18,
+      "makespan": 340
+     },
+     "classification": {
+      "J13.1": "completed",
+      "J10.1": "completed",
+      "J15.1": "completed",
+      "J3.1": "completed",
+      "J6.1": "completed",
+      "J4.1": "completed",
+      "J11.1": "completed",
+      "J1.1": "completed",
+      "J15.2": "completed",
+      "J13.2": "completed",
+      "J6.2": "completed",
+      "J10.2": "completed",
+      "J6.3": "completed",
+      "J14.1": "completed",
+      "J10.3": "completed",
+      "J2.1": "completed",
+      "J11.2": "completed",
+      "J12.1": "completed",
+      "J15.3": "frozen",
+      "J11.3": "frozen",
+      "J10.4": "frozen",
+      "J5.1": "interrupted",
+      "J2.2": "frozen",
+      "J2.3": "unstarted",
+      "J9.1": "unstarted",
+      "J15.4": "unstarted",
+      "J6.4": "unstarted",
+      "J11.4": "unstarted",
+      "J16.1": "unstarted",
+      "J3.2": "unstarted",
+      "J5.2": "unstarted",
+      "J2.4": "unstarted",
+      "J9.2": "unstarted",
+      "J3.3": "unstarted",
+      "J13.3": "unstarted",
+      "J1.2": "unstarted",
+      "J9.3": "unstarted",
+      "J16.2": "unstarted",
+      "J5.3": "unstarted",
+      "J13.4": "unstarted",
+      "J8.1": "unstarted",
+      "J3.4": "unstarted",
+      "J9.4": "unstarted",
+      "J16.3": "unstarted",
+      "J7.1": "unstarted",
+      "J1.3": "unstarted",
+      "J5.4": "unstarted",
+      "J7.2": "unstarted",
+      "J4.2": "unstarted",
+      "J12.2": "unstarted",
+      "J16.4": "unstarted",
+      "J4.3": "unstarted",
+      "J7.3": "unstarted",
+      "J12.3": "unstarted",
+      "J8.2": "unstarted",
+      "J7.4": "unstarted",
+      "J8.3": "unstarted",
+      "J14.2": "unstarted",
+      "J4.4": "unstarted",
+      "J12.4": "unstarted",
+      "J14.3": "unstarted",
+      "J8.4": "unstarted",
+      "J1.4": "unstarted",
+      "J14.4": "unstarted"
+     }
+    },
+    "valid": true,
+    "admissible": true,
+    "total_tardiness": 1456,
+    "stability": 1817,
+    "runtime_s": 5.989999044686556e-05,
+    "reassigned": 0,
+    "moved": 24
+   },
+   "B": {
+    "schedule": {
+     "executions": [
+      {
+       "op": "J13.1",
+       "machine": "M1",
+       "start": 0,
+       "end": 11,
+       "status": "completed"
+      },
+      {
+       "op": "J10.1",
+       "machine": "M2",
+       "start": 0,
+       "end": 18,
+       "status": "completed"
+      },
+      {
+       "op": "J15.1",
+       "machine": "M3",
+       "start": 0,
+       "end": 11,
+       "status": "completed"
+      },
+      {
+       "op": "J3.1",
+       "machine": "M4",
+       "start": 0,
+       "end": 10,
+       "status": "completed"
+      },
+      {
+       "op": "J6.1",
+       "machine": "M5",
+       "start": 0,
+       "end": 13,
+       "status": "completed"
+      },
+      {
+       "op": "J4.1",
+       "machine": "M6",
+       "start": 0,
+       "end": 10,
+       "status": "completed"
+      },
+      {
+       "op": "J11.1",
+       "machine": "M6",
+       "start": 10,
+       "end": 24,
+       "status": "completed"
+      },
+      {
+       "op": "J1.1",
+       "machine": "M1",
+       "start": 11,
+       "end": 26,
+       "status": "completed"
+      },
+      {
+       "op": "J15.2",
+       "machine": "M3",
+       "start": 11,
+       "end": 18,
+       "status": "completed"
+      },
+      {
+       "op": "J13.2",
+       "machine": "M4",
+       "start": 11,
+       "end": 35,
+       "status": "completed"
+      },
+      {
+       "op": "J6.2",
+       "machine": "M5",
+       "start": 13,
+       "end": 22,
+       "status": "completed"
+      },
+      {
+       "op": "J10.2",
+       "machine": "M3",
+       "start": 18,
+       "end": 27,
+       "status": "completed"
+      },
+      {
+       "op": "J6.3",
+       "machine": "M2",
+       "start": 22,
+       "end": 42,
+       "status": "completed"
+      },
+      {
+       "op": "J14.1",
+       "machine": "M5",
+       "start": 22,
+       "end": 37,
+       "status": "completed"
+      },
+      {
+       "op": "J10.3",
+       "machine": "M1",
+       "start": 27,
+       "end": 51,
+       "status": "completed"
+      },
+      {
+       "op": "J2.1",
+       "machine": "M3",
+       "start": 27,
+       "end": 57,
+       "status": "completed"
+      },
+      {
+       "op": "J11.2",
+       "machine": "M4",
+       "start": 35,
+       "end": 44,
+       "status": "completed"
+      },
+      {
+       "op": "J12.1",
+       "machine": "M5",
+       "start": 37,
+       "end": 50,
+       "status": "completed"
+      },
+      {
+       "op": "J15.3",
+       "machine": "M2",
+       "start": 42,
+       "end": 65,
+       "status": "frozen"
+      },
+      {
+       "op": "J11.3",
+       "machine": "M1",
+       "start": 51,
+       "end": 69,
+       "status": "frozen"
+      },
+      {
+       "op": "J10.4",
+       "machine": "M4",
+       "start": 51,
+       "end": 75,
+       "status": "frozen"
+      },
+      {
+       "op": "J2.2",
+       "machine": "M5",
+       "start": 57,
+       "end": 63,
+       "status": "frozen"
+      },
+      {
+       "op": "J13.3",
+       "machine": "M5",
+       "start": 63,
+       "end": 82,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J2.3",
+       "machine": "M6",
+       "start": 63,
+       "end": 84,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J7.1",
+       "machine": "M2",
+       "start": 65,
+       "end": 83,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J3.2",
+       "machine": "M1",
+       "start": 69,
+       "end": 84,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J11.4",
+       "machine": "M4",
+       "start": 75,
+       "end": 90,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J7.2",
+       "machine": "M2",
+       "start": 83,
+       "end": 106,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J3.3",
+       "machine": "M1",
+       "start": 84,
+       "end": 108,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J2.4",
+       "machine": "M5",
+       "start": 84,
+       "end": 96,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J13.4",
+       "machine": "M6",
+       "start": 84,
+       "end": 104,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J8.1",
+       "machine": "M4",
+       "start": 90,
+       "end": 101,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J8.2",
+       "machine": "M5",
+       "start": 101,
+       "end": 114,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J14.2",
+       "machine": "M6",
+       "start": 104,
+       "end": 122,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J4.2",
+       "machine": "M2",
+       "start": 106,
+       "end": 127,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J7.3",
+       "machine": "M4",
+       "start": 106,
+       "end": 111,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J7.4",
+       "machine": "M1",
+       "start": 111,
+       "end": 117,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J8.3",
+       "machine": "M4",
+       "start": 114,
+       "end": 137,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J3.4",
+       "machine": "M5",
+       "start": 114,
+       "end": 137,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J15.4",
+       "machine": "M1",
+       "start": 117,
+       "end": 146,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J9.1",
+       "machine": "M6",
+       "start": 122,
+       "end": 152,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J8.4",
+       "machine": "M2",
+       "start": 137,
+       "end": 146,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J14.3",
+       "machine": "M4",
+       "start": 137,
+       "end": 167,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J6.4",
+       "machine": "M5",
+       "start": 137,
+       "end": 144,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J5.1",
+       "machine": "M3",
+       "start": 143,
+       "end": 170,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J12.2",
+       "machine": "M5",
+       "start": 144,
+       "end": 163,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J4.3",
+       "machine": "M1",
+       "start": 146,
+       "end": 161,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J9.2",
+       "machine": "M6",
+       "start": 152,
+       "end": 162,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J4.4",
+       "machine": "M1",
+       "start": 161,
+       "end": 181,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J9.3",
+       "machine": "M2",
+       "start": 162,
+       "end": 184,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J12.3",
+       "machine": "M4",
+       "start": 167,
+       "end": 181,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J14.4",
+       "machine": "M5",
+       "start": 167,
+       "end": 192,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J5.2",
+       "machine": "M6",
+       "start": 170,
+       "end": 195,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J12.4",
+       "machine": "M3",
+       "start": 181,
+       "end": 201,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J16.1",
+       "machine": "M4",
+       "start": 181,
+       "end": 202,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J9.4",
+       "machine": "M2",
+       "start": 184,
+       "end": 192,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J1.2",
+       "machine": "M5",
+       "start": 192,
+       "end": 213,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J5.3",
+       "machine": "M1",
+       "start": 195,
+       "end": 223,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J16.2",
+       "machine": "M6",
+       "start": 202,
+       "end": 225,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J1.3",
+       "machine": "M5",
+       "start": 213,
+       "end": 238,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J5.4",
+       "machine": "M3",
+       "start": 223,
+       "end": 237,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J16.3",
+       "machine": "M2",
+       "start": 225,
+       "end": 252,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J1.4",
+       "machine": "M3",
+       "start": 238,
+       "end": 259,
+       "status": "rescheduled"
+      },
+      {
+       "op": "J16.4",
+       "machine": "M5",
+       "start": 252,
+       "end": 264,
+       "status": "rescheduled"
+      }
+     ],
+     "fragments": [
+      {
+       "op": "J5.1",
+       "machine": "M3",
+       "start": 57,
+       "end": 62
+      }
+     ]
+    },
+    "validation": {
+     "valid": true,
+     "errors": [],
+     "metrics": {
+      "total_tardiness": 692,
+      "average_tardiness": 43.25,
+      "stability": 2308,
+      "reschedulable": 42,
+      "interrupted": 1,
+      "frozen": 4,
+      "completed": 18,
+      "makespan": 264
+     },
+     "classification": {
+      "J13.1": "completed",
+      "J10.1": "completed",
+      "J15.1": "completed",
+      "J3.1": "completed",
+      "J6.1": "completed",
+      "J4.1": "completed",
+      "J11.1": "completed",
+      "J1.1": "completed",
+      "J15.2": "completed",
+      "J13.2": "completed",
+      "J6.2": "completed",
+      "J10.2": "completed",
+      "J6.3": "completed",
+      "J14.1": "completed",
+      "J10.3": "completed",
+      "J2.1": "completed",
+      "J11.2": "completed",
+      "J12.1": "completed",
+      "J15.3": "frozen",
+      "J11.3": "frozen",
+      "J10.4": "frozen",
+      "J5.1": "interrupted",
+      "J2.2": "frozen",
+      "J2.3": "unstarted",
+      "J9.1": "unstarted",
+      "J15.4": "unstarted",
+      "J6.4": "unstarted",
+      "J11.4": "unstarted",
+      "J16.1": "unstarted",
+      "J3.2": "unstarted",
+      "J5.2": "unstarted",
+      "J2.4": "unstarted",
+      "J9.2": "unstarted",
+      "J3.3": "unstarted",
+      "J13.3": "unstarted",
+      "J1.2": "unstarted",
+      "J9.3": "unstarted",
+      "J16.2": "unstarted",
+      "J5.3": "unstarted",
+      "J13.4": "unstarted",
+      "J8.1": "unstarted",
+      "J3.4": "unstarted",
+      "J9.4": "unstarted",
+      "J16.3": "unstarted",
+      "J7.1": "unstarted",
+      "J1.3": "unstarted",
+      "J5.4": "unstarted",
+      "J7.2": "unstarted",
+      "J4.2": "unstarted",
+      "J12.2": "unstarted",
+      "J16.4": "unstarted",
+      "J4.3": "unstarted",
+      "J7.3": "unstarted",
+      "J12.3": "unstarted",
+      "J8.2": "unstarted",
+      "J7.4": "unstarted",
+      "J8.3": "unstarted",
+      "J14.2": "unstarted",
+      "J4.4": "unstarted",
+      "J12.4": "unstarted",
+      "J14.3": "unstarted",
+      "J8.4": "unstarted",
+      "J1.4": "unstarted",
+      "J14.4": "unstarted"
+     }
+    },
+    "valid": true,
+    "admissible": false,
+    "total_tardiness": 692,
+    "stability": 2308,
+    "runtime_s": 0.0005800999933853745,
+    "reassigned": 23,
+    "moved": 40
+   }
+  },
+  "repair": {
+   "executions": [
+    {
+     "op": "J13.1",
+     "machine": "M1",
+     "start": 0,
+     "end": 11,
+     "status": "completed"
+    },
+    {
+     "op": "J10.1",
+     "machine": "M2",
+     "start": 0,
+     "end": 18,
+     "status": "completed"
+    },
+    {
+     "op": "J15.1",
+     "machine": "M3",
+     "start": 0,
+     "end": 11,
+     "status": "completed"
+    },
+    {
+     "op": "J3.1",
+     "machine": "M4",
+     "start": 0,
+     "end": 10,
+     "status": "completed"
+    },
+    {
+     "op": "J6.1",
+     "machine": "M5",
+     "start": 0,
+     "end": 13,
+     "status": "completed"
+    },
+    {
+     "op": "J4.1",
+     "machine": "M6",
+     "start": 0,
+     "end": 10,
+     "status": "completed"
+    },
+    {
+     "op": "J11.1",
+     "machine": "M6",
+     "start": 10,
+     "end": 24,
+     "status": "completed"
+    },
+    {
+     "op": "J1.1",
+     "machine": "M1",
+     "start": 11,
+     "end": 26,
+     "status": "completed"
+    },
+    {
+     "op": "J15.2",
+     "machine": "M3",
+     "start": 11,
+     "end": 18,
+     "status": "completed"
+    },
+    {
+     "op": "J13.2",
+     "machine": "M4",
+     "start": 11,
+     "end": 35,
+     "status": "completed"
+    },
+    {
+     "op": "J6.2",
+     "machine": "M5",
+     "start": 13,
+     "end": 22,
+     "status": "completed"
+    },
+    {
+     "op": "J10.2",
+     "machine": "M3",
+     "start": 18,
+     "end": 27,
+     "status": "completed"
+    },
+    {
+     "op": "J6.3",
+     "machine": "M2",
+     "start": 22,
+     "end": 42,
+     "status": "completed"
+    },
+    {
+     "op": "J14.1",
+     "machine": "M5",
+     "start": 22,
+     "end": 37,
+     "status": "completed"
+    },
+    {
+     "op": "J10.3",
+     "machine": "M1",
+     "start": 27,
+     "end": 51,
+     "status": "completed"
+    },
+    {
+     "op": "J2.1",
+     "machine": "M3",
+     "start": 27,
+     "end": 57,
+     "status": "completed"
+    },
+    {
+     "op": "J11.2",
+     "machine": "M4",
+     "start": 35,
+     "end": 44,
+     "status": "completed"
+    },
+    {
+     "op": "J12.1",
+     "machine": "M5",
+     "start": 37,
+     "end": 50,
+     "status": "completed"
+    },
+    {
+     "op": "J15.3",
+     "machine": "M2",
+     "start": 42,
+     "end": 65,
+     "status": "frozen"
+    },
+    {
+     "op": "J11.3",
+     "machine": "M1",
+     "start": 51,
+     "end": 69,
+     "status": "frozen"
+    },
+    {
+     "op": "J10.4",
+     "machine": "M4",
+     "start": 51,
+     "end": 75,
+     "status": "frozen"
+    },
+    {
+     "op": "J2.2",
+     "machine": "M5",
+     "start": 57,
+     "end": 63,
+     "status": "frozen"
+    },
+    {
+     "op": "J2.3",
+     "machine": "M6",
+     "start": 63,
+     "end": 84,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.1",
+     "machine": "M2",
+     "start": 65,
+     "end": 93,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J15.4",
+     "machine": "M5",
+     "start": 65,
+     "end": 88,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J6.4",
+     "machine": "M1",
+     "start": 69,
+     "end": 76,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J11.4",
+     "machine": "M4",
+     "start": 75,
+     "end": 90,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.1",
+     "machine": "M1",
+     "start": 76,
+     "end": 100,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J2.4",
+     "machine": "M5",
+     "start": 88,
+     "end": 100,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.2",
+     "machine": "M4",
+     "start": 93,
+     "end": 104,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J13.3",
+     "machine": "M1",
+     "start": 100,
+     "end": 116,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.2",
+     "machine": "M5",
+     "start": 100,
+     "end": 121,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.3",
+     "machine": "M2",
+     "start": 104,
+     "end": 126,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.2",
+     "machine": "M4",
+     "start": 104,
+     "end": 128,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.4",
+     "machine": "M2",
+     "start": 126,
+     "end": 134,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.3",
+     "machine": "M4",
+     "start": 128,
+     "end": 155,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.1",
+     "machine": "M2",
+     "start": 134,
+     "end": 152,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.1",
+     "machine": "M3",
+     "start": 143,
+     "end": 170,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.2",
+     "machine": "M2",
+     "start": 152,
+     "end": 173,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.2",
+     "machine": "M4",
+     "start": 155,
+     "end": 179,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.2",
+     "machine": "M3",
+     "start": 170,
+     "end": 184,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.2",
+     "machine": "M6",
+     "start": 170,
+     "end": 195,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.3",
+     "machine": "M2",
+     "start": 173,
+     "end": 188,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.3",
+     "machine": "M3",
+     "start": 184,
+     "end": 209,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.3",
+     "machine": "M1",
+     "start": 195,
+     "end": 223,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J13.4",
+     "machine": "M6",
+     "start": 195,
+     "end": 215,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.1",
+     "machine": "M3",
+     "start": 209,
+     "end": 219,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.4",
+     "machine": "M5",
+     "start": 209,
+     "end": 232,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.3",
+     "machine": "M6",
+     "start": 215,
+     "end": 240,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.2",
+     "machine": "M1",
+     "start": 223,
+     "end": 245,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.4",
+     "machine": "M3",
+     "start": 223,
+     "end": 237,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.4",
+     "machine": "M5",
+     "start": 232,
+     "end": 244,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.3",
+     "machine": "M1",
+     "start": 245,
+     "end": 260,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.3",
+     "machine": "M5",
+     "start": 245,
+     "end": 250,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.2",
+     "machine": "M5",
+     "start": 250,
+     "end": 263,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.4",
+     "machine": "M6",
+     "start": 250,
+     "end": 257,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.4",
+     "machine": "M1",
+     "start": 260,
+     "end": 280,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.4",
+     "machine": "M6",
+     "start": 260,
+     "end": 285,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.3",
+     "machine": "M4",
+     "start": 263,
+     "end": 286,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.2",
+     "machine": "M5",
+     "start": 263,
+     "end": 286,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.3",
+     "machine": "M1",
+     "start": 286,
+     "end": 315,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.4",
+     "machine": "M2",
+     "start": 286,
+     "end": 295,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.4",
+     "machine": "M5",
+     "start": 286,
+     "end": 316,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.4",
+     "machine": "M3",
+     "start": 315,
+     "end": 340,
+     "status": "rescheduled"
+    }
+   ],
+   "fragments": [
+    {
+     "op": "J5.1",
+     "machine": "M3",
+     "start": 57,
+     "end": 62
+    }
+   ]
+  },
+  "repair_validation": {
+   "valid": true,
+   "errors": [],
+   "metrics": {
+    "total_tardiness": 1456,
+    "average_tardiness": 91.0,
+    "stability": 1817,
+    "reschedulable": 42,
+    "interrupted": 1,
+    "frozen": 4,
+    "completed": 18,
+    "makespan": 340
+   },
+   "classification": {
+    "J13.1": "completed",
+    "J10.1": "completed",
+    "J15.1": "completed",
+    "J3.1": "completed",
+    "J6.1": "completed",
+    "J4.1": "completed",
+    "J11.1": "completed",
+    "J1.1": "completed",
+    "J15.2": "completed",
+    "J13.2": "completed",
+    "J6.2": "completed",
+    "J10.2": "completed",
+    "J6.3": "completed",
+    "J14.1": "completed",
+    "J10.3": "completed",
+    "J2.1": "completed",
+    "J11.2": "completed",
+    "J12.1": "completed",
+    "J15.3": "frozen",
+    "J11.3": "frozen",
+    "J10.4": "frozen",
+    "J5.1": "interrupted",
+    "J2.2": "frozen",
+    "J2.3": "unstarted",
+    "J9.1": "unstarted",
+    "J15.4": "unstarted",
+    "J6.4": "unstarted",
+    "J11.4": "unstarted",
+    "J16.1": "unstarted",
+    "J3.2": "unstarted",
+    "J5.2": "unstarted",
+    "J2.4": "unstarted",
+    "J9.2": "unstarted",
+    "J3.3": "unstarted",
+    "J13.3": "unstarted",
+    "J1.2": "unstarted",
+    "J9.3": "unstarted",
+    "J16.2": "unstarted",
+    "J5.3": "unstarted",
+    "J13.4": "unstarted",
+    "J8.1": "unstarted",
+    "J3.4": "unstarted",
+    "J9.4": "unstarted",
+    "J16.3": "unstarted",
+    "J7.1": "unstarted",
+    "J1.3": "unstarted",
+    "J5.4": "unstarted",
+    "J7.2": "unstarted",
+    "J4.2": "unstarted",
+    "J12.2": "unstarted",
+    "J16.4": "unstarted",
+    "J4.3": "unstarted",
+    "J7.3": "unstarted",
+    "J12.3": "unstarted",
+    "J8.2": "unstarted",
+    "J7.4": "unstarted",
+    "J8.3": "unstarted",
+    "J14.2": "unstarted",
+    "J4.4": "unstarted",
+    "J12.4": "unstarted",
+    "J14.3": "unstarted",
+    "J8.4": "unstarted",
+    "J1.4": "unstarted",
+    "J14.4": "unstarted"
+   }
+  },
+  "d_max": 1817,
+  "best_heuristic": "A",
+  "fallback_schedule": {
+   "executions": [
+    {
+     "op": "J13.1",
+     "machine": "M1",
+     "start": 0,
+     "end": 11,
+     "status": "completed"
+    },
+    {
+     "op": "J10.1",
+     "machine": "M2",
+     "start": 0,
+     "end": 18,
+     "status": "completed"
+    },
+    {
+     "op": "J15.1",
+     "machine": "M3",
+     "start": 0,
+     "end": 11,
+     "status": "completed"
+    },
+    {
+     "op": "J3.1",
+     "machine": "M4",
+     "start": 0,
+     "end": 10,
+     "status": "completed"
+    },
+    {
+     "op": "J6.1",
+     "machine": "M5",
+     "start": 0,
+     "end": 13,
+     "status": "completed"
+    },
+    {
+     "op": "J4.1",
+     "machine": "M6",
+     "start": 0,
+     "end": 10,
+     "status": "completed"
+    },
+    {
+     "op": "J11.1",
+     "machine": "M6",
+     "start": 10,
+     "end": 24,
+     "status": "completed"
+    },
+    {
+     "op": "J1.1",
+     "machine": "M1",
+     "start": 11,
+     "end": 26,
+     "status": "completed"
+    },
+    {
+     "op": "J15.2",
+     "machine": "M3",
+     "start": 11,
+     "end": 18,
+     "status": "completed"
+    },
+    {
+     "op": "J13.2",
+     "machine": "M4",
+     "start": 11,
+     "end": 35,
+     "status": "completed"
+    },
+    {
+     "op": "J6.2",
+     "machine": "M5",
+     "start": 13,
+     "end": 22,
+     "status": "completed"
+    },
+    {
+     "op": "J10.2",
+     "machine": "M3",
+     "start": 18,
+     "end": 27,
+     "status": "completed"
+    },
+    {
+     "op": "J6.3",
+     "machine": "M2",
+     "start": 22,
+     "end": 42,
+     "status": "completed"
+    },
+    {
+     "op": "J14.1",
+     "machine": "M5",
+     "start": 22,
+     "end": 37,
+     "status": "completed"
+    },
+    {
+     "op": "J10.3",
+     "machine": "M1",
+     "start": 27,
+     "end": 51,
+     "status": "completed"
+    },
+    {
+     "op": "J2.1",
+     "machine": "M3",
+     "start": 27,
+     "end": 57,
+     "status": "completed"
+    },
+    {
+     "op": "J11.2",
+     "machine": "M4",
+     "start": 35,
+     "end": 44,
+     "status": "completed"
+    },
+    {
+     "op": "J12.1",
+     "machine": "M5",
+     "start": 37,
+     "end": 50,
+     "status": "completed"
+    },
+    {
+     "op": "J15.3",
+     "machine": "M2",
+     "start": 42,
+     "end": 65,
+     "status": "frozen"
+    },
+    {
+     "op": "J11.3",
+     "machine": "M1",
+     "start": 51,
+     "end": 69,
+     "status": "frozen"
+    },
+    {
+     "op": "J10.4",
+     "machine": "M4",
+     "start": 51,
+     "end": 75,
+     "status": "frozen"
+    },
+    {
+     "op": "J2.2",
+     "machine": "M5",
+     "start": 57,
+     "end": 63,
+     "status": "frozen"
+    },
+    {
+     "op": "J2.3",
+     "machine": "M6",
+     "start": 63,
+     "end": 84,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.1",
+     "machine": "M2",
+     "start": 65,
+     "end": 93,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J15.4",
+     "machine": "M5",
+     "start": 65,
+     "end": 88,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J6.4",
+     "machine": "M1",
+     "start": 69,
+     "end": 76,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J11.4",
+     "machine": "M4",
+     "start": 75,
+     "end": 90,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.1",
+     "machine": "M1",
+     "start": 76,
+     "end": 100,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J2.4",
+     "machine": "M5",
+     "start": 88,
+     "end": 100,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.2",
+     "machine": "M4",
+     "start": 93,
+     "end": 104,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J13.3",
+     "machine": "M1",
+     "start": 100,
+     "end": 116,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.2",
+     "machine": "M5",
+     "start": 100,
+     "end": 121,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.3",
+     "machine": "M2",
+     "start": 104,
+     "end": 126,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.2",
+     "machine": "M4",
+     "start": 104,
+     "end": 128,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.4",
+     "machine": "M2",
+     "start": 126,
+     "end": 134,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.3",
+     "machine": "M4",
+     "start": 128,
+     "end": 155,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.1",
+     "machine": "M2",
+     "start": 134,
+     "end": 152,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.1",
+     "machine": "M3",
+     "start": 143,
+     "end": 170,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.2",
+     "machine": "M2",
+     "start": 152,
+     "end": 173,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.2",
+     "machine": "M4",
+     "start": 155,
+     "end": 179,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.2",
+     "machine": "M3",
+     "start": 170,
+     "end": 184,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.2",
+     "machine": "M6",
+     "start": 170,
+     "end": 195,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.3",
+     "machine": "M2",
+     "start": 173,
+     "end": 188,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.3",
+     "machine": "M3",
+     "start": 184,
+     "end": 209,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.3",
+     "machine": "M1",
+     "start": 195,
+     "end": 223,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J13.4",
+     "machine": "M6",
+     "start": 195,
+     "end": 215,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.1",
+     "machine": "M3",
+     "start": 209,
+     "end": 219,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.4",
+     "machine": "M5",
+     "start": 209,
+     "end": 232,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.3",
+     "machine": "M6",
+     "start": 215,
+     "end": 240,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.2",
+     "machine": "M1",
+     "start": 223,
+     "end": 245,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.4",
+     "machine": "M3",
+     "start": 223,
+     "end": 237,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.4",
+     "machine": "M5",
+     "start": 232,
+     "end": 244,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.3",
+     "machine": "M1",
+     "start": 245,
+     "end": 260,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.3",
+     "machine": "M5",
+     "start": 245,
+     "end": 250,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.2",
+     "machine": "M5",
+     "start": 250,
+     "end": 263,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.4",
+     "machine": "M6",
+     "start": 250,
+     "end": 257,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.4",
+     "machine": "M1",
+     "start": 260,
+     "end": 280,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.4",
+     "machine": "M6",
+     "start": 260,
+     "end": 285,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.3",
+     "machine": "M4",
+     "start": 263,
+     "end": 286,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.2",
+     "machine": "M5",
+     "start": 263,
+     "end": 286,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.3",
+     "machine": "M1",
+     "start": 286,
+     "end": 315,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.4",
+     "machine": "M2",
+     "start": 286,
+     "end": 295,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.4",
+     "machine": "M5",
+     "start": 286,
+     "end": 316,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.4",
+     "machine": "M3",
+     "start": 315,
+     "end": 340,
+     "status": "rescheduled"
+    }
+   ],
+   "fragments": [
+    {
+     "op": "J5.1",
+     "machine": "M3",
+     "start": 57,
+     "end": 62
+    }
+   ]
+  },
+  "solver": {
+   "status": "FEASIBLE",
+   "objective": 690,
+   "best_bound": 95,
+   "solver_wall_time_s": 2.0007709,
+   "solver_user_time_s": 2.0007709,
+   "solve_call_wall_s": 2.0010946999536827,
+   "model_build_s": 0.0034564000088721514,
+   "num_branches": 27793,
+   "num_conflicts": 4633,
+   "params": {
+    "max_time_in_seconds": 2.0,
+    "num_workers": 1,
+    "random_seed": 12345,
+    "hint_provided": true
+   },
+   "horizon": 1140,
+   "d_max": 1817,
+   "num_reschedulable": 42,
+   "tardiness_formulation": "exact",
+   "raw_objective_value": 690.0,
+   "raw_best_bound": 95.0,
+   "solver_job_tardiness": {
+    "J1": 60,
+    "J2": 6,
+    "J3": 33,
+    "J4": 83,
+    "J5": 113,
+    "J6": 0,
+    "J7": 64,
+    "J8": 125,
+    "J9": 0,
+    "J10": 0,
+    "J11": 0,
+    "J12": 76,
+    "J13": 7,
+    "J14": 41,
+    "J15": 0,
+    "J16": 81
+   },
+   "solver_stability": 1344
+  },
+  "candidate": {
+   "executions": [
+    {
+     "op": "J13.1",
+     "machine": "M1",
+     "start": 0,
+     "end": 11,
+     "status": "completed"
+    },
+    {
+     "op": "J10.1",
+     "machine": "M2",
+     "start": 0,
+     "end": 18,
+     "status": "completed"
+    },
+    {
+     "op": "J15.1",
+     "machine": "M3",
+     "start": 0,
+     "end": 11,
+     "status": "completed"
+    },
+    {
+     "op": "J3.1",
+     "machine": "M4",
+     "start": 0,
+     "end": 10,
+     "status": "completed"
+    },
+    {
+     "op": "J6.1",
+     "machine": "M5",
+     "start": 0,
+     "end": 13,
+     "status": "completed"
+    },
+    {
+     "op": "J4.1",
+     "machine": "M6",
+     "start": 0,
+     "end": 10,
+     "status": "completed"
+    },
+    {
+     "op": "J11.1",
+     "machine": "M6",
+     "start": 10,
+     "end": 24,
+     "status": "completed"
+    },
+    {
+     "op": "J1.1",
+     "machine": "M1",
+     "start": 11,
+     "end": 26,
+     "status": "completed"
+    },
+    {
+     "op": "J15.2",
+     "machine": "M3",
+     "start": 11,
+     "end": 18,
+     "status": "completed"
+    },
+    {
+     "op": "J13.2",
+     "machine": "M4",
+     "start": 11,
+     "end": 35,
+     "status": "completed"
+    },
+    {
+     "op": "J6.2",
+     "machine": "M5",
+     "start": 13,
+     "end": 22,
+     "status": "completed"
+    },
+    {
+     "op": "J10.2",
+     "machine": "M3",
+     "start": 18,
+     "end": 27,
+     "status": "completed"
+    },
+    {
+     "op": "J6.3",
+     "machine": "M2",
+     "start": 22,
+     "end": 42,
+     "status": "completed"
+    },
+    {
+     "op": "J14.1",
+     "machine": "M5",
+     "start": 22,
+     "end": 37,
+     "status": "completed"
+    },
+    {
+     "op": "J10.3",
+     "machine": "M1",
+     "start": 27,
+     "end": 51,
+     "status": "completed"
+    },
+    {
+     "op": "J2.1",
+     "machine": "M3",
+     "start": 27,
+     "end": 57,
+     "status": "completed"
+    },
+    {
+     "op": "J11.2",
+     "machine": "M4",
+     "start": 35,
+     "end": 44,
+     "status": "completed"
+    },
+    {
+     "op": "J12.1",
+     "machine": "M5",
+     "start": 37,
+     "end": 50,
+     "status": "completed"
+    },
+    {
+     "op": "J15.3",
+     "machine": "M2",
+     "start": 42,
+     "end": 65,
+     "status": "frozen"
+    },
+    {
+     "op": "J11.3",
+     "machine": "M1",
+     "start": 51,
+     "end": 69,
+     "status": "frozen"
+    },
+    {
+     "op": "J10.4",
+     "machine": "M4",
+     "start": 51,
+     "end": 75,
+     "status": "frozen"
+    },
+    {
+     "op": "J2.2",
+     "machine": "M5",
+     "start": 57,
+     "end": 63,
+     "status": "frozen"
+    },
+    {
+     "op": "J9.1",
+     "machine": "M5",
+     "start": 63,
+     "end": 89,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J2.3",
+     "machine": "M6",
+     "start": 63,
+     "end": 84,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J13.3",
+     "machine": "M1",
+     "start": 69,
+     "end": 85,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J11.4",
+     "machine": "M4",
+     "start": 75,
+     "end": 90,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J2.4",
+     "machine": "M2",
+     "start": 84,
+     "end": 97,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J13.4",
+     "machine": "M6",
+     "start": 85,
+     "end": 105,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.2",
+     "machine": "M1",
+     "start": 86,
+     "end": 101,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.2",
+     "machine": "M4",
+     "start": 90,
+     "end": 101,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J15.4",
+     "machine": "M5",
+     "start": 90,
+     "end": 113,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.3",
+     "machine": "M1",
+     "start": 101,
+     "end": 125,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.3",
+     "machine": "M2",
+     "start": 101,
+     "end": 123,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.1",
+     "machine": "M4",
+     "start": 101,
+     "end": 115,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.2",
+     "machine": "M6",
+     "start": 106,
+     "end": 124,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J6.4",
+     "machine": "M5",
+     "start": 113,
+     "end": 120,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.2",
+     "machine": "M4",
+     "start": 115,
+     "end": 140,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.2",
+     "machine": "M1",
+     "start": 125,
+     "end": 147,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.4",
+     "machine": "M5",
+     "start": 125,
+     "end": 148,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.3",
+     "machine": "M2",
+     "start": 126,
+     "end": 153,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.4",
+     "machine": "M6",
+     "start": 127,
+     "end": 134,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.1",
+     "machine": "M6",
+     "start": 136,
+     "end": 152,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.2",
+     "machine": "M4",
+     "start": 140,
+     "end": 162,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.1",
+     "machine": "M3",
+     "start": 143,
+     "end": 170,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.3",
+     "machine": "M1",
+     "start": 147,
+     "end": 162,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.3",
+     "machine": "M5",
+     "start": 148,
+     "end": 153,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.1",
+     "machine": "M2",
+     "start": 153,
+     "end": 164,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.4",
+     "machine": "M5",
+     "start": 153,
+     "end": 178,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.4",
+     "machine": "M6",
+     "start": 153,
+     "end": 160,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.2",
+     "machine": "M1",
+     "start": 162,
+     "end": 180,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.4",
+     "machine": "M4",
+     "start": 162,
+     "end": 186,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.2",
+     "machine": "M3",
+     "start": 170,
+     "end": 195,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.2",
+     "machine": "M6",
+     "start": 170,
+     "end": 195,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.2",
+     "machine": "M2",
+     "start": 178,
+     "end": 192,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.3",
+     "machine": "M1",
+     "start": 180,
+     "end": 195,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.3",
+     "machine": "M5",
+     "start": 182,
+     "end": 207,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.3",
+     "machine": "M2",
+     "start": 192,
+     "end": 218,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.3",
+     "machine": "M1",
+     "start": 195,
+     "end": 223,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.3",
+     "machine": "M4",
+     "start": 195,
+     "end": 222,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.4",
+     "machine": "M6",
+     "start": 195,
+     "end": 220,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.4",
+     "machine": "M3",
+     "start": 216,
+     "end": 237,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.4",
+     "machine": "M2",
+     "start": 218,
+     "end": 227,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.4",
+     "machine": "M5",
+     "start": 222,
+     "end": 234,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.4",
+     "machine": "M1",
+     "start": 223,
+     "end": 242,
+     "status": "rescheduled"
+    }
+   ],
+   "fragments": [
+    {
+     "op": "J5.1",
+     "machine": "M3",
+     "start": 57,
+     "end": 62
+    }
+   ]
+  },
+  "candidate_validation": {
+   "valid": true,
+   "errors": [],
+   "metrics": {
+    "total_tardiness": 689,
+    "average_tardiness": 43.0625,
+    "stability": 1344,
+    "reschedulable": 42,
+    "interrupted": 1,
+    "frozen": 4,
+    "completed": 18,
+    "makespan": 242
+   },
+   "classification": {
+    "J13.1": "completed",
+    "J10.1": "completed",
+    "J15.1": "completed",
+    "J3.1": "completed",
+    "J6.1": "completed",
+    "J4.1": "completed",
+    "J11.1": "completed",
+    "J1.1": "completed",
+    "J15.2": "completed",
+    "J13.2": "completed",
+    "J6.2": "completed",
+    "J10.2": "completed",
+    "J6.3": "completed",
+    "J14.1": "completed",
+    "J10.3": "completed",
+    "J2.1": "completed",
+    "J11.2": "completed",
+    "J12.1": "completed",
+    "J15.3": "frozen",
+    "J11.3": "frozen",
+    "J10.4": "frozen",
+    "J5.1": "interrupted",
+    "J2.2": "frozen",
+    "J2.3": "unstarted",
+    "J9.1": "unstarted",
+    "J15.4": "unstarted",
+    "J6.4": "unstarted",
+    "J11.4": "unstarted",
+    "J16.1": "unstarted",
+    "J3.2": "unstarted",
+    "J5.2": "unstarted",
+    "J2.4": "unstarted",
+    "J9.2": "unstarted",
+    "J3.3": "unstarted",
+    "J13.3": "unstarted",
+    "J1.2": "unstarted",
+    "J9.3": "unstarted",
+    "J16.2": "unstarted",
+    "J5.3": "unstarted",
+    "J13.4": "unstarted",
+    "J8.1": "unstarted",
+    "J3.4": "unstarted",
+    "J9.4": "unstarted",
+    "J16.3": "unstarted",
+    "J7.1": "unstarted",
+    "J1.3": "unstarted",
+    "J5.4": "unstarted",
+    "J7.2": "unstarted",
+    "J4.2": "unstarted",
+    "J12.2": "unstarted",
+    "J16.4": "unstarted",
+    "J4.3": "unstarted",
+    "J7.3": "unstarted",
+    "J12.3": "unstarted",
+    "J8.2": "unstarted",
+    "J7.4": "unstarted",
+    "J8.3": "unstarted",
+    "J14.2": "unstarted",
+    "J4.4": "unstarted",
+    "J12.4": "unstarted",
+    "J14.3": "unstarted",
+    "J8.4": "unstarted",
+    "J1.4": "unstarted",
+    "J14.4": "unstarted"
+   }
+  },
+  "objective_accounting": {
+   "tardiness_formulation": "exact",
+   "solver_status": "FEASIBLE",
+   "raw_solver_objective": 690,
+   "objective_at_returned_variables": 689,
+   "recomputed_total_tardiness": 689,
+   "objective_discrepancy": 1,
+   "discrepancy_class": "over_reported",
+   "discrepancy_cause": "reported_objective_stale",
+   "solver_best_bound": 95,
+   "bound_not_above_recomputed": true,
+   "schedule_feasible": true,
+   "consistent": false,
+   "incumbent": true,
+   "objective_claim": "returned_variables",
+   "issues": [],
+   "exception_invoked": true,
+   "per_job_agreement": {
+    "agrees": true,
+    "missing_jobs": [],
+    "unexpected_jobs": [],
+    "duplicate_jobs": [],
+    "invalid_values": [],
+    "wrong_jobs": []
+   },
+   "unrounded_objective": 690.0,
+   "unrounded_best_bound": 95.0,
+   "verified_objective": 689,
+   "solver_reported_gap": {
+    "absolute": 595.0,
+    "relative": 0.862319
+   },
+   "verified_schedule_gap": {
+    "absolute": 594.0,
+    "relative": 0.862119
+   }
+  },
+  "fallback_used": false,
+  "fallback_reason": null,
+  "final_source": "cpsat",
+  "engineering_failure": false,
+  "engineering_failure_reason": null,
+  "suspected_model_error": false,
+  "final": {
+   "executions": [
+    {
+     "op": "J13.1",
+     "machine": "M1",
+     "start": 0,
+     "end": 11,
+     "status": "completed"
+    },
+    {
+     "op": "J10.1",
+     "machine": "M2",
+     "start": 0,
+     "end": 18,
+     "status": "completed"
+    },
+    {
+     "op": "J15.1",
+     "machine": "M3",
+     "start": 0,
+     "end": 11,
+     "status": "completed"
+    },
+    {
+     "op": "J3.1",
+     "machine": "M4",
+     "start": 0,
+     "end": 10,
+     "status": "completed"
+    },
+    {
+     "op": "J6.1",
+     "machine": "M5",
+     "start": 0,
+     "end": 13,
+     "status": "completed"
+    },
+    {
+     "op": "J4.1",
+     "machine": "M6",
+     "start": 0,
+     "end": 10,
+     "status": "completed"
+    },
+    {
+     "op": "J11.1",
+     "machine": "M6",
+     "start": 10,
+     "end": 24,
+     "status": "completed"
+    },
+    {
+     "op": "J1.1",
+     "machine": "M1",
+     "start": 11,
+     "end": 26,
+     "status": "completed"
+    },
+    {
+     "op": "J15.2",
+     "machine": "M3",
+     "start": 11,
+     "end": 18,
+     "status": "completed"
+    },
+    {
+     "op": "J13.2",
+     "machine": "M4",
+     "start": 11,
+     "end": 35,
+     "status": "completed"
+    },
+    {
+     "op": "J6.2",
+     "machine": "M5",
+     "start": 13,
+     "end": 22,
+     "status": "completed"
+    },
+    {
+     "op": "J10.2",
+     "machine": "M3",
+     "start": 18,
+     "end": 27,
+     "status": "completed"
+    },
+    {
+     "op": "J6.3",
+     "machine": "M2",
+     "start": 22,
+     "end": 42,
+     "status": "completed"
+    },
+    {
+     "op": "J14.1",
+     "machine": "M5",
+     "start": 22,
+     "end": 37,
+     "status": "completed"
+    },
+    {
+     "op": "J10.3",
+     "machine": "M1",
+     "start": 27,
+     "end": 51,
+     "status": "completed"
+    },
+    {
+     "op": "J2.1",
+     "machine": "M3",
+     "start": 27,
+     "end": 57,
+     "status": "completed"
+    },
+    {
+     "op": "J11.2",
+     "machine": "M4",
+     "start": 35,
+     "end": 44,
+     "status": "completed"
+    },
+    {
+     "op": "J12.1",
+     "machine": "M5",
+     "start": 37,
+     "end": 50,
+     "status": "completed"
+    },
+    {
+     "op": "J15.3",
+     "machine": "M2",
+     "start": 42,
+     "end": 65,
+     "status": "frozen"
+    },
+    {
+     "op": "J11.3",
+     "machine": "M1",
+     "start": 51,
+     "end": 69,
+     "status": "frozen"
+    },
+    {
+     "op": "J10.4",
+     "machine": "M4",
+     "start": 51,
+     "end": 75,
+     "status": "frozen"
+    },
+    {
+     "op": "J2.2",
+     "machine": "M5",
+     "start": 57,
+     "end": 63,
+     "status": "frozen"
+    },
+    {
+     "op": "J9.1",
+     "machine": "M5",
+     "start": 63,
+     "end": 89,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J2.3",
+     "machine": "M6",
+     "start": 63,
+     "end": 84,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J13.3",
+     "machine": "M1",
+     "start": 69,
+     "end": 85,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J11.4",
+     "machine": "M4",
+     "start": 75,
+     "end": 90,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J2.4",
+     "machine": "M2",
+     "start": 84,
+     "end": 97,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J13.4",
+     "machine": "M6",
+     "start": 85,
+     "end": 105,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.2",
+     "machine": "M1",
+     "start": 86,
+     "end": 101,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.2",
+     "machine": "M4",
+     "start": 90,
+     "end": 101,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J15.4",
+     "machine": "M5",
+     "start": 90,
+     "end": 113,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.3",
+     "machine": "M1",
+     "start": 101,
+     "end": 125,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.3",
+     "machine": "M2",
+     "start": 101,
+     "end": 123,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.1",
+     "machine": "M4",
+     "start": 101,
+     "end": 115,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.2",
+     "machine": "M6",
+     "start": 106,
+     "end": 124,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J6.4",
+     "machine": "M5",
+     "start": 113,
+     "end": 120,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.2",
+     "machine": "M4",
+     "start": 115,
+     "end": 140,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.2",
+     "machine": "M1",
+     "start": 125,
+     "end": 147,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.4",
+     "machine": "M5",
+     "start": 125,
+     "end": 148,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.3",
+     "machine": "M2",
+     "start": 126,
+     "end": 153,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.4",
+     "machine": "M6",
+     "start": 127,
+     "end": 134,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.1",
+     "machine": "M6",
+     "start": 136,
+     "end": 152,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.2",
+     "machine": "M4",
+     "start": 140,
+     "end": 162,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.1",
+     "machine": "M3",
+     "start": 143,
+     "end": 170,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.3",
+     "machine": "M1",
+     "start": 147,
+     "end": 162,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.3",
+     "machine": "M5",
+     "start": 148,
+     "end": 153,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.1",
+     "machine": "M2",
+     "start": 153,
+     "end": 164,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.4",
+     "machine": "M5",
+     "start": 153,
+     "end": 178,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.4",
+     "machine": "M6",
+     "start": 153,
+     "end": 160,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.2",
+     "machine": "M1",
+     "start": 162,
+     "end": 180,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.4",
+     "machine": "M4",
+     "start": 162,
+     "end": 186,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.2",
+     "machine": "M3",
+     "start": 170,
+     "end": 195,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.2",
+     "machine": "M6",
+     "start": 170,
+     "end": 195,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.2",
+     "machine": "M2",
+     "start": 178,
+     "end": 192,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.3",
+     "machine": "M1",
+     "start": 180,
+     "end": 195,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.3",
+     "machine": "M5",
+     "start": 182,
+     "end": 207,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.3",
+     "machine": "M2",
+     "start": 192,
+     "end": 218,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.3",
+     "machine": "M1",
+     "start": 195,
+     "end": 223,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.3",
+     "machine": "M4",
+     "start": 195,
+     "end": 222,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.4",
+     "machine": "M6",
+     "start": 195,
+     "end": 220,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.4",
+     "machine": "M3",
+     "start": 216,
+     "end": 237,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.4",
+     "machine": "M2",
+     "start": 218,
+     "end": 227,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.4",
+     "machine": "M5",
+     "start": 222,
+     "end": 234,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.4",
+     "machine": "M1",
+     "start": 223,
+     "end": 242,
+     "status": "rescheduled"
+    }
+   ],
+   "fragments": [
+    {
+     "op": "J5.1",
+     "machine": "M3",
+     "start": 57,
+     "end": 62
+    }
+   ]
+  },
+  "final_validation": {
+   "valid": true,
+   "errors": [],
+   "metrics": {
+    "total_tardiness": 689,
+    "average_tardiness": 43.0625,
+    "stability": 1344,
+    "reschedulable": 42,
+    "interrupted": 1,
+    "frozen": 4,
+    "completed": 18,
+    "makespan": 242
+   },
+   "classification": {
+    "J13.1": "completed",
+    "J10.1": "completed",
+    "J15.1": "completed",
+    "J3.1": "completed",
+    "J6.1": "completed",
+    "J4.1": "completed",
+    "J11.1": "completed",
+    "J1.1": "completed",
+    "J15.2": "completed",
+    "J13.2": "completed",
+    "J6.2": "completed",
+    "J10.2": "completed",
+    "J6.3": "completed",
+    "J14.1": "completed",
+    "J10.3": "completed",
+    "J2.1": "completed",
+    "J11.2": "completed",
+    "J12.1": "completed",
+    "J15.3": "frozen",
+    "J11.3": "frozen",
+    "J10.4": "frozen",
+    "J5.1": "interrupted",
+    "J2.2": "frozen",
+    "J2.3": "unstarted",
+    "J9.1": "unstarted",
+    "J15.4": "unstarted",
+    "J6.4": "unstarted",
+    "J11.4": "unstarted",
+    "J16.1": "unstarted",
+    "J3.2": "unstarted",
+    "J5.2": "unstarted",
+    "J2.4": "unstarted",
+    "J9.2": "unstarted",
+    "J3.3": "unstarted",
+    "J13.3": "unstarted",
+    "J1.2": "unstarted",
+    "J9.3": "unstarted",
+    "J16.2": "unstarted",
+    "J5.3": "unstarted",
+    "J13.4": "unstarted",
+    "J8.1": "unstarted",
+    "J3.4": "unstarted",
+    "J9.4": "unstarted",
+    "J16.3": "unstarted",
+    "J7.1": "unstarted",
+    "J1.3": "unstarted",
+    "J5.4": "unstarted",
+    "J7.2": "unstarted",
+    "J4.2": "unstarted",
+    "J12.2": "unstarted",
+    "J16.4": "unstarted",
+    "J4.3": "unstarted",
+    "J7.3": "unstarted",
+    "J12.3": "unstarted",
+    "J8.2": "unstarted",
+    "J7.4": "unstarted",
+    "J8.3": "unstarted",
+    "J14.2": "unstarted",
+    "J4.4": "unstarted",
+    "J12.4": "unstarted",
+    "J14.3": "unstarted",
+    "J8.4": "unstarted",
+    "J1.4": "unstarted",
+    "J14.4": "unstarted"
+   }
+  },
+  "final_admissible": true,
+  "final_moves": {
+   "reassigned": 23,
+   "moved": 39
+  },
+  "end_to_end_s": 2.006786599988118
+ },
+ "unconstrained_diagnostic": {
+  "solver": {
+   "status": "FEASIBLE",
+   "objective": 744,
+   "best_bound": 95,
+   "solver_wall_time_s": 2.0005216000000003,
+   "solver_user_time_s": 2.0005217,
+   "solve_call_wall_s": 2.000775899970904,
+   "model_build_s": 0.0037010000087320805,
+   "num_branches": 33204,
+   "num_conflicts": 5000,
+   "params": {
+    "max_time_in_seconds": 2.0,
+    "num_workers": 1,
+    "random_seed": 12345,
+    "hint_provided": true
+   },
+   "horizon": 1140,
+   "d_max": null,
+   "num_reschedulable": 42,
+   "tardiness_formulation": "exact",
+   "raw_objective_value": 744.0,
+   "raw_best_bound": 95.0,
+   "solver_job_tardiness": {
+    "J1": 11,
+    "J2": 30,
+    "J3": 114,
+    "J4": 18,
+    "J5": 57,
+    "J6": 0,
+    "J7": 12,
+    "J8": 74,
+    "J9": 86,
+    "J10": 0,
+    "J11": 0,
+    "J12": 135,
+    "J13": 65,
+    "J14": 76,
+    "J15": 13,
+    "J16": 53
+   },
+   "solver_stability": 2140
+  },
+  "schedule": {
+   "executions": [
+    {
+     "op": "J13.1",
+     "machine": "M1",
+     "start": 0,
+     "end": 11,
+     "status": "completed"
+    },
+    {
+     "op": "J10.1",
+     "machine": "M2",
+     "start": 0,
+     "end": 18,
+     "status": "completed"
+    },
+    {
+     "op": "J15.1",
+     "machine": "M3",
+     "start": 0,
+     "end": 11,
+     "status": "completed"
+    },
+    {
+     "op": "J3.1",
+     "machine": "M4",
+     "start": 0,
+     "end": 10,
+     "status": "completed"
+    },
+    {
+     "op": "J6.1",
+     "machine": "M5",
+     "start": 0,
+     "end": 13,
+     "status": "completed"
+    },
+    {
+     "op": "J4.1",
+     "machine": "M6",
+     "start": 0,
+     "end": 10,
+     "status": "completed"
+    },
+    {
+     "op": "J11.1",
+     "machine": "M6",
+     "start": 10,
+     "end": 24,
+     "status": "completed"
+    },
+    {
+     "op": "J1.1",
+     "machine": "M1",
+     "start": 11,
+     "end": 26,
+     "status": "completed"
+    },
+    {
+     "op": "J15.2",
+     "machine": "M3",
+     "start": 11,
+     "end": 18,
+     "status": "completed"
+    },
+    {
+     "op": "J13.2",
+     "machine": "M4",
+     "start": 11,
+     "end": 35,
+     "status": "completed"
+    },
+    {
+     "op": "J6.2",
+     "machine": "M5",
+     "start": 13,
+     "end": 22,
+     "status": "completed"
+    },
+    {
+     "op": "J10.2",
+     "machine": "M3",
+     "start": 18,
+     "end": 27,
+     "status": "completed"
+    },
+    {
+     "op": "J6.3",
+     "machine": "M2",
+     "start": 22,
+     "end": 42,
+     "status": "completed"
+    },
+    {
+     "op": "J14.1",
+     "machine": "M5",
+     "start": 22,
+     "end": 37,
+     "status": "completed"
+    },
+    {
+     "op": "J10.3",
+     "machine": "M1",
+     "start": 27,
+     "end": 51,
+     "status": "completed"
+    },
+    {
+     "op": "J2.1",
+     "machine": "M3",
+     "start": 27,
+     "end": 57,
+     "status": "completed"
+    },
+    {
+     "op": "J11.2",
+     "machine": "M4",
+     "start": 35,
+     "end": 44,
+     "status": "completed"
+    },
+    {
+     "op": "J12.1",
+     "machine": "M5",
+     "start": 37,
+     "end": 50,
+     "status": "completed"
+    },
+    {
+     "op": "J15.3",
+     "machine": "M2",
+     "start": 42,
+     "end": 65,
+     "status": "frozen"
+    },
+    {
+     "op": "J11.3",
+     "machine": "M1",
+     "start": 51,
+     "end": 69,
+     "status": "frozen"
+    },
+    {
+     "op": "J10.4",
+     "machine": "M4",
+     "start": 51,
+     "end": 75,
+     "status": "frozen"
+    },
+    {
+     "op": "J2.2",
+     "machine": "M5",
+     "start": 57,
+     "end": 63,
+     "status": "frozen"
+    },
+    {
+     "op": "J7.1",
+     "machine": "M6",
+     "start": 62,
+     "end": 78,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.2",
+     "machine": "M2",
+     "start": 65,
+     "end": 86,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J13.3",
+     "machine": "M1",
+     "start": 69,
+     "end": 85,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J6.4",
+     "machine": "M5",
+     "start": 71,
+     "end": 78,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J11.4",
+     "machine": "M4",
+     "start": 75,
+     "end": 90,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.2",
+     "machine": "M5",
+     "start": 78,
+     "end": 97,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J2.3",
+     "machine": "M6",
+     "start": 78,
+     "end": 99,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.3",
+     "machine": "M1",
+     "start": 86,
+     "end": 101,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.1",
+     "machine": "M2",
+     "start": 86,
+     "end": 116,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.3",
+     "machine": "M4",
+     "start": 97,
+     "end": 102,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.1",
+     "machine": "M6",
+     "start": 99,
+     "end": 115,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J4.4",
+     "machine": "M5",
+     "start": 101,
+     "end": 121,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J7.4",
+     "machine": "M1",
+     "start": 102,
+     "end": 108,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J15.4",
+     "machine": "M4",
+     "start": 102,
+     "end": 132,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J2.4",
+     "machine": "M1",
+     "start": 108,
+     "end": 121,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.1",
+     "machine": "M2",
+     "start": 116,
+     "end": 127,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.2",
+     "machine": "M6",
+     "start": 116,
+     "end": 141,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.2",
+     "machine": "M1",
+     "start": 121,
+     "end": 139,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.2",
+     "machine": "M5",
+     "start": 121,
+     "end": 142,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.2",
+     "machine": "M2",
+     "start": 127,
+     "end": 141,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.2",
+     "machine": "M4",
+     "start": 132,
+     "end": 156,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.3",
+     "machine": "M1",
+     "start": 141,
+     "end": 169,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.3",
+     "machine": "M2",
+     "start": 141,
+     "end": 167,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.1",
+     "machine": "M5",
+     "start": 142,
+     "end": 168,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.3",
+     "machine": "M6",
+     "start": 142,
+     "end": 167,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J13.4",
+     "machine": "M3",
+     "start": 143,
+     "end": 163,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.3",
+     "machine": "M4",
+     "start": 156,
+     "end": 186,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.3",
+     "machine": "M2",
+     "start": 167,
+     "end": 194,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J1.4",
+     "machine": "M3",
+     "start": 167,
+     "end": 188,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.2",
+     "machine": "M6",
+     "start": 167,
+     "end": 182,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J8.4",
+     "machine": "M1",
+     "start": 169,
+     "end": 176,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J5.4",
+     "machine": "M5",
+     "start": 169,
+     "end": 186,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.3",
+     "machine": "M1",
+     "start": 182,
+     "end": 206,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.2",
+     "machine": "M6",
+     "start": 182,
+     "end": 192,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J14.4",
+     "machine": "M3",
+     "start": 188,
+     "end": 213,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.3",
+     "machine": "M2",
+     "start": 194,
+     "end": 216,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J16.4",
+     "machine": "M5",
+     "start": 194,
+     "end": 206,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J3.4",
+     "machine": "M5",
+     "start": 206,
+     "end": 229,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.2",
+     "machine": "M1",
+     "start": 212,
+     "end": 230,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J9.4",
+     "machine": "M6",
+     "start": 216,
+     "end": 223,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.3",
+     "machine": "M4",
+     "start": 245,
+     "end": 259,
+     "status": "rescheduled"
+    },
+    {
+     "op": "J12.4",
+     "machine": "M3",
+     "start": 259,
+     "end": 279,
+     "status": "rescheduled"
+    }
+   ],
+   "fragments": [
+    {
+     "op": "J5.1",
+     "machine": "M3",
+     "start": 57,
+     "end": 62
+    }
+   ]
+  },
+  "objective_accounting": {
+   "tardiness_formulation": "exact",
+   "solver_status": "FEASIBLE",
+   "raw_solver_objective": 744,
+   "objective_at_returned_variables": 744,
+   "recomputed_total_tardiness": 744,
+   "objective_discrepancy": 0,
+   "discrepancy_class": "exact",
+   "discrepancy_cause": null,
+   "solver_best_bound": 95,
+   "bound_not_above_recomputed": true,
+   "schedule_feasible": true,
+   "consistent": true,
+   "incumbent": true,
+   "objective_claim": "returned_variables",
+   "issues": [],
+   "exception_invoked": false,
+   "per_job_agreement": {
+    "agrees": true,
+    "missing_jobs": [],
+    "unexpected_jobs": [],
+    "duplicate_jobs": [],
+    "invalid_values": [],
+    "wrong_jobs": []
+   },
+   "unrounded_objective": 744.0,
+   "unrounded_best_bound": 95.0,
+   "verified_objective": 744,
+   "solver_reported_gap": {
+    "absolute": 649.0,
+    "relative": 0.872312
+   },
+   "verified_schedule_gap": {
+    "absolute": 649.0,
+    "relative": 0.872312
+   }
+  }
+ },
+ "summary": {
+  "id": "dev_16_medium_high_long_tight",
+  "set": "dev",
+  "seed": 300015000,
+  "size": "medium",
+  "flexibility": "high",
+  "outage_level": "long",
+  "due_profile": "tight",
+  "n_jobs": 16,
+  "n_ops": 64,
+  "orig_status": "FEASIBLE",
+  "orig_tardiness": 719,
+  "n_reschedulable": 42,
+  "n_interrupted": 1,
+  "n_frozen": 4,
+  "d_max": 1817,
+  "A": {
+   "valid": true,
+   "admissible": true,
+   "total_tardiness": 1456,
+   "stability": 1817,
+   "reassigned": 0,
+   "moved": 24,
+   "runtime_s": 5.989999044686556e-05
+  },
+  "B": {
+   "valid": true,
+   "admissible": false,
+   "total_tardiness": 692,
+   "stability": 2308,
+   "reassigned": 23,
+   "moved": 40,
+   "runtime_s": 0.0005800999933853745
+  },
+  "best_heuristic": "A",
+  "solver_status": "FEASIBLE",
+  "solver_objective": 690,
+  "solver_best_bound": 95,
+  "solver_wall_s": 2.0008,
+  "model_build_s": 0.0035,
+  "candidate_valid": true,
+  "fallback_used": false,
+  "fallback_reason": null,
+  "final_source": "cpsat",
+  "engineering_failure": false,
+  "engineering_failure_reason": null,
+  "final_admissible": true,
+  "final_valid": true,
+  "final_total_tardiness": 689,
+  "final_stability": 1344,
+  "final_reassigned": 23,
+  "final_moved": 39,
+  "unconstrained_status": "FEASIBLE",
+  "unconstrained_objective": 744,
+  "unconstrained_best_bound": 95,
+  "unconstrained_valid": true,
+  "unconstrained_stability": 2140,
+  "tardiness_formulation": "exact",
+  "candidate_recomputed_tardiness": 689,
+  "objective_discrepancy": 1,
+  "objective_consistent": false,
+  "unconstrained_recomputed_tardiness": 744,
+  "unconstrained_objective_discrepancy": 0,
+  "objective_claim": "returned_variables",
+  "objective_discrepancy_cause": "reported_objective_stale",
+  "unconstrained_discrepancy_cause": null,
+  "diagnostic_engineering_failure": false,
+  "exception_invoked": true,
+  "accounting_issues": [],
+  "verified_objective": 689,
+  "unconstrained_exception_invoked": false,
+  "unconstrained_verified_objective": 744,
+  "end_to_end_s": 2.0068,
+  "worker_wall_s": 2.0068
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "phase": "generate",
+ "batch": 1,
+ "previous_record_sha256": "7f509c84a50d2054a5edb8302c050c6f96a978b28c350f1c1d9f1ded4999f3ed",
+ "sha256": {
+  "generation/resource_samples.csv": "20d089c077755349a2366105de1c2908a665fd9017e9dec3d1e9f42e7fadcda6",
+  "generation/supervision.json": "000ab7a5c09ecc075adf18755f1afb15a00059f8c3cd9662029681b7d6878f45",
+  "generation/worker_stdout.log": "7e01f3fa303d94744a491617b8ee96590bdb5a83d31a7e3c98540a1a5c6336cf",
+  "instances/generation_log.jsonl": "7e01f3fa303d94744a491617b8ee96590bdb5a83d31a7e3c98540a1a5c6336cf",
+  "instances/ho_16_r1_small_low_short_standard.json": "89491e87ce22f9d748a2839a47f36c1bf79ad576336abd83b5ea426b8f3dd7de",
+  "instances/ho_17_r1_small_low_short_tight.json": "8074de4e7ef78aa08e9f73ce655fec37abe3ad94cddd30c2a9c115260a99bb8e",
+  "instances/ho_18_r1_small_low_long_standard.json": "09ccfb7d7f71abf543abf802e6bbae1c1a104c82ab3da027a8f5f55f355ddd78",
+  "instances/ho_19_r1_small_low_long_tight.json": "5e2b60bd3a9c3d960f09249395fa41f9b6fdb917050af571df32a0b7725e40ca",
+  "instances/ho_20_r1_small_high_short_standard.json": "6e536bc110c608f76ea7a3eaa5618839748712c63b81abdb244ad6e5d219ee06",
+  "instances/ho_21_r1_small_high_short_tight.json": "b4c02060a7aee867fff820baec12610eb4ebd251488addc7805d69c70e1fd500",
+  "instances/ho_22_r1_small_high_long_standard.json": "56a11f9f3d0fb04b72df685c275a6b5b71348e1ebe5a040ac445cf71fb754cab",
+  "instances/ho_23_r1_small_high_long_tight.json": "f3cd1b9ad61097b9a35fbddcea9165ef2fb6648f557c270beccbfdbd22c5b902",
+  "instances/ho_24_r1_medium_low_short_standard.json": "99fc49b4c462af3e3840a23959acb312289950309d44f3fee2c4284030d1bd39",
+  "instances/ho_25_r1_medium_low_short_tight.json": "5c12e9f1e09c15e638993a93b7ec61a9dc4ef3e7aa788dc0c738bcab2a3435d8",
+  "instances/ho_26_r1_medium_low_long_standard.json": "5731f1213cd7f363a60301740e2eaac19cc9c73d05f63e22e22363a6cd584804",
+  "instances/ho_27_r1_medium_low_long_tight.json": "f8785449cca987c40fa672601d9b052736496a4c708d33e96c79aa8bc538c07e",
+  "instances/ho_28_r1_medium_high_short_standard.json": "328abc4842fe709660239e588ee3ca5871def195f9f782e77cff1f90045af72e",
+  "instances/ho_29_r1_medium_high_short_tight.json": "b842ae1aa9e7075f9495c3db76dbb68d89f8d62f39e7132949bb4b8d91890609",
+  "instances/ho_30_r1_medium_high_long_standard.json": "487232d0b0866b8c05964bd85966d3b6cc0b1178711ce433601d4b7ee2b8bc1a",
+  "instances/ho_31_r1_medium_high_long_tight.json": "b3550ffc05ea854e7e61b389c915151bec712f51db706f1a0bf9b92276973017",
+  "gates/gate_01_generate_passed.json": "787b5bf4cd610ebd8801031f64544a8517b3876948c84565635fb64845baf6a0"
+ }
+}

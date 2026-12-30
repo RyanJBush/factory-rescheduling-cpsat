@@ -1,0 +1,1021 @@
+{
+ "id": "ho_88_r5_medium_low_short_standard",
+ "generator_version": "m2c",
+ "due_profile": "standard",
+ "original_objective": "lexicographic",
+ "tardiness_weight_K": 75905,
+ "tardiness_formulation": "exact",
+ "original_objective_accounting": {
+  "solver_status": "FEASIBLE",
+  "tardiness_weight_K": 75905,
+  "raw_weighted_objective": 6449,
+  "actual_total_tardiness": 0,
+  "actual_sum_of_operation_ends": 6449,
+  "reconstructed_weighted_objective": 6449,
+  "objective_discrepancy": 0,
+  "implied_solver_tardiness": 0.0,
+  "implied_tardiness_slack": 0.0,
+  "objective_at_returned_variables": 6449,
+  "discrepancy_class": "exact",
+  "discrepancy_cause": null,
+  "solver_best_bound": 2679,
+  "consistent": true,
+  "objective_claim": "returned_variables",
+  "issues": [],
+  "exception_invoked": false,
+  "per_job_agreement": {
+   "agrees": true,
+   "missing_jobs": [],
+   "unexpected_jobs": [],
+   "duplicate_jobs": [],
+   "invalid_values": [],
+   "wrong_jobs": []
+  },
+  "unrounded_objective": 6449.0,
+  "unrounded_best_bound": 2679.0,
+  "verified_objective": 6449,
+  "solver_reported_gap": {
+   "absolute": 3770.0,
+   "relative": 0.584587
+  },
+  "verified_schedule_gap": {
+   "absolute": 3770.0,
+   "relative": 0.584587
+  }
+ },
+ "generator_config": {
+  "size": "medium",
+  "n_jobs": 16,
+  "n_ops": 4,
+  "n_machines": 6,
+  "flexibility": "low",
+  "flex_range": [
+   1,
+   2
+  ],
+  "outage_level": "short",
+  "outage_frac": 0.1,
+  "duration_range": [
+   5,
+   30
+  ],
+  "due_allowance": [
+   0.4,
+   1.0
+  ],
+  "outage_start_frac": [
+   0.2,
+   0.5
+  ]
+ },
+ "seed": 700088000,
+ "instance": {
+  "name": "ho_88_r5_medium_low_short_standard",
+  "machines": [
+   "M1",
+   "M2",
+   "M3",
+   "M4",
+   "M5",
+   "M6"
+  ],
+  "jobs": [
+   {
+    "id": "J1",
+    "due": 213,
+    "ops": [
+     {
+      "id": "J1.1",
+      "durations": {
+       "M4": 6
+      }
+     },
+     {
+      "id": "J1.2",
+      "durations": {
+       "M1": 10,
+       "M6": 12
+      }
+     },
+     {
+      "id": "J1.3",
+      "durations": {
+       "M1": 20,
+       "M3": 20
+      }
+     },
+     {
+      "id": "J1.4",
+      "durations": {
+       "M2": 11
+      }
+     }
+    ]
+   },
+   {
+    "id": "J2",
+    "due": 232,
+    "ops": [
+     {
+      "id": "J2.1",
+      "durations": {
+       "M2": 19,
+       "M3": 26
+      }
+     },
+     {
+      "id": "J2.2",
+      "durations": {
+       "M3": 28
+      }
+     },
+     {
+      "id": "J2.3",
+      "durations": {
+       "M2": 21
+      }
+     },
+     {
+      "id": "J2.4",
+      "durations": {
+       "M3": 10,
+       "M4": 12
+      }
+     }
+    ]
+   },
+   {
+    "id": "J3",
+    "due": 187,
+    "ops": [
+     {
+      "id": "J3.1",
+      "durations": {
+       "M1": 18,
+       "M5": 16
+      }
+     },
+     {
+      "id": "J3.2",
+      "durations": {
+       "M2": 11
+      }
+     },
+     {
+      "id": "J3.3",
+      "durations": {
+       "M2": 5,
+       "M6": 5
+      }
+     },
+     {
+      "id": "J3.4",
+      "durations": {
+       "M1": 29,
+       "M2": 30
+      }
+     }
+    ]
+   },
+   {
+    "id": "J4",
+    "due": 186,
+    "ops": [
+     {
+      "id": "J4.1",
+      "durations": {
+       "M3": 29,
+       "M6": 23
+      }
+     },
+     {
+      "id": "J4.2",
+      "durations": {
+       "M6": 5
+      }
+     },
+     {
+      "id": "J4.3",
+      "durations": {
+       "M1": 13
+      }
+     },
+     {
+      "id": "J4.4",
+      "durations": {
+       "M3": 26,
+       "M5": 26
+      }
+     }
+    ]
+   },
+   {
+    "id": "J5",
+    "due": 191,
+    "ops": [
+     {
+      "id": "J5.1",
+      "durations": {
+       "M5": 20,
+       "M6": 21
+      }
+     },
+     {
+      "id": "J5.2",
+      "durations": {
+       "M2": 23,
+       "M5": 22
+      }
+     },
+     {
+      "id": "J5.3",
+      "durations": {
+       "M5": 20
+      }
+     },
+     {
+      "id": "J5.4",
+      "durations": {
+       "M2": 24,
+       "M4": 24
+      }
+     }
+    ]
+   },
+   {
+    "id": "J6",
+    "due": 255,
+    "ops": [
+     {
+      "id": "J6.1",
+      "durations": {
+       "M1": 19,
+       "M2": 24
+      }
+     },
+     {
+      "id": "J6.2",
+      "durations": {
+       "M3": 26,
+       "M5": 22
+      }
+     },
+     {
+      "id": "J6.3",
+      "durations": {
+       "M2": 30
+      }
+     },
+     {
+      "id": "J6.4",
+      "durations": {
+       "M5": 24
+      }
+     }
+    ]
+   },
+   {
+    "id": "J7",
+    "due": 186,
+    "ops": [
+     {
+      "id": "J7.1",
+      "durations": {
+       "M2": 16,
+       "M6": 18
+      }
+     },
+     {
+      "id": "J7.2",
+      "durations": {
+       "M3": 6
+      }
+     },
+     {
+      "id": "J7.3",
+      "durations": {
+       "M3": 27
+      }
+     },
+     {
+      "id": "J7.4",
+      "durations": {
+       "M1": 6,
+       "M5": 8
+      }
+     }
+    ]
+   },
+   {
+    "id": "J8",
+    "due": 244,
+    "ops": [
+     {
+      "id": "J8.1",
+      "durations": {
+       "M2": 17,
+       "M4": 14
+      }
+     },
+     {
+      "id": "J8.2",
+      "durations": {
+       "M1": 6,
+       "M4": 7
+      }
+     },
+     {
+      "id": "J8.3",
+      "durations": {
+       "M3": 17
+      }
+     },
+     {
+      "id": "J8.4",
+      "durations": {
+       "M3": 15
+      }
+     }
+    ]
+   },
+   {
+    "id": "J9",
+    "due": 217,
+    "ops": [
+     {
+      "id": "J9.1",
+      "durations": {
+       "M1": 6,
+       "M6": 6
+      }
+     },
+     {
+      "id": "J9.2",
+      "durations": {
+       "M1": 30,
+       "M5": 26
+      }
+     },
+     {
+      "id": "J9.3",
+      "durations": {
+       "M2": 26,
+       "M4": 30
+      }
+     },
+     {
+      "id": "J9.4",
+      "durations": {
+       "M3": 22,
+       "M4": 25
+      }
+     }
+    ]
+   },
+   {
+    "id": "J10",
+    "due": 157,
+    "ops": [
+     {
+      "id": "J10.1",
+      "durations": {
+       "M2": 18,
+       "M3": 14
+      }
+     },
+     {
+      "id": "J10.2",
+      "durations": {
+       "M1": 30,
+       "M4": 26
+      }
+     },
+     {
+      "id": "J10.3",
+      "durations": {
+       "M1": 10,
+       "M3": 14
+      }
+     },
+     {
+      "id": "J10.4",
+      "durations": {
+       "M1": 5,
+       "M2": 6
+      }
+     }
+    ]
+   },
+   {
+    "id": "J11",
+    "due": 137,
+    "ops": [
+     {
+      "id": "J11.1",
+      "durations": {
+       "M2": 6,
+       "M6": 7
+      }
+     },
+     {
+      "id": "J11.2",
+      "durations": {
+       "M2": 10
+      }
+     },
+     {
+      "id": "J11.3",
+      "durations": {
+       "M1": 30
+      }
+     },
+     {
+      "id": "J11.4",
+      "durations": {
+       "M3": 5
+      }
+     }
+    ]
+   },
+   {
+    "id": "J12",
+    "due": 190,
+    "ops": [
+     {
+      "id": "J12.1",
+      "durations": {
+       "M2": 12,
+       "M6": 13
+      }
+     },
+     {
+      "id": "J12.2",
+      "durations": {
+       "M3": 9,
+       "M4": 10
+      }
+     },
+     {
+      "id": "J12.3",
+      "durations": {
+       "M5": 20
+      }
+     },
+     {
+      "id": "J12.4",
+      "durations": {
+       "M1": 10,
+       "M6": 8
+      }
+     }
+    ]
+   },
+   {
+    "id": "J13",
+    "due": 274,
+    "ops": [
+     {
+      "id": "J13.1",
+      "durations": {
+       "M3": 23,
+       "M4": 20
+      }
+     },
+     {
+      "id": "J13.2",
+      "durations": {
+       "M3": 19
+      }
+     },
+     {
+      "id": "J13.3",
+      "durations": {
+       "M3": 30,
+       "M5": 30
+      }
+     },
+     {
+      "id": "J13.4",
+      "durations": {
+       "M1": 13,
+       "M5": 12
+      }
+     }
+    ]
+   },
+   {
+    "id": "J14",
+    "due": 208,
+    "ops": [
+     {
+      "id": "J14.1",
+      "durations": {
+       "M3": 8
+      }
+     },
+     {
+      "id": "J14.2",
+      "durations": {
+       "M1": 16
+      }
+     },
+     {
+      "id": "J14.3",
+      "durations": {
+       "M1": 22,
+       "M3": 16
+      }
+     },
+     {
+      "id": "J14.4",
+      "durations": {
+       "M1": 30,
+       "M3": 30
+      }
+     }
+    ]
+   },
+   {
+    "id": "J15",
+    "due": 166,
+    "ops": [
+     {
+      "id": "J15.1",
+      "durations": {
+       "M6": 19
+      }
+     },
+     {
+      "id": "J15.2",
+      "durations": {
+       "M3": 26,
+       "M6": 22
+      }
+     },
+     {
+      "id": "J15.3",
+      "durations": {
+       "M5": 10
+      }
+     },
+     {
+      "id": "J15.4",
+      "durations": {
+       "M1": 27
+      }
+     }
+    ]
+   },
+   {
+    "id": "J16",
+    "due": 202,
+    "ops": [
+     {
+      "id": "J16.1",
+      "durations": {
+       "M3": 30,
+       "M6": 30
+      }
+     },
+     {
+      "id": "J16.2",
+      "durations": {
+       "M3": 16,
+       "M4": 18
+      }
+     },
+     {
+      "id": "J16.3",
+      "durations": {
+       "M6": 30
+      }
+     },
+     {
+      "id": "J16.4",
+      "durations": {
+       "M2": 21
+      }
+     }
+    ]
+   }
+  ],
+  "meta": {
+   "size": "medium",
+   "flexibility": "low",
+   "seed": 700088000,
+   "generator": "frs.generator v1 (M1 pilot)",
+   "total_workload_mean": 1144.0
+  }
+ },
+ "original": {
+  "assignments": [
+   {
+    "op": "J3.1",
+    "machine": "M1",
+    "start": 0,
+    "end": 18
+   },
+   {
+    "op": "J12.1",
+    "machine": "M2",
+    "start": 0,
+    "end": 12
+   },
+   {
+    "op": "J14.1",
+    "machine": "M3",
+    "start": 0,
+    "end": 8
+   },
+   {
+    "op": "J1.1",
+    "machine": "M4",
+    "start": 0,
+    "end": 6
+   },
+   {
+    "op": "J5.1",
+    "machine": "M5",
+    "start": 0,
+    "end": 20
+   },
+   {
+    "op": "J9.1",
+    "machine": "M6",
+    "start": 0,
+    "end": 6
+   },
+   {
+    "op": "J8.1",
+    "machine": "M4",
+    "start": 6,
+    "end": 20
+   },
+   {
+    "op": "J1.2",
+    "machine": "M6",
+    "start": 6,
+    "end": 18
+   },
+   {
+    "op": "J2.1",
+    "machine": "M3",
+    "start": 8,
+    "end": 34
+   },
+   {
+    "op": "J10.1",
+    "machine": "M2",
+    "start": 12,
+    "end": 30
+   },
+   {
+    "op": "J14.2",
+    "machine": "M1",
+    "start": 18,
+    "end": 34
+   },
+   {
+    "op": "J15.1",
+    "machine": "M6",
+    "start": 18,
+    "end": 37
+   },
+   {
+    "op": "J12.2",
+    "machine": "M4",
+    "start": 20,
+    "end": 30
+   },
+   {
+    "op": "J5.2",
+    "machine": "M5",
+    "start": 20,
+    "end": 42
+   },
+   {
+    "op": "J10.2",
+    "machine": "M4",
+    "start": 30,
+    "end": 56
+   },
+   {
+    "op": "J14.3",
+    "machine": "M3",
+    "start": 34,
+    "end": 50
+   },
+   {
+    "op": "J7.1",
+    "machine": "M2",
+    "start": 35,
+    "end": 51
+   },
+   {
+    "op": "J8.2",
+    "machine": "M1",
+    "start": 37,
+    "end": 43
+   },
+   {
+    "op": "J11.1",
+    "machine": "M6",
+    "start": 37,
+    "end": 44
+   },
+   {
+    "op": "J5.3",
+    "machine": "M5",
+    "start": 42,
+    "end": 62
+   },
+   {
+    "op": "J1.3",
+    "machine": "M1",
+    "start": 43,
+    "end": 63
+   },
+   {
+    "op": "J15.2",
+    "machine": "M6",
+    "start": 44,
+    "end": 66
+   },
+   {
+    "op": "J11.2",
+    "machine": "M2",
+    "start": 51,
+    "end": 61
+   },
+   {
+    "op": "J8.3",
+    "machine": "M3",
+    "start": 58,
+    "end": 75
+   },
+   {
+    "op": "J5.4",
+    "machine": "M4",
+    "start": 62,
+    "end": 86
+   },
+   {
+    "op": "J12.3",
+    "machine": "M5",
+    "start": 62,
+    "end": 82
+   },
+   {
+    "op": "J10.3",
+    "machine": "M1",
+    "start": 63,
+    "end": 73
+   },
+   {
+    "op": "J1.4",
+    "machine": "M2",
+    "start": 63,
+    "end": 74
+   },
+   {
+    "op": "J16.1",
+    "machine": "M6",
+    "start": 70,
+    "end": 100
+   },
+   {
+    "op": "J11.3",
+    "machine": "M1",
+    "start": 73,
+    "end": 103
+   },
+   {
+    "op": "J10.4",
+    "machine": "M2",
+    "start": 74,
+    "end": 80
+   },
+   {
+    "op": "J2.2",
+    "machine": "M3",
+    "start": 75,
+    "end": 103
+   },
+   {
+    "op": "J3.2",
+    "machine": "M2",
+    "start": 81,
+    "end": 92
+   },
+   {
+    "op": "J15.3",
+    "machine": "M5",
+    "start": 82,
+    "end": 92
+   },
+   {
+    "op": "J13.1",
+    "machine": "M4",
+    "start": 86,
+    "end": 106
+   },
+   {
+    "op": "J3.3",
+    "machine": "M2",
+    "start": 92,
+    "end": 97
+   },
+   {
+    "op": "J9.2",
+    "machine": "M5",
+    "start": 92,
+    "end": 118
+   },
+   {
+    "op": "J6.1",
+    "machine": "M2",
+    "start": 97,
+    "end": 121
+   },
+   {
+    "op": "J12.4",
+    "machine": "M6",
+    "start": 100,
+    "end": 108
+   },
+   {
+    "op": "J15.4",
+    "machine": "M1",
+    "start": 103,
+    "end": 130
+   },
+   {
+    "op": "J11.4",
+    "machine": "M3",
+    "start": 103,
+    "end": 108
+   },
+   {
+    "op": "J16.2",
+    "machine": "M4",
+    "start": 106,
+    "end": 124
+   },
+   {
+    "op": "J7.2",
+    "machine": "M3",
+    "start": 108,
+    "end": 114
+   },
+   {
+    "op": "J4.1",
+    "machine": "M6",
+    "start": 108,
+    "end": 131
+   },
+   {
+    "op": "J7.3",
+    "machine": "M3",
+    "start": 115,
+    "end": 142
+   },
+   {
+    "op": "J2.3",
+    "machine": "M2",
+    "start": 121,
+    "end": 142
+   },
+   {
+    "op": "J6.2",
+    "machine": "M5",
+    "start": 121,
+    "end": 143
+   },
+   {
+    "op": "J9.3",
+    "machine": "M4",
+    "start": 124,
+    "end": 154
+   },
+   {
+    "op": "J4.2",
+    "machine": "M6",
+    "start": 131,
+    "end": 136
+   },
+   {
+    "op": "J4.3",
+    "machine": "M1",
+    "start": 136,
+    "end": 149
+   },
+   {
+    "op": "J16.3",
+    "machine": "M6",
+    "start": 136,
+    "end": 166
+   },
+   {
+    "op": "J3.4",
+    "machine": "M2",
+    "start": 142,
+    "end": 172
+   },
+   {
+    "op": "J8.4",
+    "machine": "M3",
+    "start": 142,
+    "end": 157
+   },
+   {
+    "op": "J7.4",
+    "machine": "M1",
+    "start": 149,
+    "end": 155
+   },
+   {
+    "op": "J4.4",
+    "machine": "M5",
+    "start": 149,
+    "end": 175
+   },
+   {
+    "op": "J13.2",
+    "machine": "M3",
+    "start": 157,
+    "end": 176
+   },
+   {
+    "op": "J9.4",
+    "machine": "M4",
+    "start": 161,
+    "end": 186
+   },
+   {
+    "op": "J14.4",
+    "machine": "M1",
+    "start": 162,
+    "end": 192
+   },
+   {
+    "op": "J16.4",
+    "machine": "M2",
+    "start": 172,
+    "end": 193
+   },
+   {
+    "op": "J13.3",
+    "machine": "M5",
+    "start": 176,
+    "end": 206
+   },
+   {
+    "op": "J2.4",
+    "machine": "M3",
+    "start": 179,
+    "end": 189
+   },
+   {
+    "op": "J6.3",
+    "machine": "M2",
+    "start": 193,
+    "end": 223
+   },
+   {
+    "op": "J13.4",
+    "machine": "M5",
+    "start": 206,
+    "end": 218
+   },
+   {
+    "op": "J6.4",
+    "machine": "M5",
+    "start": 223,
+    "end": 247
+   }
+  ]
+ },
+ "original_solve": {
+  "status": "FEASIBLE",
+  "objective": 6449,
+  "best_bound": 2679,
+  "solver_wall_time_s": 5.672489000000001,
+  "deterministic_time": 2.0000451618080923,
+  "total_wall_s": 5.675545600010082,
+  "time_limit_s": 10.0,
+  "deterministic_limit": 2.0,
+  "seed": 12345,
+  "workers": 1
+ },
+ "original_metrics": {
+  "total_tardiness": 0,
+  "average_tardiness": 0.0,
+  "makespan": 247
+ },
+ "outage": {
+  "machine": "M4",
+  "start": 52,
+  "end": 77
+ },
+ "set": "held_out"
+}

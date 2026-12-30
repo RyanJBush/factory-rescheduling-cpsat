@@ -1,0 +1,58 @@
+{
+  "id": "char_01_medium_high_long",
+  "seed": 900000001,
+  "seed_partition": "900000000+ (characterization only)",
+  "generator_config": {
+    "size": "medium",
+    "n_jobs": 16,
+    "n_ops": 4,
+    "n_machines": 6,
+    "flexibility": "high",
+    "flex_range": [
+      2,
+      4
+    ],
+    "outage_level": "long",
+    "outage_frac": 0.3,
+    "duration_range": [
+      5,
+      30
+    ],
+    "due_allowance": [
+      0.4,
+      1.0
+    ],
+    "outage_start_frac": [
+      0.2,
+      0.5
+    ]
+  },
+  "original_solve": {
+    "status": "FEASIBLE",
+    "objective": 5880,
+    "best_bound": 2367,
+    "solver_wall_time_s": 8.2337,
+    "deterministic_time": 2.000056858374391,
+    "total_wall_s": 8.238593800000672,
+    "time_limit_s": 10.0,
+    "deterministic_limit": 2.0,
+    "seed": 12345,
+    "workers": 1
+  },
+  "original_metrics": {
+    "total_tardiness": 0,
+    "average_tardiness": 0.0,
+    "makespan": 225
+  },
+  "outage": {
+    "machine": "M1",
+    "start": 107,
+    "end": 175
+  },
+  "generation_wall_s": 8.239,
+  "generation_resources": {
+    "n": 131,
+    "peak_tree_rss_mib": 101.1,
+    "min_available_ram_gib": 3.361
+  }
+}

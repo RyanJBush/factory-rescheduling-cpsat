@@ -1,0 +1,56 @@
+{
+ "phase": "generate",
+ "batch": 0,
+ "returncode": 0,
+ "abort": null,
+ "abort_level": null,
+ "kill_report": null,
+ "wall_s": 76.751,
+ "phase_timeout_s": 600.0,
+ "sampling": {
+  "target_interval_s": 0.05,
+  "n_samples": 1535,
+  "missed_deadlines": 0,
+  "median_interval_s": 0.05,
+  "max_interval_s": 0.0554,
+  "p95_interval_s": 0.0504,
+  "median_probe_s": 0.00594,
+  "max_probe_s": 0.01285,
+  "supervisor_rss_mib_end": 84.2,
+  "peak_worker_tree_rss_mib": 103.32,
+  "min_available_gib": 2.8549
+ },
+ "pre": {
+  "available_ram_bytes": 3350155264,
+  "free_disk_bytes": 327067807744,
+  "available_ram_gib": 3.12,
+  "total_ram_gib": 15.711,
+  "ram_percent_used": 80.1,
+  "free_disk_gib": 304.61,
+  "logical_cpus": 24,
+  "timestamp": 1798591022.9843507
+ },
+ "post": {
+  "available_ram_bytes": 3203440640,
+  "free_disk_bytes": 327095582720,
+  "available_ram_gib": 2.983,
+  "total_ram_gib": 15.711,
+  "ram_percent_used": 81.0,
+  "free_disk_gib": 304.63,
+  "logical_cpus": 24,
+  "timestamp": 1798591099.7613368
+ },
+ "policy": {
+  "ENTRY_MIN_AVAILABLE_GIB": 3.0,
+  "ENTRY_MIN_DISK_GIB": 2.0,
+  "PRECAUTION_MIN_AVAILABLE_GIB": 2.25,
+  "HARD_MIN_AVAILABLE_GIB": 2.0,
+  "PRECAUTION_MAX_RSS_MIB": 512,
+  "HARD_MAX_RSS_MIB": 1024,
+  "SAMPLE_INTERVAL_S": 0.05,
+  "SUPERVISORY_TIMEOUT_S": 120.0,
+  "SOLVER_WORKERS": 1,
+  "SOLVER_SEED": 12345,
+  "SOLVER_TIME_LIMIT_S": 2.0
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "phase": "generate",
+  "policy": "revision 2 (entry 3.0 GiB), unchanged",
+  "entry_min_available_gib": 3.0,
+  "entry_min_disk_gib": 2.0,
+  "measured": {
+    "available_ram_bytes": 840552448,
+    "free_disk_bytes": 319188930560,
+    "available_ram_gib": 0.783,
+    "total_ram_gib": 15.711,
+    "ram_percent_used": 95.0,
+    "free_disk_gib": 297.27,
+    "logical_cpus": 24,
+    "timestamp": 1797379718.2065454
+  },
+  "comparison": "raw bytes vs threshold * 2**30",
+  "ram_ok": false,
+  "disk_ok": true,
+  "passed": false,
+  "attempt": 6
+}

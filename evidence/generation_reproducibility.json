@@ -1,0 +1,53 @@
+{
+  "all_identical": true,
+  "scenarios": {
+    "pilot_01_small_low_short": {
+      "identical": true,
+      "differing_keys": [],
+      "orig_status_saved": "FEASIBLE",
+      "orig_status_fresh": "FEASIBLE"
+    },
+    "pilot_02_small_low_long": {
+      "identical": true,
+      "differing_keys": [],
+      "orig_status_saved": "OPTIMAL",
+      "orig_status_fresh": "OPTIMAL"
+    },
+    "pilot_03_small_high_short": {
+      "identical": true,
+      "differing_keys": [],
+      "orig_status_saved": "FEASIBLE",
+      "orig_status_fresh": "FEASIBLE"
+    },
+    "pilot_04_small_high_long": {
+      "identical": true,
+      "differing_keys": [],
+      "orig_status_saved": "FEASIBLE",
+      "orig_status_fresh": "FEASIBLE"
+    },
+    "pilot_05_medium_low_short": {
+      "identical": true,
+      "differing_keys": [],
+      "orig_status_saved": "FEASIBLE",
+      "orig_status_fresh": "FEASIBLE"
+    },
+    "pilot_06_medium_low_long": {
+      "identical": true,
+      "differing_keys": [],
+      "orig_status_saved": "FEASIBLE",
+      "orig_status_fresh": "FEASIBLE"
+    },
+    "pilot_07_medium_high_short": {
+      "identical": true,
+      "differing_keys": [],
+      "orig_status_saved": "FEASIBLE",
+      "orig_status_fresh": "FEASIBLE"
+    },
+    "pilot_08_medium_high_long": {
+      "identical": true,
+      "differing_keys": [],
+      "orig_status_saved": "FEASIBLE",
+      "orig_status_fresh": "FEASIBLE"
+    }
+  }
+}
